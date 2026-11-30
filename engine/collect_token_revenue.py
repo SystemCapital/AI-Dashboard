@@ -8,15 +8,21 @@ A ':free' variant earns nothing. Weeks start on Monday (UTC), as on OpenRouter's
 
 Two bases, because OpenRouter keeps per-model history for 31 days only:
 
-  full    the week lies inside the 31-day window of /api/frontend/v1/stats/model-activity, read for every model that
-          carries real traffic (the largest models by last-30-day tokens until 99.5% of them are covered, plus every
-          model named in the weekly Top Models chart): daily prompt / completion / cached tokens, summed to the week.
-          The few tokens below that cut are priced at the week's rate for small models.
+  full    every model counted. A complete week is counted from OpenRouter's weekly ranking (every model's prompt and
+          completion tokens over the seven days, the top 250) wherever a daily snapshot in data/snapshots saved a read
+          covering exactly that Monday-to-Sunday week: from the week of 21 Sep 2026. A week without one, and the running
+          week, come from /api/frontend/v1/stats/model-activity (31-day window), read for every model that carries real
+          traffic (the largest by last-30-day tokens until 99.5% are covered, plus every charted model): daily prompt /
+          completion / cached tokens summed to the week. The ranking is preferred because the activity feed reports more
+          tokens than it for a few models (Tencent Hy4 Flash: 109.5T against 18.1T in the week of 16 Nov 2026), and
+          OpenRouter's published weekly totals agree with the ranking. Tokens below the count are priced at the week's
+          rate for small models.
   chart   older weeks. The weekly Top Models chart names about nine models and lumps the rest into 'Others'; the
           weekly market-share chart gives every large lab's tokens. Named models are priced as above (their input /
           output split from their own activity); the rest of each lab's tokens is priced at that lab's rate for the
-          models below the chart, measured on the full weeks, and the market-share chart's 'others' at the rate of
-          labs below the top ones. The same estimate is made for the full weeks so its error can be shown.
+          models below the chart, measured on the two counted weeks nearest in time, and the market-share chart's
+          'others' at the rate of labs below the top ones. The same estimate is made for each counted week from its
+          two nearest other counted weeks, so its error is shown out of sample.
 
 Prices: each run reads every model's effective price and keeps a price history (a new point only when a price moves).
 A week is priced at the read in force on its last day; weeks before the first read use the first read. The history
@@ -47,6 +53,7 @@ COVER = 0.995               # share of last-30-day tokens the per-model reads mu
 MAX_MODELS = 220
 KEEP_ROWS = 60              # model rows stored per week; the rest are summed per lab
 FREE_LABS = {"stealth"}     # OpenRouter's unnamed 'stealth' test models are served free
+NEAR = 2                    # complete counted weeks nearest in time whose lab rates price a chart week
 TOL = 0.02                  # a new price point only when the input or output price moves more than this
 LABS = {"deepseek": "DeepSeek", "z-ai": "Z.ai", "openai": "OpenAI", "anthropic": "Anthropic", "google": "Google", "minimax": "MiniMax",
         "tencent": "Tencent", "nvidia": "NVIDIA", "xiaomi": "Xiaomi", "moonshotai": "Moonshot AI", "qwen": "Qwen", "x-ai": "xAI",
@@ -171,6 +178,7 @@ def full_week(wk, days, meta, hist, chart_total=None, partial=False, n_days=7, i
                      "p": p, "c": c, "ca": ca, "price": pr, "rev": rev})
     counted = sum(r["p"] + r["c"] for r in rows)
     tail = max(0, (chart_total or 0) - counted) if chart_total else 0
+    chart_total = max(chart_total or 0, counted + tail)      # the chart's totals for old weeks are later revised below the models' sum
     # the small-model rate: models outside the largest 50 of the week
     small = sorted(rows, key=lambda r: -(r["p"] + r["c"]))[50:]
     st = sum(r["p"] + r["c"] for r in small)
@@ -278,6 +286,25 @@ def chart_week(wk, cw, lw, meta, hist, ratios, rates, other_rate, partial=False,
     if not lys:                         # no market-share chart for the week: the Top Models chart's 'Others' at the 'others' rate
         tail = int((cw.get("ys") or {}).get("Others", 0))
     return pack(wk, "chart", rows, tail, other_rate or 0, total, partial, 7)
+
+
+def snapshot_weeks(root, weeks):
+    """{week: (read date, ranking rows)} for each requested week that a daily snapshot's weekly ranking read covers
+    exactly (its week_date is the week's Sunday)"""
+    want = {week_end(w): w for w in weeks}
+    out = {}
+    if not want:
+        return out
+    for f in sorted((Path(root) / "data" / "snapshots").glob("*.json.gz")):
+        try:
+            o = ((json.load(gzip.open(f)).get("files") or {}).get("openrouter.json") or {})
+        except Exception:
+            continue
+        wd = (o.get("week_date") or "")[:10]
+        rows = (o.get("models_week") or {}).get("rows") or []
+        if wd in want and rows and want[wd] not in out:
+            out[want[wd]] = (o.get("read_on") or f.name[:10], rows)
+    return out
 
 
 def series(chart):
@@ -413,7 +440,14 @@ def refresh(root, log=print, today=None, fetch=None, workers=8):
     have = sorted({d for dd in days.values() for d in dd if lo <= d <= hi})
     W = H.setdefault("weeks", {})
     full = {}
+    # every complete week is counted from OpenRouter's weekly ranking where a daily snapshot read covers exactly that
+    # week (the source its published totals agree with); the daily per-model activity counts the weeks without one and
+    # the running week. The activity feed reports more tokens than the ranking for a few models (Tencent Hy4 Flash:
+    # 109.5T against 18.1T in the week of 16 Nov 2026), so the ranking is preferred wherever both exist.
+    snap = snapshot_weeks(root, [w for w in shown if w != current])
     for wk in shown:
+        if wk in snap:
+            continue
         end = week_end(wk)
         span = [(datetime.date.fromisoformat(wk) + datetime.timedelta(days=i)).isoformat() for i in range(7)]
         inside = [d for d in span if d in have]
@@ -427,15 +461,48 @@ def refresh(root, log=print, today=None, fetch=None, workers=8):
         rec["_rows"] = [{"k": m[0], "lab": m[2], "p": m[5], "c": m[6], "rev": m[12]} for m in rec["models"]] + [
             {"k": "other|" + lab, "lab": lab, "p": v[0] - v[1], "c": v[1], "rev": v[2]} for lab, v in rec["other_models"].items()]
         full[wk] = rec
+    # the snapshot weeks (data/snapshots, openrouter.json 'models_week': every model's prompt and completion tokens over
+    # the seven days to week_date, the top 250 models; below them, the chart total at the small-model rate). Cached tokens
+    # are not in the ranking; a list-priced model takes its measured cached share.
+    for wk, (read_on, rows) in snap.items():
+        sdays = {}
+        for perma, variant, ptok, ctok, *rest in rows:
+            k = key(perma, variant)
+            x = sdays.setdefault(k, {}).setdefault(week_end(wk), [0, 0, 0, 0])
+            x[0] += int(ptok); x[1] += int(ctok); x[2] += int(int(ptok) * (ratios.get("cache:" + k) or 0)); x[3] += int(rest[0]) if rest else 0
+            if k not in meta:
+                w_, _how = classify(perma)
+                meta[k] = {"name": S.name_of(perma, cat) + ({"free": " (free)", "batch": " (batch)"}.get(variant, "")), "weights": w_}
+        cw = chart.get(wk) or {}
+        rec = full_week(wk, sdays, meta, hist, sum(int(v) for v in (cw.get("ys") or {}).values()) or None)
+        rec["source"] = "OpenRouter's weekly ranking as saved on %s (top %d models)" % (read_on, len(rows))
+        rec["_rows"] = [{"k": m[0], "lab": m[2], "p": m[5], "c": m[6], "rev": m[12]} for m in rec["models"]] + [
+            {"k": "other|" + lab, "lab": lab, "p": v[0] - v[1], "c": v[1], "rev": v[2]} for lab, v in rec["other_models"].items()]
+        full[wk] = rec
     # a stored complete full week is kept (its activity has since left the window)
     for wk, rec in W.items():
         if rec.get("basis") == "full" and not rec.get("partial") and wk not in full and rec.get("_rows"):
             full[wk] = rec
-    rates, other_rate, rate_tokens, rates_all = tail_rates({w: r for w, r in full.items() if not r["partial"]}, chart, labs_chart)
+    complete = {w: r for w, r in full.items() if not r["partial"]}
+    rates, other_rate, rate_tokens, rates_all = tail_rates(complete, chart, labs_chart)
+
+    def nearest_rates(wk):
+        """the lab rates of the NEAR complete counted weeks closest in time to wk, leaving wk itself out: a lab's model
+        mix (and so its rate) drifts, so the nearest weeks estimate better than all of them (tested out of sample on
+        the counted weeks: within -13% to +16%, against -26% to +9% for the all-weeks rates)"""
+        d0 = datetime.date.fromisoformat(wk)
+        use = sorted((w for w in complete if w != wk), key=lambda w: (abs((datetime.date.fromisoformat(w) - d0).days), w))[:NEAR]
+        return tail_rates({w: complete[w] for w in use}, chart, labs_chart) + (use,)
     out = {}
     for wk in shown:
         cw, lw = chart.get(wk) or {}, labs_chart.get(wk) or {}
-        est = chart_week(wk, cw, lw, meta, hist, ratios, rates, other_rate, partial=(wk == current), rates_all=rates_all) if cw else None
+        est = None
+        if cw:
+            r_, o_, _t, a_, use = nearest_rates(wk) if complete else (rates, other_rate, None, rates_all, [])
+            est = chart_week(wk, cw, lw, meta, hist, ratios, r_, o_, partial=(wk == current), rates_all=a_)
+            est["rates_from"] = use
+            if wk == current:                     # a running chart week has only the days elapsed so far
+                est["days"] = min(7, (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(wk)).days + 1)
         if wk in full:
             rec = full[wk]
             if est and not rec["partial"]:

@@ -8178,3 +8178,31 @@
 2026-11-30 14:47:17  == infographic
 2026-11-30 14:47:17     infographic.html written: capex $44.8B, ROIC rent 25.5% / lab 39.6% / open 58.0% / AWS 61.4% at default dials
 2026-11-30 14:47:17  done. all steps clean
+2026-11-30 15:14:18  run: --only tokrev
+2026-11-30 15:14:18  == tokrev
+2026-11-30 15:14:25     token revenue: 197 models read (99.5% of 30-day tokens), 5 new effective / 0 list price points; week of 2026-11-23: $32.1M on 252.2T tokens ($0.127/M, full); chart estimate $36.9M; 14 weeks (10 full, 4 chart)
+2026-11-30 15:14:25  done. all steps clean
+2026-11-30 15:16:07  run: --only tokrev
+2026-11-30 15:16:07  == tokrev
+2026-11-30 15:16:12     token revenue: 197 models read (99.5% of 30-day tokens), 0 new effective / 0 list price points; week of 2026-11-23: $32.0M on 252.2T tokens ($0.127/M, full); chart estimate $36.9M; 14 weeks (10 full, 4 chart)
+2026-11-30 15:16:12  done. all steps clean
+2026-11-30 15:17:10  run: --only tokrev
+2026-11-30 15:17:10  == tokrev
+2026-11-30 15:17:15     token revenue: 197 models read (99.5% of 30-day tokens), 0 new effective / 0 list price points; week of 2026-11-23: $32.0M on 252.2T tokens ($0.127/M, full); chart estimate $34.3M; 14 weeks (10 full, 4 chart)
+2026-11-30 15:17:15  done. all steps clean
+2026-11-30 15:17:42  run: --only build
+2026-11-30 15:17:42  == build
+2026-11-30 15:17:42  roic history: roic_history.csv now holds 69 daily rows (2026-09-08 to 2026-11-30)
+2026-11-30 15:17:45  roic history restated on today's assumptions: 69 rows (59 re-run from snapshots) -> roic_history_restated.csv
+2026-11-30 15:17:45  build: dashboard.html  rent $5.06/GPU-hr (ROIC 25.5%, y1 61.4%)  serve/anthropic $6.66 (ROIC 39.6%)  serve/openai $5.72 (ROIC 31.4%)  serve/open-only $8.77 (ROIC 58.0%)  serve/open-peak $12.33 (ROIC 88.9%)  serve/aws $9.16 (ROIC 61.4%)  frontier 27% of tokens; 94% of open traffic unbenchmarked
+2026-11-30 15:17:45  done. all steps clean
+2026-11-30 15:18:16  run: --only tokrev
+2026-11-30 15:18:16  == tokrev
+2026-11-30 15:18:20     token revenue: 197 models read (99.5% of 30-day tokens), 0 new effective / 0 list price points; week of 2026-11-23: $32.0M on 252.2T tokens ($0.127/M, full); chart estimate $34.3M; 14 weeks (10 full, 4 chart)
+2026-11-30 15:18:20  done. all steps clean
+2026-11-30 15:18:20  run: --only build
+2026-11-30 15:18:20  == build
+2026-11-30 15:18:20  roic history: roic_history.csv now holds 69 daily rows (2026-09-08 to 2026-11-30)
+2026-11-30 15:18:22  roic history restated on today's assumptions: 69 rows (59 re-run from snapshots) -> roic_history_restated.csv
+2026-11-30 15:18:22  build: dashboard.html  rent $5.06/GPU-hr (ROIC 25.5%, y1 61.4%)  serve/anthropic $6.66 (ROIC 39.6%)  serve/openai $5.72 (ROIC 31.4%)  serve/open-only $8.77 (ROIC 58.0%)  serve/open-peak $12.33 (ROIC 88.9%)  serve/aws $9.16 (ROIC 61.4%)  frontier 27% of tokens; 94% of open traffic unbenchmarked
+2026-11-30 15:18:22  done. all steps clean
