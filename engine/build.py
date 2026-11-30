@@ -162,6 +162,14 @@ def build(log=print):
     except Exception as ex:
         log("build: token revenue not embedded (%s)" % ex)
         inputs["token_revenue"] = None
+    # Vercel AI Gateway and Ramp token shares (display only; not model inputs)
+    for key, fname in (("vercel_gateway", "vercel_gateway.json"), ("ramp_tokens", "ramp_tokens.json")):
+        try:
+            f = ROOT / "data" / fname
+            inputs[key] = json.load(open(f, encoding="utf-8")) if f.exists() else None
+        except Exception as ex:
+            log("build: %s not embedded (%s)" % (fname, ex))
+            inputs[key] = None
     slim = {k: res[k] for k in ("rent", "serve", "serves", "serve_open", "serve_open_peak", "tmeta", "capex", "depreciation", "dep", "gpus", "unmeasured_share_of_open")}
     tpl = (ROOT / "engine" / "template.html").read_text(encoding="utf-8")
     marker = "/*__DATA__*/\nconst INPUTS = {};\nconst PY = {};"

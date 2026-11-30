@@ -142,6 +142,8 @@ summary{cursor:pointer;font-size:13px;color:var(--ink2)}
   <button class="pbtn" data-p="roic">ROIC history &middot; daily builds</button>
   <button class="pbtn" data-p="tokens">Token prices &middot; indices vs model</button>
   <button class="pbtn" data-p="revenue">Token revenue &middot; OpenRouter weekly</button>
+  <button class="pbtn" data-p="vercel">Token spend &middot; Vercel AI Gateway</button>
+  <button class="pbtn" data-p="ramp">Token spend &middot; Ramp businesses</button>
 </nav>
 
 <section class="page" id="page_compare">
@@ -370,6 +372,72 @@ summary{cursor:pointer;font-size:13px;color:var(--ink2)}
   <h2>Model by model <select id="revWeek" class="btn" style="margin-left:8px"></select> <span class="small" style="font-weight:400" id="revWeekSub"></span></h2>
   <p class="note" id="revModelNote"></p>
   <div class="scroll"><table id="revModels"></table></div>
+</div>
+</section>
+
+<section class="page" id="page_vercel" hidden>
+<div class="panel" style="margin-bottom:14px;padding:12px 18px">
+  <div class="hrow">
+    <div><span class="small" style="font-weight:600">Chart</span> <span class="seg" id="segVgMetric"><button class="btn" data-v="spend">Share of spend</button><button class="btn" data-v="tok">Share of tokens</button><button class="btn" data-v="price">Price vs gateway average</button></span>
+      <span class="small" style="font-weight:600;margin-left:12px">Segment by</span> <span class="seg" id="segVgBy"><button class="btn" data-v="lab">Lab</button><button class="btn" data-v="model">Model</button></span>
+      <span class="small" style="font-weight:600;margin-left:12px">Weeks</span> <span class="seg" id="segVgRange"><button class="btn" data-v="or">OpenRouter's weeks</button><button class="btn" data-v="all">Since Oct 2025</button></span></div>
+    <div class="small" id="vgStatus"></div>
+  </div>
+  <div class="hint" id="vgHint" style="font-size:12px;color:var(--ink3);margin-top:6px"></div>
+</div>
+<div class="panel" style="margin-bottom:14px">
+  <h2>Vercel AI Gateway: who takes the spend, week by week <span class="small" style="font-weight:400">&mdash; each lab's or model's share of the gateway's text-model spend and tokens; Vercel publishes shares only, no dollars; hover a bar</span></h2>
+  <div class="kpis" id="vgKpis" style="grid-template-columns:repeat(4,1fr)"></div>
+  <div id="vgChart" style="margin-top:10px"></div>
+  <div class="legend" id="vgLegend"></div>
+  <p class="note" id="vgNote"></p>
+</div>
+<div class="panel" style="margin-bottom:14px">
+  <h2>Weekly shares by lab <span class="small" style="font-weight:400">&mdash; newest first; spend share / token share, and the lab's price against the gateway average (spend share &divide; token share)</span></h2>
+  <div class="scroll"><table id="vgTable"></table></div>
+</div>
+<div class="panel" style="margin-bottom:14px">
+  <h2>Model by model <select id="vgWeek" class="btn" style="margin-left:8px"></select> <span class="small" style="font-weight:400" id="vgWeekSub"></span></h2>
+  <div class="scroll"><table id="vgModels"></table></div>
+</div>
+<div class="panel" style="margin-bottom:14px">
+  <h2>Who gets the dollars: OpenRouter, Vercel and Ramp side by side <span class="small" style="font-weight:400">&mdash; each lab's share of spend in each source, by week</span></h2>
+  <p class="note" id="xsNote_vercel"></p>
+  <div class="scroll"><table id="xsTable_vercel"></table></div>
+</div>
+<div class="panel">
+  <h2>What Vercel has said in absolute terms <span class="small" style="font-weight:400">&mdash; its monthly AI Gateway Production Index</span></h2>
+  <div class="scroll"><table id="vgAnchors"></table></div>
+</div>
+</section>
+
+<section class="page" id="page_ramp" hidden>
+<div class="panel" style="margin-bottom:14px;padding:12px 18px">
+  <div class="hrow">
+    <div><span class="small" style="font-weight:600">Chart</span> <span class="seg" id="segRpMetric"><button class="btn" data-v="spend">Share of token spend</button><button class="btn" data-v="vol">Share of token volume</button></span></div>
+    <div class="small" id="rpStatus"></div>
+  </div>
+  <div class="hint" id="rpHint" style="font-size:12px;color:var(--ink3);margin-top:6px"></div>
+</div>
+<div class="panel" style="margin-bottom:14px">
+  <h2>Ramp: businesses' token spend by provider, week by week <span class="small" style="font-weight:400">&mdash; Ramp AI Index token table; shares, blended prices and growth only; weeks aligned to the OpenRouter page</span></h2>
+  <div class="kpis" id="rpKpis" style="grid-template-columns:repeat(4,1fr)"></div>
+  <div id="rpChart" style="margin-top:10px"></div>
+  <div class="legend" id="rpLegend"></div>
+  <p class="note" id="rpNote"></p>
+</div>
+<div class="panel" style="margin-bottom:14px">
+  <h2>Every week on the OpenRouter page <span class="small" style="font-weight:400">&mdash; newest first; blank where Ramp published no reading this dashboard could recover</span></h2>
+  <div class="scroll"><table id="rpTable"></table></div>
+</div>
+<div class="panel" style="margin-bottom:14px">
+  <h2>Who gets the dollars: OpenRouter, Vercel and Ramp side by side <span class="small" style="font-weight:400">&mdash; each lab's share of spend in each source, by week</span></h2>
+  <p class="note" id="xsNote_ramp"></p>
+  <div class="scroll"><table id="xsTable_ramp"></table></div>
+</div>
+<div class="panel">
+  <h2>What Ramp has said in its monthly letters</h2>
+  <div class="scroll"><table id="rpAnchors"></table></div>
 </div>
 </section>
 
@@ -656,7 +724,7 @@ const TAGC = {anthropic:'f', openai:'f2'};
 // ============================================================================================ rendering
 let D = defaultDials(INPUTS);
 let PAGE = 'compare';
-const PAGES = ['compare','anthropic','openai','market','roic','tokens','revenue'];
+const PAGES = ['compare','anthropic','openai','market','roic','tokens','revenue','vercel','ramp'];
 const LETTER = {anthropic:'B', openai:'C'};
 function scenarioSkeleton(k){
   const B=INPUTS.baskets[k]; const cls = k==='anthropic' ? 'serve' : 'serve2';
@@ -1316,6 +1384,162 @@ function renderRevModels(){
   $('revModels').innerHTML=t;
 }
 const KEEP_REV = 60;
+// ============================================================================================ Vercel AI Gateway and Ramp (display only)
+const VG = {metric:'spend', by:'lab', range:'or', week:null};
+const RP = {metric:'spend'};
+const XLAB = {'x-ai':'xAI', cursor:'Cursor', typesafe:'TypeSafe', reflection:'Reflection', zai:'Z.ai', spacexai:'xAI', alibaba:'Alibaba (Qwen)', qwen:'Qwen', 'meta-llama':'Meta', mistralai:'Mistral', anthropic:'Anthropic', openai:'OpenAI', google:'Google', deepseek:'DeepSeek', moonshotai:'Moonshot AI', 'z-ai':'Z.ai', stepfun:'StepFun', nvidia:'NVIDIA', minimax:'MiniMax', xiaomi:'Xiaomi', perplexity:'Perplexity', stealth:'Stealth (unnamed)'};
+const labName = k => XLAB[k] || revLab(k) || k;
+const vgKey = k => (((INPUTS.vercel_gateway||{}).lab_key)||{})[k] || k;
+const pctS = (v,dp=1) => v===null||v===undefined||isNaN(v) ? '—' : v.toFixed(dp)+'%';
+// the week slots of the OpenRouter page (Monday starts); every other source is laid on these
+function orSlots(){ const T=INPUTS.token_revenue; if (T && T.weeks && Object.keys(T.weeks).length) return Object.keys(T.weeks).sort();
+  const V=INPUTS.vercel_gateway; return V && V.weeks ? Object.keys(V.weeks).sort().slice(-14) : []; }
+const addDays = (d,n) => { const t=new Date(d+'T00:00:00Z'); t.setUTCDate(t.getUTCDate()+n); return t.toISOString().slice(0,10); };
+const wkLabel = d => new Date(d+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+function labColour(k, i){ return LABC[k] || REVPAL[i % REVPAL.length]; }
+// a 100%-stacked weekly bar chart; slots without data are drawn as an empty, labelled slot
+function stackChart(id, slots, partsOf, opts){
+  const Wd=980, H=opts.H||300, pl=46, pr=opts.pr||16, pt=14, pb=44, n=slots.length, gap=n>30?2:6, bw=(Wd-pl-pr-gap*(n-1))/n;
+  const X=i=> pl+i*(bw+gap), Y=v=> pt+(H-pt-pb)*(1-v/100);
+  let svg=`<svg viewBox="0 0 ${Wd} ${H}" width="100%" style="font-family:inherit">`;
+  for (let v=0; v<=100; v+=20) svg+=`<line x1="${pl}" y1="${Y(v)}" x2="${Wd-pr}" y2="${Y(v)}" stroke="${v===0?'#cfcfcb':'#eeede9'}"/><text x="${pl-6}" y="${Y(v)+3}" font-size="10" text-anchor="end" fill="#8a8985">${v}%</text>`;
+  const hits=[], every=Math.ceil(n/16);
+  slots.forEach((s,i)=>{ const x=X(i), P=partsOf(s);
+    if (!P){ svg+=`<rect x="${x}" y="${pt}" width="${bw}" height="${H-pt-pb}" fill="none" stroke="#e4e3df" stroke-dasharray="3 3"/>`+(n<=20?`<text x="${x+bw/2}" y="${Y(50)}" font-size="9.5" text-anchor="middle" fill="#b0afa9" transform="rotate(-90 ${x+bw/2} ${Y(50)})">no reading</text>`:'');
+      const es=opts.emptySub && opts.emptySub(s); if (es && n<=20) svg+=`<text x="${x+bw/2}" y="${H-pb+27}" font-size="9" text-anchor="middle" fill="#8a8985">${esc(es)}</text>`; }
+    else { let acc=0; const tot=P.parts.reduce((a,p)=>a+p.v,0)||1;
+      for (const p of P.parts){ if (p.v<=0) continue; const v=p.v/tot*100, y0=Y(acc), y1=Y(acc+v); svg+=`<rect x="${x}" y="${y1}" width="${bw}" height="${Math.max(0,y0-y1)}" fill="${p.c}" opacity="${P.partial?0.45:1}"/>`; acc+=v; }
+      hits.push(`<rect class="mhit" x="${x}" y="${pt}" width="${bw}" height="${H-pt-pb}" fill="transparent" data-tip="${esc(P.tip).replace(/"/g,'&quot;')}"/>`); }
+    if (i%every===0) svg+=`<text x="${x+bw/2}" y="${H-pb+14}" font-size="10" text-anchor="middle" fill="#8a8985">${wkLabel(s)}</text>`;
+    if (P && P.sub && n<=20) svg+=`<text x="${x+bw/2}" y="${H-pb+27}" font-size="9" text-anchor="middle" fill="#8a8985">${esc(P.sub)}</text>`;
+  });
+  svg+=hits.join('')+'</svg>'; $(id).innerHTML=svg; document.querySelectorAll('#'+id+' .mhit').forEach(el=> hover(el, el.dataset.tip));
+}
+function lineChart2(id, slots, series, fmtY){
+  const Wd=980, H=280, pl=50, pr=120, pt=14, pb=36, n=slots.length;
+  const vals=series.flatMap(s=>s.pts.filter(v=>v!=null)); if (!vals.length){ $(id).innerHTML=''; return; }
+  const ymax=Math.max(...vals)*1.1, ymin=0, X=i=> pl+(Wd-pl-pr)*(n<2?0.5:i/(n-1)), Y=v=> pt+(H-pt-pb)*(1-(v-ymin)/(ymax-ymin));
+  let svg=`<svg viewBox="0 0 ${Wd} ${H}" width="100%" style="font-family:inherit">`;
+  for (let k=0;k<=5;k++){ const v=ymin+(ymax-ymin)*k/5; svg+=`<line x1="${pl}" y1="${Y(v)}" x2="${Wd-pr}" y2="${Y(v)}" stroke="#eeede9"/><text x="${pl-6}" y="${Y(v)+3}" font-size="10" text-anchor="end" fill="#8a8985">${fmtY(v)}</text>`; }
+  if (ymin<=1 && ymax>=1) svg+=`<line x1="${pl}" y1="${Y(1)}" x2="${Wd-pr}" y2="${Y(1)}" stroke="#8a8985" stroke-dasharray="4 3"/><text x="${Wd-pr+4}" y="${Y(1)+3}" font-size="9.5" fill="#8a8985">gateway average</text>`;
+  const every=Math.ceil(n/16); slots.forEach((s,i)=>{ if (i%every===0) svg+=`<text x="${X(i)}" y="${H-pb+14}" font-size="10" text-anchor="middle" fill="#8a8985">${wkLabel(s)}</text>`; });
+  for (const s of series){ let d='', on=false; s.pts.forEach((v,i)=>{ if (v==null){ on=false; return; } d+=(on?' L':' M')+X(i)+','+Y(v); on=true; });
+    svg+=`<path d="${d}" fill="none" stroke="${s.c}" stroke-width="1.8"/>`; const li=s.pts.map((v,i)=>[v,i]).filter(p=>p[0]!=null).pop();
+    if (li) svg+=`<text x="${Wd-pr+4}" y="${Y(li[0])+3}" font-size="10" fill="${s.c}">${esc(s.l)} ${fmtY(li[0])}</text>`; }
+  $(id).innerHTML=svg+'</svg>';
+}
+function renderVercel(){
+  const V=INPUTS.vercel_gateway;
+  if (!V || !V.weeks){ $('vgChart').innerHTML='<div class="small" style="padding:20px 0">No Vercel AI Gateway data yet. Run <span class="mono">python update.py --only vercel</span>, then rebuild.</div>'; return; }
+  for (const [id,key] of [['segVgMetric','metric'],['segVgBy','by'],['segVgRange','range']]) document.querySelectorAll('#'+id+' .btn').forEach(el=> el.classList.toggle('on', el.dataset.v===VG[key]));
+  const W=V.weeks, all=Object.keys(W).sort();
+  let slots = VG.range==='or' ? orSlots() : all; if (VG.by==='model') slots=slots.filter(s=>W[s] && W[s].models);
+  const done=all.filter(s=>!W[s].partial), last=done[done.length-1], prev=done[done.length-2];
+  $('vgStatus').innerHTML=`Vercel export read ${esc(V.read_on||'')} &middot; ${all.length} weeks from ${esc(V.earliest||all[0])}${(V.model_errors||[]).length?` &middot; <span style="color:var(--bad)">${V.model_errors.length} model reads failed</span>`:''}`;
+  $('vgHint').innerHTML=`Vercel publishes its gateway leaderboards as open data: each lab's and model's <b>share</b> of the day's text-model tokens, spend and requests, never absolute volumes or dollars. A week here is the plain average of its daily shares (no daily totals exist to weight the days). 'Price vs gateway average' = a lab's share of spend &divide; its share of tokens: 3&times; means its tokens cost three times the gateway's average token.`;
+  const ix = VG.metric==='tok' ? 0 : 1;
+  const L=s=> W[s] ? W[s].labs : null;
+  const iL=W[last].labs, pL=W[prev]?W[prev].labs:{};
+  const sh=(o,k,i)=> o && o[k] ? o[k][i] : 0, mult=(o,k)=> sh(o,k,0)? sh(o,k,1)/sh(o,k,0) : null;
+  // illustrative scale: Vercel's own 'more than 100 trillion tokens a month', at OpenRouter's measured rate per lab for the same week
+  const T=INPUTS.token_revenue, orw = T && T.weeks ? (T.weeks[last] || Object.values(T.weeks).filter(w=>!w.partial).pop()) : null;
+  let illus=null; if (orw){ const wkTok=100e12*7/30.44, orAll=orw.revenue/orw.total_tokens; illus=0; for (const [k,v] of Object.entries(iL)){ const ok=vgKey(k), r=orw.labs[ok]? orw.labs[ok][1]/Math.max(1,orw.labs[ok][0]) : orAll; illus+=v[0]/100*wkTok*r; } }
+  const d=(a,b)=> b==null?'':` (${a-b>=0?'+':'−'}${Math.abs(a-b).toFixed(1)} pts on the week before)`;
+  $('vgKpis').innerHTML = kpi(`Anthropic, week of ${esc(last)}`, pctS(sh(iL,'anthropic',1)), `of spend${d(sh(iL,'anthropic',1), sh(pL,'anthropic',1))}; ${pctS(sh(iL,'anthropic',0))} of tokens`)
+    + kpi('OpenAI', pctS(sh(iL,'openai',1)), `of spend${d(sh(iL,'openai',1), sh(pL,'openai',1))}; ${pctS(sh(iL,'openai',0))} of tokens`)
+    + kpi('Google', pctS(sh(iL,'google',1)), `of spend; ${pctS(sh(iL,'google',0))} of tokens`)
+    + kpi('Illustrative scale', illus? fmtM(illus)+'/wk' : '—', illus? `if the gateway carried 100T tokens a month (Vercel: "more than 100 trillion", Nov 2026) at OpenRouter's rate per lab; not a Vercel figure` : 'needs the OpenRouter page');
+  // chart
+  const topLabs = Object.entries(slots.reduce((acc,s)=>{ for (const [k,v] of Object.entries(L(s)||{})) acc[k]=(acc[k]||0)+v[ix]; return acc; },{})).sort((a,b)=>b[1]-a[1]).slice(0,9).map(e=>e[0]);
+  const colour={}; topLabs.forEach((k,i)=> colour[k]=labColour(vgKey(k), i));
+  if (VG.metric==='price' && VG.by==='lab'){
+    const series=['anthropic','openai','google','moonshotai','zai','deepseek'].filter(k=>iL[k]).map((k,i)=>({l:labName(vgKey(k)), c:labColour(vgKey(k),i), pts:slots.map(s=> L(s)? mult(L(s),k) : null)}));
+    lineChart2('vgChart', slots, series, v=> v.toFixed(v<1?2:1)+'×');
+    $('vgLegend').innerHTML='<span class="small" style="--c:transparent">each lab\'s share of spend &divide; its share of tokens; above the dashed line its tokens cost more than the gateway average</span>';
+  } else if (VG.by==='lab'){
+    stackChart('vgChart', slots, s=>{ const x=L(s); if (!x) return null; const parts=topLabs.map(k=>({k,l:labName(vgKey(k)),v:sh(x,k,ix),c:colour[k]})); let o=0; for (const [k,v] of Object.entries(x)) if (!topLabs.includes(k)) o+=v[ix]; parts.push({k:'other',l:'Other labs',v:o,c:'#cfcec8'});
+      const rows=parts.filter(p=>p.v>0).sort((a,b)=>b.v-a.v).map(p=>`<span style="color:${p.c}">&#9632;</span> ${esc(p.l)}: <b>${pctS(p.v)}</b>`).join('<br>');
+      return {parts, partial:W[s].partial, sub:W[s].partial?`${W[s].days} days`:'', tip:`<b>Week of ${esc(s)}</b>${W[s].partial?` (${W[s].days} days)`:''} &middot; share of ${VG.metric==='tok'?'tokens':'spend'}<br><br>${rows}`}; }, {});
+    $('vgLegend').innerHTML = topLabs.map(k=>`<span style="--c:${colour[k]}">${esc(labName(vgKey(k)))}</span>`).join('')+`<span style="--c:#cfcec8">other labs</span>`;
+  } else {
+    const mi = VG.metric==='tok'?0:1, tot={}; slots.forEach(s=>{ for (const [k,v] of Object.entries(W[s].models||{})) if (k!=='Other') tot[k]=(tot[k]||0)+(v[mi]||0); });
+    const top=Object.entries(tot).sort((a,b)=>b[1]-a[1]).slice(0,10).map(e=>e[0]), mc={}; top.forEach((k,i)=> mc[k]=REVPAL[i%REVPAL.length]);
+    stackChart('vgChart', slots, s=>{ const x=W[s].models; if (!x) return null; const parts=top.map(k=>({k,l:k,v:x[k]?(x[k][mi]||0):0,c:mc[k]})); let o=0; for (const [k,v] of Object.entries(x)) if (!top.includes(k)) o+=(v[mi]||0); parts.push({k:'Other',l:'Other models',v:o,c:'#cfcec8'});
+      const rows=parts.filter(p=>p.v>0).sort((a,b)=>b.v-a.v).map(p=>`<span style="color:${p.c}">&#9632;</span> ${esc(p.l)}: <b>${pctS(p.v)}</b>`).join('<br>');
+      return {parts, partial:W[s].partial, tip:`<b>Week of ${esc(s)}</b> &middot; share of ${VG.metric==='tok'?'tokens':'spend'} by model<br><br>${rows}`}; }, {});
+    $('vgLegend').innerHTML = top.map(k=>`<span style="--c:${mc[k]}">${esc(k)}</span>`).join('')+`<span style="--c:#cfcec8">other models (each week's own top models are named; the rest are in Vercel's 'Other')</span>`;
+  }
+  const a=iL.anthropic||[0,0], o=iL.openai||[0,0];
+  $('vgNote').innerHTML = `In the week of ${esc(last)} Anthropic took <b>${pctS(a[1])}</b> of the gateway's text-model spend on <b>${pctS(a[0])}</b> of its tokens (its tokens cost ${(a[1]/a[0]).toFixed(1)}&times; the gateway average); OpenAI ${pctS(o[1])} of spend on ${pctS(o[0])} of tokens. The cheap open-weight models carry most tokens and little spend. Monthly averages of these weeks line up with what Vercel reports (Anthropic about 44% of September's spend here against Vercel's 43.9%; OpenAI near 15% in October). `
+    + `The 'illustrative scale' applies OpenRouter's measured dollars per token, lab by lab, to Vercel's token mix and to Vercel's statement that the gateway routes more than 100 trillion tokens a month; it is an order of magnitude, not a Vercel number, and the real figure is higher if the volume is. Vercel AI Gateway leaderboard data, CC BY 4.0.`;
+  // weekly table
+  const cols=topLabs.slice(0,7);
+  let t=`<tr><th class="t">Week of</th>${cols.map(k=>`<th>${esc(labName(vgKey(k)))}<br><span class="small">spend / tokens / price</span></th>`).join('')}<th>Other labs<br><span class="small">spend / tokens</span></th></tr>`;
+  for (const s of [...slots].reverse()){ const x=L(s); if (!x){ t+=`<tr><td class="t">${esc(s)}</td><td colspan="${cols.length+1}" class="small">no data</td></tr>`; continue; }
+    let os=0, ot=0; for (const [k,v] of Object.entries(x)) if (!cols.includes(k)){ os+=v[1]; ot+=v[0]; }
+    t+=`<tr><td class="t">${esc(s)}${W[s].partial?` <span class="tag est">${W[s].days} days</span>`:''}</td>${cols.map(k=>{ const v=x[k]; return `<td>${v?`<b>${pctS(v[1])}</b> / ${pctS(v[0])} / ${v[0]?(v[1]/v[0]).toFixed(1)+'×':'—'}`:'—'}</td>`; }).join('')}<td>${pctS(os)} / ${pctS(ot)}</td></tr>`; }
+  $('vgTable').innerHTML=t;
+  const mw=all.filter(s=>W[s].models); if (!VG.week || !W[VG.week] || !W[VG.week].models) VG.week = mw.filter(s=>!W[s].partial).pop() || mw[mw.length-1];
+  $('vgWeek').innerHTML=[...mw].reverse().map(s=>`<option value="${esc(s)}" ${s===VG.week?'selected':''}>Week of ${esc(s)}${W[s].partial?' (running)':''}</option>`).join('');
+  renderVgModels();
+  $('vgAnchors').innerHTML = `<tr><th class="t">Month</th><th class="t">What Vercel reported</th><th class="t">Source</th></tr>` + (V.anchors||[]).map(x=>`<tr><td class="t">${esc(x.period)}</td><td class="t small">${esc(x.fact)}</td><td class="t small"><a href="${esc(x.url)}" target="_blank">${esc(x.url.replace('https://',''))}</a></td></tr>`).join('');
+}
+function renderVgModels(){
+  const V=INPUTS.vercel_gateway, w=V.weeks[VG.week]; if (!w || !w.models) return;
+  $('vgWeekSub').innerHTML = `&mdash; the week's top models; Vercel ranks each measure separately, so '—' means the model was outside that measure's list (its share is inside 'Other' there), not zero`;
+  let t=`<tr><th class="t">Model</th><th>Share of spend</th><th>Share of tokens</th><th>Share of requests</th><th>Price vs gateway average</th></tr>`;
+  const rows=Object.entries(w.models).sort((a,b)=> (a[0]==='Other') - (b[0]==='Other') || (b[1][1]||0)-(a[1][1]||0));
+  for (const [k,v] of rows) t+=`<tr><td class="t">${esc(k==='Other'?'Other models':k)}</td><td><b>${pctS(v[1])}</b></td><td>${pctS(v[0])}</td><td>${pctS(v[2])}</td><td>${v[0]>0.05 && v[1]!=null?(v[1]/v[0]).toFixed(2)+'×':'—'}</td></tr>`;
+  $('vgModels').innerHTML=t;
+}
+// the three sources' spend shares for the labs they share
+function renderCrossSource(sfx){
+  const T=INPUTS.token_revenue, V=INPUTS.vercel_gateway, R=INPUTS.ramp_tokens, slots=orSlots();
+  const rp={}; for (const r of Object.values((R||{}).readings||{})) rp[addDays(r.week_ending,-6)]=r;
+  const labs=['anthropic','openai','google','x-ai'];
+  const vg=(s,k)=>{ const w=V&&V.weeks&&V.weeks[s]; if (!w) return null; let v=0; for (const [kk,x] of Object.entries(w.labs)) if (vgKey(kk)===k) v+=x[1]; return v; };
+  const orS=(s,k)=>{ const w=T&&T.weeks&&T.weeks[s]; return w && w.labs[k] ? w.labs[k][1]/w.revenue*100 : (w?0:null); };
+  const rS=(s,k)=>{ const r=rp[s]; return r && r.spend_share && r.spend_share[k]!=null ? r.spend_share[k] : null; };
+  $('xsNote_'+sfx).innerHTML = `OpenRouter: each lab's share of the week's token revenue as computed on the OpenRouter page (dollars measured). Vercel: its share of the AI Gateway's text-model spend. Ramp: its share of businesses' API token spend (Ramp lists Anthropic, OpenAI, xAI, Google and Cursor only). The three see different customers: OpenRouter leans to developers and open-weight models, Vercel to startups building on its platform, Ramp to US businesses buying from the labs directly and through the clouds.`;
+  let t=`<tr><th class="t">Week of</th>${labs.map(k=>`<th colspan="3">${esc(labName(k))}</th>`).join('')}</tr><tr><th></th>${labs.map(()=>`<th class="small">OpenRouter</th><th class="small">Vercel</th><th class="small">Ramp</th>`).join('')}</tr>`;
+  for (const s of [...slots].reverse()) t+=`<tr><td class="t">${esc(s)}</td>${labs.map(k=>`<td>${pctS(orS(s,k))}</td><td>${pctS(vg(s,k))}</td><td>${rS(s,k)==null?'<span class="small">—</span>':'<b>'+pctS(rS(s,k))+'</b>'}</td>`).join('')}</tr>`;
+  $('xsTable_'+sfx).innerHTML=t;
+}
+function renderRamp(){
+  const R=INPUTS.ramp_tokens;
+  if (!R || !R.readings){ $('rpChart').innerHTML='<div class="small" style="padding:20px 0">No Ramp data yet. Run <span class="mono">python update.py --only ramp</span>, then rebuild.</div>'; return; }
+  document.querySelectorAll('#segRpMetric .btn').forEach(el=> el.classList.toggle('on', el.dataset.v===RP.metric));
+  const byWk={}; for (const r of Object.values(R.readings)) byWk[addDays(r.week_ending,-6)]=r;
+  const slots=orSlots(), ws=Object.values(R.readings).sort((a,b)=>a.week_ending<b.week_ending?-1:1), last=ws[ws.length-1];
+  const full=ws.filter(r=>r.volume_share);
+  const lastFull=full[full.length-1];
+  $('rpStatus').innerHTML=`Ramp page read ${esc(R.read_on||'')} &middot; ${ws.length} weeks held &middot; latest: week ending ${esc(last.week_ending)}`;
+  $('rpHint').innerHTML=`Ramp's token table covers businesses using Ramp's AI Spend Management product: their API spend with the model providers, directly and through AWS, GCP, Azure and the routers. It shows only the latest week and the same week a month earlier, with shares, blended prices and the change in total spend and volume; <b>Ramp publishes no dollar totals</b>. Each daily run now stores both weeks, so the history fills in from here; earlier weeks come only from what Ramp itself published (archived copies of the page could not be read from this environment), and the rest are left blank rather than estimated.`;
+  const key = RP.metric==='vol' ? 'volume_share' : 'spend_share';
+  const labs=['anthropic','openai','x-ai','google','cursor','typesafe'];
+  stackChart('rpChart', slots, s=>{ const r=byWk[s]; if (!r || !r[key]) return null; const parts=labs.filter(k=>r[key][k]!=null).map((k,i)=>({k,l:labName(k),v:r[key][k],c:labColour(k,i+3)}));
+    const listed=parts.reduce((a,p)=>a+p.v,0); if (listed<99.95) parts.push({k:'rest',l:'not listed by Ramp',v:100-listed,c:'#cfcec8'});
+    const rows=parts.map(p=>`<span style="color:${p.c}">&#9632;</span> ${esc(p.l)}: <b>${pctS(p.v)}</b>`).join('<br>');
+    const pr=r.price_per_m||{};
+    return {parts, sub: pr.combined!=null? '$'+pr.combined.toFixed(2)+'/M' : '', tip:`<b>Week ending ${esc(r.week_ending)}</b> &middot; share of token ${RP.metric==='vol'?'volume':'spend'}<br><br>${rows}${pr.combined!=null?`<br><br>blended price $${pr.combined.toFixed(2)}/M (OpenAI $${(pr.openai||0).toFixed(2)}, Anthropic $${(pr.anthropic||0).toFixed(2)})`:''}${r.spend_change_pct!=null?`<br>total token spend ${r.spend_change_pct>=0?'+':''}${r.spend_change_pct}%, volume ${r.volume_change_pct>=0?'+':''}${r.volume_change_pct}% on the week ending ${esc(r.compared_with)}`:''}<br><span class="small">${esc(r.source||'')}</span>`}; }, {emptySub: s=>{ const a=(R.anchors||[]).find(a=>a.week_ending && addDays(a.week_ending,-6)===s); return a? '$'+a.price_per_m.toFixed(2)+'/M*' : ''; }});
+  $('rpLegend').innerHTML = labs.slice(0,5).map((k,i)=>`<span style="--c:${labColour(k,i+3)}">${esc(labName(k))}</span>`).join('')+`<span style="--c:#cfcec8">not listed by Ramp (an 11 Oct reading lists only Anthropic and OpenAI)</span><span class="small" style="--c:transparent">dashed slot = no reading recovered &middot; label under a bar = blended price per M tokens (* from Ramp's monthly letter)</span>`;
+  const g=ws.filter(r=>r.spend_change_pct!=null).pop(), pr=(lastFull||{}).price_per_m||{};
+  $('rpKpis').innerHTML = kpi(`Anthropic, week ending ${esc(last.week_ending)}`, pctS(last.spend_share.anthropic), `of businesses' token spend${last.volume_share?`; ${pctS(last.volume_share.anthropic)} of volume`:''}`)
+    + kpi('OpenAI', pctS(last.spend_share.openai), `of token spend${last.volume_share?`; ${pctS(last.volume_share.openai)} of volume`:''}`)
+    + kpi('Blended price', pr.combined!=null?'$'+pr.combined.toFixed(2)+'/M':'—', `OpenAI & Anthropic per M tokens (OpenAI $${(pr.openai||0).toFixed(2)}, Anthropic $${(pr.anthropic||0).toFixed(2)}); $0.68 in early Sep, $1.15 at the March peak`)
+    + kpi('Change on the month', g? `${g.spend_change_pct>=0?'+':''}${g.spend_change_pct}%` : '—', g? `total token spend, week ending ${esc(g.week_ending)} vs ${esc(g.compared_with)}; volume ${g.volume_change_pct>=0?'+':''}${g.volume_change_pct}%` : '');
+  $('rpNote').innerHTML = `Volume has grown about twice as fast as spend in each reading (+${(g||{}).volume_change_pct}% against +${(g||{}).spend_change_pct}% in the latest), the same price decline Ramp describes in its letters: the blended price per million tokens fell from $1.15 in March to $0.68 in early September and $${(pr.combined||0).toFixed(2)} by the week ending ${esc((lastFull||{}).week_ending||'')}. Ramp's growth figures compare single weeks a month apart and swing widely (its monthly figures for August to October show spend roughly flat), so they are better read as direction than as a trend. Ramp revises past weeks when a business connects a new provider; this dashboard keeps the latest reading of each week and counts revisions.`;
+  let t=`<tr><th class="t">Week of</th><th class="t">Week ending</th><th>Anthropic<br><span class="small">spend / volume</span></th><th>OpenAI<br><span class="small">spend / volume</span></th><th>xAI<br><span class="small">spend / volume</span></th><th>Google<br><span class="small">spend / volume</span></th><th>Blended $/M<br><span class="small">all / OpenAI / Anthropic</span></th><th>Spend on the month</th><th>Volume on the month</th><th class="t">Source</th></tr>`;
+  const sv=(r,k)=> `${pctS((r.spend_share||{})[k])} / ${pctS((r.volume_share||{})[k])}`;
+  const anc={}; for (const a of (R.anchors||[])) if (a.week_ending && a.price_per_m!=null) anc[addDays(a.week_ending,-6)]=a;
+  for (const s of [...slots].reverse()){ const r=byWk[s];
+    if (!r){ t+=`<tr><td class="t">${esc(s)}</td><td class="t">${esc(addDays(s,6))}</td><td colspan="8" class="small" style="color:var(--ink3);text-align:left">no reading recovered${anc[s]?` &middot; Ramp's letter gives a blended price of $${anc[s].price_per_m.toFixed(2)}/M for this week`:''}</td></tr>`; continue; }
+    const p=r.price_per_m||{};
+    t+=`<tr><td class="t">${esc(s)}</td><td class="t">${esc(r.week_ending)}</td><td><b>${sv(r,'anthropic')}</b></td><td><b>${sv(r,'openai')}</b></td><td>${sv(r,'x-ai')}</td><td>${sv(r,'google')}</td><td>${p.combined!=null?`$${p.combined.toFixed(2)} / $${(p.openai||0).toFixed(2)} / $${(p.anthropic||0).toFixed(2)}`:'—'}</td><td>${r.spend_change_pct!=null?(r.spend_change_pct>=0?'+':'')+r.spend_change_pct+'%':'—'}</td><td>${r.volume_change_pct!=null?(r.volume_change_pct>=0?'+':'')+r.volume_change_pct+'%':'—'}</td><td class="t small">${esc(r.source||'')}${r.revisions?` &middot; revised ${r.revisions}×`:''}</td></tr>`; }
+  $('rpTable').innerHTML=t;
+  $('rpAnchors').innerHTML = `<tr><th class="t">Letter</th><th class="t">What Ramp reported</th><th class="t">Source</th></tr>` + (R.anchors||[]).map(x=>`<tr><td class="t">${esc(x.date)}</td><td class="t small">${esc(x.fact)}</td><td class="t small"><a href="${esc(x.url)}" target="_blank">${esc(x.url.replace('https://',''))}</a></td></tr>`).join('');
+}
+
 
 // ============================================================================================ market history
 const MKT = {res:'weekly', hidden:new Set()};
@@ -1811,7 +2035,13 @@ document.querySelectorAll('#segVol .btn').forEach(el=> el.addEventListener('clic
 document.querySelectorAll('#segRevMetric .btn').forEach(el=> el.addEventListener('click', ()=>{ REV.metric=el.dataset.v; renderRevenue(); }));
 document.querySelectorAll('#segRevBy .btn').forEach(el=> el.addEventListener('click', ()=>{ REV.by=el.dataset.v; renderRevenue(); }));
 $('revWeek').addEventListener('change', e=>{ REV.week=e.target.value; renderRevModels(); });
+document.querySelectorAll('#segVgMetric .btn').forEach(el=> el.addEventListener('click', ()=>{ VG.metric=el.dataset.v; renderVercel(); }));
+document.querySelectorAll('#segVgBy .btn').forEach(el=> el.addEventListener('click', ()=>{ VG.by=el.dataset.v; renderVercel(); }));
+document.querySelectorAll('#segVgRange .btn').forEach(el=> el.addEventListener('click', ()=>{ VG.range=el.dataset.v; renderVercel(); }));
+$('vgWeek').addEventListener('change', e=>{ VG.week=e.target.value; renderVgModels(); });
+document.querySelectorAll('#segRpMetric .btn').forEach(el=> el.addEventListener('click', ()=>{ RP.metric=el.dataset.v; renderRamp(); }));
 renderHeader(); renderControls(); renderMethod(); renderAnchors(); renderAll(); selfCheck(); renderRevenue();
+for (const [fn,name] of [[renderVercel,'vercel'],[renderRamp,'ramp'],[()=>{renderCrossSource('vercel'); renderCrossSource('ramp');},'cross-source']]) { try { fn(); } catch (e) { console.error(name+' page failed', e); } }
 showPage(PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'compare');
 </script>
 </body>

@@ -1,0 +1,99 @@
+{
+ "readings": {
+  "2026-10-11": {
+   "week_ending": "2026-10-11",
+   "compared_with": "2026-09-13",
+   "spend_share": {
+    "anthropic": 60.1,
+    "openai": 36.4
+   },
+   "spend_change_pct": 23.0,
+   "volume_change_pct": 52.4,
+   "read_on": "2026-10-26",
+   "source": "the Ramp AI Index page as read on 2026-10-26 while this dashboard was being built; only these figures were recorded"
+  },
+  "2026-10-18": {
+   "week_ending": "2026-10-18",
+   "spend_share": {
+    "anthropic": 56.9,
+    "openai": 38.5,
+    "x-ai": 2.2,
+    "google": 2.0,
+    "cursor": 0.1
+   },
+   "volume_share": {
+    "anthropic": 57.5,
+    "openai": 39.6,
+    "x-ai": 1.2,
+    "google": 1.2,
+    "typesafe": 0.0
+   },
+   "price_per_m": {
+    "combined": 0.51,
+    "openai": 0.45,
+    "anthropic": 0.55
+   },
+   "read_on": "2026-11-30",
+   "source": "Ramp AI Index page, comparison column",
+   "revisions": 0,
+   "first_read": "2026-11-30"
+  },
+  "2026-11-15": {
+   "week_ending": "2026-11-15",
+   "compared_with": "2026-10-18",
+   "spend_share": {
+    "anthropic": 58.7,
+    "openai": 37.2,
+    "x-ai": 2.4,
+    "google": 1.4,
+    "cursor": 0.1
+   },
+   "volume_share": {
+    "anthropic": 59.4,
+    "openai": 37.7,
+    "x-ai": 1.4,
+    "google": 0.9,
+    "typesafe": 0.2
+   },
+   "price_per_m": {
+    "combined": 0.45,
+    "openai": 0.38,
+    "anthropic": 0.5
+   },
+   "spend_change_pct": 12.0,
+   "volume_change_pct": 27.2,
+   "read_on": "2026-11-30",
+   "source": "Ramp AI Index page, latest week",
+   "revisions": 0,
+   "first_read": "2026-11-30"
+  }
+ },
+ "note": "Ramp AI Index token table: businesses' API token spend and volume by provider (Ramp AI Spend Management), the latest week against the same week a month earlier. Shares, blended prices and growth only; Ramp publishes no dollar totals.",
+ "source": "https://ramp.com/data/ai-index",
+ "read_on": "2026-11-30",
+ "refreshed_at": "2026-11-30T13:52:23",
+ "anchors": [
+  {
+   "date": "2026-08-12",
+   "fact": "Over the last month Fable 5 made up 6% of tokens businesses bought from Anthropic and 11.4% of dollars spent on Anthropic models; GPT-5.6 Sol made up 25% of OpenAI tokens and 23% of OpenAI spend.",
+   "url": "https://ramp.com/data/ai-index-august-2026"
+  },
+  {
+   "date": "2026-09-09",
+   "fact": "Ramp's effective price per million tokens (OpenAI and Anthropic) fell 41% to $0.68 'as of this week', from the 2026 peak of $1.15 in March. Frontier models (Opus, Fable, Sol) took 45% of tokens, down from a 53% peak in August.",
+   "url": "https://ramp.com/data/ai-index-sept-2026",
+   "price_per_m": 0.68,
+   "week_ending": "2026-09-06"
+  },
+  {
+   "date": "2026-10-14",
+   "fact": "August and September were two straight months of virtually no growth in token spend; spend rose at the beginning of October to a new peak 1.5% above the August peak, while token volumes kept rising.",
+   "url": "https://ramp.com/data/ai-index-oct-2026"
+  },
+  {
+   "date": "2026-11-11",
+   "fact": "In October token spend grew 2.1% month on month for OpenAI and 0.5% for Anthropic; the average price per million tokens fell 21% over the month; Opus, Fable, Sol and Astra took 69.5% of spend, up from 67.7%.",
+   "url": "https://ramp.com/data/ai-index-nov-2026"
+  }
+ ]
+}

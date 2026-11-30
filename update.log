@@ -7928,3 +7928,23 @@
 2026-11-30 08:55:45  == infographic
 2026-11-30 08:55:45     infographic.html written: capex $44.8B, ROIC rent 25.5% / lab 51.0% / open 54.3% / AWS 65.9% at default dials
 2026-11-30 08:55:45  done. all steps clean
+2026-11-30 13:50:48  run: --only build
+2026-11-30 13:50:48  == build
+2026-11-30 13:50:48  roic history: roic_history.csv now holds 69 daily rows (2026-09-08 to 2026-11-30)
+2026-11-30 13:50:50  roic history restated on today's assumptions: 69 rows (59 re-run from snapshots) -> roic_history_restated.csv
+2026-11-30 13:50:50  build: dashboard.html  rent $5.06/GPU-hr (ROIC 25.5%, y1 61.4%)  serve/anthropic $7.97 (ROIC 51.0%)  serve/openai $6.37 (ROIC 37.1%)  serve/open-only $8.35 (ROIC 54.3%)  serve/open-peak $9.58 (ROIC 65.0%)  serve/aws $9.68 (ROIC 65.9%)  frontier 27% of tokens; 94% of open traffic unbenchmarked
+2026-11-30 13:50:50  done. all steps clean
+2026-11-30 13:52:18  run: --only vercel
+2026-11-30 13:52:18  == vercel
+2026-11-30 13:52:22     vercel gateway: 62 weeks from 2025-09-29; week of 2026-11-23 spend shares anthropic 51.3%, openai 14.7%, google 10.4%
+2026-11-30 13:52:22  done. all steps clean
+2026-11-30 13:52:22  run: --only ramp
+2026-11-30 13:52:22  == ramp
+2026-11-30 13:52:23     ramp tokens: week ending 2026-11-15 spend Anthropic 58.7%, OpenAI 37.2%; blended $0.45/M; spend +12.0%, volume +27.2% on the week ending 2026-10-18; 3 weeks held
+2026-11-30 13:52:23  done. all steps clean
+2026-11-30 13:52:23  run: --only build
+2026-11-30 13:52:23  == build
+2026-11-30 13:52:23  roic history: roic_history.csv now holds 69 daily rows (2026-09-08 to 2026-11-30)
+2026-11-30 13:52:25  roic history restated on today's assumptions: 69 rows (59 re-run from snapshots) -> roic_history_restated.csv
+2026-11-30 13:52:25  build: dashboard.html  rent $5.06/GPU-hr (ROIC 25.5%, y1 61.4%)  serve/anthropic $7.97 (ROIC 51.0%)  serve/openai $6.37 (ROIC 37.1%)  serve/open-only $8.35 (ROIC 54.3%)  serve/open-peak $9.58 (ROIC 65.0%)  serve/aws $9.68 (ROIC 65.9%)  frontier 27% of tokens; 94% of open traffic unbenchmarked
+2026-11-30 13:52:25  done. all steps clean
