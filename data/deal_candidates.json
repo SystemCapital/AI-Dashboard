@@ -2564,6 +2564,26 @@
    "first_seen": "2026-11-27",
    "status": "new",
    "matched_contract": "Sharon AI - unnamed global AI lab (New Zealand)"
+  },
+  {
+   "title": "Google Seeks More SpaceX AI Computing Capacity Beyond $30 Billion Deal, Musk Says",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3pLUEpncURHeXZJNWc1OHVMd19aTEs3dDNELWZGOHJZWWZQX1o4VTQtWWplczRYYnY1YzI4bldQemxYdVBuRWdydVROU25temNKQTdUbjFHWU0tV19hV3JsQ0phdTRCZnFralh5c3FST3hDVVUzbjhCT2puQVYzOUxnTWdmUW9xdmxrYjVtZDlReG96OWNWYjZ1enMxM3lLNWZPb1JQYXI?oc=5",
+   "source": "FinanceFeeds",
+   "published": "2026-11-29",
+   "channel": "news",
+   "value_usd_b": 30.0,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "Google",
+    "SpaceX"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "matched_contract": "SpaceX/xAI - Google (Colossus 2 bridge capacity)"
   }
  ],
  "scanned_on": "2026-11-30",

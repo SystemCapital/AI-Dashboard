@@ -3314,58 +3314,115 @@
    ]
   },
   "2026-11-23": {
-   "total": 248345904856205,
-   "closed": 13786030734608,
-   "open": 163268151146654,
-   "others": 71291722974943,
+   "total": 252183677642168,
+   "closed": 13940312450055,
+   "open": 165895944960546,
+   "others": 72347420231567,
    "partial": false,
    "read_on": "2026-11-30",
-   "closed_min": 0.05551,
-   "closed_max": 0.34258,
+   "closed_min": 0.05528,
+   "closed_max": 0.34216,
    "models": [
     [
      "DeepSeek: DeepSeek V4.1 Flash 1017",
-     98045721245133,
+     99994345371909,
      "open"
     ],
     [
      "Tencent: Hy4 flash",
-     26500351436739,
+     26588993341467,
      "open"
     ],
     [
      "DeepSeek: DeepSeek V4.1 Flash",
-     13309692151037,
+     13494135965566,
      "open"
     ],
     [
      "Z.ai: GLM 5.3 Flash",
-     11773958398617,
+     11978154079775,
      "open"
     ],
     [
      "OpenAI: GPT-6 Luna (batch)",
-     7303842188470,
+     7385993206792,
      "closed"
     ],
     [
      "Anthropic: Claude Opus 5.5",
-     6482188546138,
+     6554319243263,
      "closed"
     ],
     [
      "MiniMax: MiniMax M3.1 Flash",
-     4686506937144,
+     4758799548685,
      "open"
     ],
     [
      "MoonshotAI: Kimi K3.1 Pro (batch)",
-     4648739662637,
+     4711866177005,
      "open"
     ],
     [
      "Z.ai: GLM 5.3 (batch)",
-     4303181315347,
+     4369650476139,
+     "open"
+    ]
+   ]
+  },
+  "2026-11-30": {
+   "total": 3415024889933,
+   "closed": 137101420278,
+   "open": 2372976228210,
+   "others": 904947241445,
+   "partial": true,
+   "read_on": "2026-11-30",
+   "closed_min": 0.04015,
+   "closed_max": 0.30514,
+   "models": [
+    [
+     "DeepSeek: DeepSeek V4.1 Flash 1017",
+     1473735221328,
+     "open"
+    ],
+    [
+     "Tencent: Hy4 flash",
+     394988035062,
+     "open"
+    ],
+    [
+     "Z.ai: GLM 5.3 Flash",
+     166651279355,
+     "open"
+    ],
+    [
+     "DeepSeek: DeepSeek V4.1 Flash",
+     147764135388,
+     "open"
+    ],
+    [
+     "MiniMax: MiniMax M3.1 Flash",
+     75022973001,
+     "open"
+    ],
+    [
+     "OpenAI: GPT-6 Luna (batch)",
+     70749421222,
+     "closed"
+    ],
+    [
+     "Anthropic: Claude Opus 5.5",
+     66351999056,
+     "closed"
+    ],
+    [
+     "Z.ai: GLM 5.3 (batch)",
+     58388379095,
+     "open"
+    ],
+    [
+     "NVIDIA: Nemotron 3 Ultra",
+     56426204981,
      "open"
     ]
    ]
@@ -7664,83 +7721,83 @@
   },
   "2026-11-30": {
    "read_on": "2026-11-30",
-   "data_through": "2026-11-28",
+   "data_through": "2026-11-29",
    "source": "live: every model in the weekly ranking",
-   "rows": 699,
+   "rows": 702,
    "tokens": {
     "closed": [
-     52323221245155,
-     1819595843469
+     53457769247395,
+     1846765456275
     ],
     "open": [
-     189689037839332,
-     3292127788827
+     193542208551872,
+     3336934386626
     ],
     "unknown": [
      0,
      0
     ]
    },
-   "closed_share_all": 0.21909,
-   "closed_share_out": 0.35597,
+   "closed_share_all": 0.2193,
+   "closed_share_out": 0.35626,
    "unknown_share": 0.0,
-   "total_tokens": 247123982716783,
+   "total_tokens": 252183677642168,
    "top": {
     "closed": [
      [
       "OpenAI: GPT-6 Luna (batch)",
-      0.0301
+      0.0295
      ],
      [
       "Anthropic: Claude Opus 5.5",
-      0.0261
+      0.026
      ],
      [
       "TypeSafe: Jev 1.13",
-      0.014
-     ],
-     [
-      "Meta: Muse Spark 1.3 Contributor",
       0.0138
      ],
      [
-      "Anthropic: Claude Haiku 5.5",
-      0.0128
+      "Meta: Muse Spark 1.3 Contributor",
+      0.0137
      ],
      [
-      "Anthropic: Claude Sonnet 5.5",
-      0.0105
+      "Anthropic: Claude Haiku 5.5",
+      0.0125
+     ],
+     [
+      "Google: Gemini 4 Neon (batch)",
+      0.0125
      ]
     ],
     "open": [
      [
       "DeepSeek: DeepSeek V4.1 Flash 1017",
-      0.3669
+      0.3967
      ],
      [
       "Tencent: Hy4 flash",
-      0.1247
+      0.1054
      ],
      [
       "DeepSeek: DeepSeek V4.1 Flash",
-      0.0558
+      0.0536
      ],
      [
       "Z.ai: GLM 5.3 Flash",
-      0.0494
+      0.0475
      ],
      [
       "MiniMax: MiniMax M3.1 Flash",
-      0.0193
+      0.0189
      ],
      [
       "MoonshotAI: Kimi K3.1 Pro (batch)",
-      0.019
+      0.0187
      ]
     ]
    }
   }
  },
- "refreshed_at": "2026-11-30T08:54:13",
+ "refreshed_at": "2026-11-30T13:55:16",
  "backfill": "Built on 2026-10-13: weeks from OpenRouter's Top Models chart as read that day (53 weeks, 13 Oct 2025 to 12 Oct 2026); reads from the weekly rankings this project saved (4 Sep archive, top 76 models; daily snapshots from 28 Sep, top 250 models) classified with OpenRouter's catalog of 13 Oct 2026 and the registry, and the full ranking read on 13 Oct."
 }
