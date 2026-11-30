@@ -3314,10 +3314,10 @@
    ]
   },
   "2026-11-23": {
-   "total": 252183677642168,
+   "total": 252183720861729,
    "closed": 13940312450055,
    "open": 165895944960546,
-   "others": 72347420231567,
+   "others": 72347463451128,
    "partial": false,
    "read_on": "2026-11-30",
    "closed_min": 0.05528,
@@ -3371,58 +3371,58 @@
    ]
   },
   "2026-11-30": {
-   "total": 3415024889933,
-   "closed": 137101420278,
-   "open": 2372976228210,
-   "others": 904947241445,
+   "total": 5221000974727,
+   "closed": 207231181681,
+   "open": 3673425241444,
+   "others": 1340344551602,
    "partial": true,
    "read_on": "2026-11-30",
-   "closed_min": 0.04015,
-   "closed_max": 0.30514,
+   "closed_min": 0.03969,
+   "closed_max": 0.29641,
    "models": [
     [
      "DeepSeek: DeepSeek V4.1 Flash 1017",
-     1473735221328,
+     2275594719659,
      "open"
     ],
     [
      "Tencent: Hy4 flash",
-     394988035062,
+     634755951392,
      "open"
     ],
     [
      "Z.ai: GLM 5.3 Flash",
-     166651279355,
+     244626845891,
      "open"
     ],
     [
      "DeepSeek: DeepSeek V4.1 Flash",
-     147764135388,
+     235824919845,
      "open"
     ],
     [
      "MiniMax: MiniMax M3.1 Flash",
-     75022973001,
+     113528771092,
      "open"
     ],
     [
      "OpenAI: GPT-6 Luna (batch)",
-     70749421222,
+     103751082829,
      "closed"
     ],
     [
      "Anthropic: Claude Opus 5.5",
-     66351999056,
+     103480098852,
      "closed"
     ],
     [
-     "Z.ai: GLM 5.3 (batch)",
-     58388379095,
+     "NVIDIA: Nemotron 3 Ultra",
+     86506697677,
      "open"
     ],
     [
-     "NVIDIA: Nemotron 3 Ultra",
-     56426204981,
+     "Z.ai: GLM 5.3 (batch)",
+     82587335888,
      "open"
     ]
    ]
@@ -7726,12 +7726,12 @@
    "rows": 702,
    "tokens": {
     "closed": [
-     53457769247395,
-     1846765456275
+     53457806827828,
+     1846770878287
     ],
     "open": [
-     193542208551872,
-     3336934386626
+     193542208590658,
+     3336934564956
     ],
     "unknown": [
      0,
@@ -7741,7 +7741,7 @@
    "closed_share_all": 0.2193,
    "closed_share_out": 0.35626,
    "unknown_share": 0.0,
-   "total_tokens": 252183677642168,
+   "total_tokens": 252183720861729,
    "top": {
     "closed": [
      [
@@ -7798,6 +7798,6 @@
    }
   }
  },
- "refreshed_at": "2026-11-30T13:55:16",
+ "refreshed_at": "2026-11-30T14:45:02",
  "backfill": "Built on 2026-10-13: weeks from OpenRouter's Top Models chart as read that day (53 weeks, 13 Oct 2025 to 12 Oct 2026); reads from the weekly rankings this project saved (4 Sep archive, top 76 models; daily snapshots from 28 Sep, top 250 models) classified with OpenRouter's catalog of 13 Oct 2026 and the registry, and the full ranking read on 13 Oct."
 }

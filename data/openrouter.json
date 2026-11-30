@@ -1,7 +1,7 @@
 {
  "schema": "openrouter-snapshot/1",
  "basis": "measured",
- "fetched_at": "2026-11-30T02:55:16Z",
+ "fetched_at": "2026-11-30T03:45:01Z",
  "read_on": "2026-11-30",
  "week_date": "2026-11-29 00:00:00",
  "source": {
@@ -4222,9 +4222,9 @@
    [
     "mistralai/mistral-nemo",
     "standard",
-    422275299131,
-    21437647051,
-    187404284
+    422275337917,
+    21437825381,
+    187404286
    ],
    [
     "perplexity/pplx-decider-v1.2-20261016",
@@ -4663,9 +4663,9 @@
    [
     "openai/gpt-6-luna-20260922",
     "batch",
-    44821856044,
-    5244446939,
-    8354446
+    44859156825,
+    5249450121,
+    8360726
    ],
    [
     "anthropic/claude-4.5-sonnet-20250929",
@@ -4691,9 +4691,9 @@
    [
     "anthropic/claude-haiku-5.5-20261007",
     "batch",
-    40592538676,
-    6748920116,
-    6871965
+    40592552910,
+    6748920961,
+    6872005
    ],
    [
     "qwen/qwen3-235b-a22b-07-25",
@@ -5608,557 +5608,17 @@
   ]
  },
  "catalog": {
-  "openai/gpt-4.1-2025-04-14": [
-   "openai/gpt-4.1",
-   "OpenAI: GPT-4.1",
+  "voyageai/rerank-2.5-lite-20260727": [
+   "mongodb/rerank-2.5-lite",
+   "VoyageAI by MongoDB: rerank-2.5-lite",
    "",
-   "openai"
+   "mongodb"
   ],
-  "tencent/hy3-20260706": [
-   "tencent/hy3",
-   "Tencent: Hy3",
-   "tencent/Hy3",
-   "tencent"
-  ],
-  "openai/gpt-6-luna-decisions-20261006": [
-   "openai/gpt-6-luna-decisions",
-   "OpenAI: GPT-6 Luna Decisions",
-   "",
-   "openai"
-  ],
-  "amazon/nova-micro-v1": [
-   "amazon/nova-micro-v1",
-   "Amazon: Nova Micro 1.0",
-   "",
-   "amazon"
-  ],
-  "qwen/qwen3.7-plus-20260602": [
-   "qwen/qwen3.7-plus",
-   "Qwen: Qwen3.7 Plus",
-   "",
-   "qwen"
-  ],
-  "qwen/qwen3-coder-30b-a3b-instruct": [
-   "qwen/qwen3-coder-30b-a3b-instruct",
-   "Qwen: Qwen3 Coder 30B A3B Instruct",
-   "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-   "qwen"
-  ],
-  "tencent/hy4-20261104": [
-   "tencent/hy4",
-   "Tencent: Hy4",
-   "tencent/Hy4",
-   "tencent"
-  ],
-  "openai/gpt-oss-safeguard-20b": [
-   "openai/gpt-oss-safeguard-20b",
-   "OpenAI: gpt-oss-safeguard-20b",
-   "openai/gpt-oss-safeguard-20b",
-   "openai"
-  ],
-  "openai/gpt-4.1-mini-2025-04-14": [
-   "openai/gpt-4.1-mini",
-   "OpenAI: GPT-4.1 Mini",
-   "",
-   "openai"
-  ],
-  "recursive/flint-v1.0-20261021": [
-   "recursive/flint-v1.0",
-   "Recursive: Flint (free)",
-   "RecursiveSI/flint",
-   "recursive"
-  ],
-  "openai/gpt-5.6-terra-20260709": [
-   "openai/gpt-5.6-terra",
-   "OpenAI: GPT-5.6 Terra (batch)",
-   "",
-   "openai"
-  ],
-  "openai/gpt-6.1-terra-20261026": [
-   "openai/gpt-6.1-terra",
-   "OpenAI: GPT-6.1 Terra",
-   "",
-   "openai"
-  ],
-  "cloudflare/clef": [
-   "cloudflare/clef",
-   "Cloudflare: Clef",
-   "Cloudflare/clef",
-   "cloudflare"
-  ],
-  "scaledown/extract-20260928": [
-   "scaledown/extract",
-   "ScaleDown: Extract",
-   "",
-   "scaledown"
-  ],
-  "qwen/qwen3.8-flash-20260826": [
-   "qwen/qwen3.8-flash",
-   "Qwen: Qwen3.8 Flash",
-   "Qwen/Qwen3.8-Flash-Next",
-   "qwen"
-  ],
-  "particle-ai/particle-1-20261027": [
-   "particle-ai/particle-1",
-   "Particle AI: Particle-1",
-   "",
-   "particle-ai"
-  ],
-  "thinkingmachines/inkling-2-small-20261107": [
-   "thinkingmachines/inkling-2-small",
-   "Thinking Machines: Inkling 2 Small",
-   "thinkingmachines/Inkling-2-Small",
-   "thinkingmachines"
-  ],
-  "tencent/hy4-flash-20261116": [
-   "tencent/hy4-flash",
-   "Tencent: Hy4 flash",
-   "tencent/Hy4-flash",
-   "tencent"
-  ],
-  "xiaomi/mimo-v2.6-flash-20260921": [
-   "xiaomi/mimo-v2.6-flash",
-   "Xiaomi: MiMo-V2.6-Flash",
-   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+  "xiaomi/mimo-v2.6-pro-20260921": [
+   "xiaomi/mimo-v2.6-pro",
+   "Xiaomi: MiMo-V2.6-Pro",
+   "XiaomiMiMo/MiMo-V2.6-Pro-RL",
    "xiaomi"
-  ],
-  "liquid/d1.1-20261027": [
-   "liquid/d1.1",
-   "LiquidAI: d1.1",
-   "",
-   "liquid"
-  ],
-  "anthropic/claude-opus-5.5-20260921": [
-   "anthropic/claude-opus-5.5",
-   "Anthropic: Claude Opus 5.5",
-   "",
-   "anthropic"
-  ],
-  "qwen/qwen3.5-35b-a3b-20260224": [
-   "qwen/qwen3.5-35b-a3b",
-   "Qwen: Qwen3.5-35B-A3B",
-   "Qwen/Qwen3.5-35B-A3B",
-   "qwen"
-  ],
-  "google/gemini-3.1-flash-image-20260528": [
-   "google/gemini-3.1-flash-image",
-   "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
-   "",
-   "google"
-  ],
-  "dots-studio/dots-3-note-preview-20260813": [
-   "dots-studio/dots-3-note-preview",
-   "Dots Studio: Dots3-Note Preview",
-   "dots-studio/dots3-note-prev",
-   "dots-studio"
-  ],
-  "google/gemini-3.1-flash-lite-20260507": [
-   "google/gemini-3.1-flash-lite",
-   "Google: Gemini 3.1 Flash Lite (batch)",
-   "",
-   "google"
-  ],
-  "openai/gpt-5.2-20251211": [
-   "openai/gpt-5.2",
-   "OpenAI: GPT-5.2 (batch)",
-   "",
-   "openai"
-  ],
-  "reflection/beam-1.0-501b-a23b-20261016": [
-   "reflection/beam-1.0-501b-a23b",
-   "Reflection: Beam 1.0 501B A23B",
-   "reflection/Beam-1.0-501B-A23B",
-   "reflection"
-  ],
-  "ibm-granite/granite-4.2-8b-20260831": [
-   "ibm-granite/granite-4.2-8b",
-   "IBM: Granite 4.2 8B",
-   "ibm-granite/granite-4.2-8b",
-   "ibm-granite"
-  ],
-  "liquid/d1.2-20261116": [
-   "liquid/d1.2",
-   "LiquidAI: d1.2",
-   "",
-   "liquid"
-  ],
-  "openai/text-embedding-3-large": [
-   "openai/text-embedding-3-large",
-   "OpenAI: Text Embedding 3 Large",
-   "",
-   "openai"
-  ],
-  "meta/muse-spark-1.3-contributor-20260902": [
-   "meta/muse-spark-1.3-contributor",
-   "Meta: Muse Spark 1.3 Contributor",
-   "",
-   "meta"
-  ],
-  "deepseek/deepseek-chat-v3.1": [
-   "deepseek/deepseek-chat-v3.1",
-   "DeepSeek: DeepSeek V3.1",
-   "deepseek-ai/DeepSeek-V3.1",
-   "deepseek"
-  ],
-  "qwen/qwen3-vl-235b-a22b-instruct": [
-   "qwen/qwen3-vl-235b-a22b-instruct",
-   "Qwen: Qwen3 VL 235B A22B Instruct",
-   "Qwen/Qwen3-VL-235B-A22B-Instruct",
-   "qwen"
-  ],
-  "openai/gpt-6.2-astra-pro-20261117": [
-   "openai/gpt-6.2-astra-pro",
-   "OpenAI: GPT-6.2 Astra Pro",
-   "",
-   "openai"
-  ],
-  "openai/gpt-5-mini-2025-08-07": [
-   "openai/gpt-5-mini",
-   "OpenAI: GPT-5 Mini (batch)",
-   "",
-   "openai"
-  ],
-  "openai/gpt-6-astra-20260903": [
-   "openai/gpt-6-astra",
-   "OpenAI: GPT-6 Astra",
-   "",
-   "openai"
-  ],
-  "liquid/d1-ultra-20261015": [
-   "liquid/d1-ultra",
-   "LiquidAI: d1-ultra",
-   "",
-   "liquid"
-  ],
-  "openai/gpt-5.3-codex-20260224": [
-   "openai/gpt-5.3-codex",
-   "OpenAI: GPT-5.3-Codex",
-   "",
-   "openai"
-  ],
-  "meta/muse-ember-20261109": [
-   "meta/muse-ember",
-   "Meta: Muse Ember",
-   "",
-   "meta"
-  ],
-  "qwen/qwen3.5-9b-20260310": [
-   "qwen/qwen3.5-9b",
-   "Qwen: Qwen3.5-9B",
-   "Qwen/Qwen3.5-9B",
-   "qwen"
-  ],
-  "qwen/qwen3.6-35b-a3b-20260415": [
-   "qwen/qwen3.6-35b-a3b",
-   "Qwen: Qwen3.6 35B A3B",
-   "Qwen/Qwen3.6-35B-A3B",
-   "qwen"
-  ],
-  "meta/muse-wonder-20261012": [
-   "meta/muse-wonder",
-   "Meta: Muse Wonder",
-   "",
-   "meta"
-  ],
-  "perplexity/pplx-decider-v1.3-20261112": [
-   "perplexity/pplx-decider-v1.3",
-   "Perplexity: Decider V1.3 (free)",
-   "",
-   "perplexity"
-  ],
-  "google/gemma-4-26b-a4b-it-20260403": [
-   "google/gemma-4-26b-a4b-it",
-   "Google: Gemma 4 26B A4B ",
-   "google/gemma-4-26B-A4B-it",
-   "google"
-  ],
-  "microsoft/microsoft-decision-1.1-20261117": [
-   "microsoft/microsoft-decision-1.1",
-   "Microsoft: Microsoft-Decision-1.1",
-   "",
-   "microsoft"
-  ],
-  "nace-ai/drex-max-20261016": [
-   "nace-ai/drex-max",
-   "Nace.AI: Drex Max",
-   "",
-   "nace-ai"
-  ],
-  "xiaomi/mimo-v2.6-flash-mopd-20260927": [
-   "xiaomi/mimo-v2.6-flash-mopd",
-   "Xiaomi: MiMo-V2.6-Flash-MOPD",
-   "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
-   "xiaomi"
-  ],
-  "thinkingmachines/inkling-20260715": [
-   "thinkingmachines/inkling",
-   "Thinking Machines: Inkling",
-   "thinkingmachines/Inkling",
-   "thinkingmachines"
-  ],
-  "x-ai/grok-4.5-20260708": [
-   "x-ai/grok-4.5",
-   "SpaceXSI: Grok 4.5",
-   "",
-   "x-ai"
-  ],
-  "openai/gpt-image-2.5-flare-20260908": [
-   "openai/gpt-image-2.5-flare",
-   "OpenAI: GPT Image 2.5 Flare",
-   "",
-   "openai"
-  ],
-  "qwen/qwen3-coder-next-2025-02-03": [
-   "qwen/qwen3-coder-next",
-   "Qwen: Qwen3 Coder Next",
-   "Qwen/Qwen3-Coder-Next",
-   "qwen"
-  ],
-  "openai/gpt-6-astra-pro-20260903": [
-   "openai/gpt-6-astra-pro",
-   "OpenAI: GPT-6 Astra Pro",
-   "",
-   "openai"
-  ],
-  "inclusionai/ling-3.2-flash-20261113": [
-   "inclusionai/ling-3.2-flash",
-   "inclusionAI: Ling 3.2 Flash",
-   "inclusionAI/Ling-3.2-flash",
-   "inclusionai"
-  ],
-  "openai/gpt-5-nano-2025-08-07": [
-   "openai/gpt-5-nano",
-   "OpenAI: GPT-5 Nano (batch)",
-   "",
-   "openai"
-  ],
-  "anthropic/claude-4.6-opus-20260205": [
-   "anthropic/claude-opus-4.6",
-   "Anthropic: Claude Opus 4.6",
-   "",
-   "anthropic"
-  ],
-  "google/gemini-embedding-2-preview": [
-   "google/gemini-embedding-2-preview",
-   "Google: Gemini Embedding 2 Preview",
-   "",
-   "google"
-  ],
-  "z-ai/glm-4.7-20251222": [
-   "z-ai/glm-4.7",
-   "Z.ai: GLM 4.7",
-   "zai-org/GLM-4.7",
-   "z-ai"
-  ],
-  "scaledown/classify-1-20260928": [
-   "scaledown/classify-1",
-   "ScaleDown: Classify-1",
-   "",
-   "scaledown"
-  ],
-  "google/gemini-2.5-flash-lite": [
-   "google/gemini-2.5-flash-lite",
-   "Google: Gemini 2.5 Flash Lite",
-   "",
-   "google"
-  ],
-  "qwen/qwen3-reranker-8b": [
-   "qwen/qwen3-reranker-8b",
-   "Qwen3 Reranker 8B",
-   "Qwen/Qwen3-Reranker-8B",
-   "qwen"
-  ],
-  "anthropic/claude-sonnet-5.5-20260928": [
-   "anthropic/claude-sonnet-5.5",
-   "Anthropic: Claude Sonnet 5.5",
-   "",
-   "anthropic"
-  ],
-  "meta/muse-glimmer-30b-20260810": [
-   "meta/muse-glimmer-30b",
-   "Meta: Muse Glimmer 30B",
-   "meta-models/Muse-Glimmer-30B",
-   "meta"
-  ],
-  "x-ai/grok-4.7-20260916": [
-   "x-ai/grok-4.7",
-   "SpaceXSI: Grok 4.7",
-   "",
-   "x-ai"
-  ],
-  "openai/gpt-6-luna-pro-20260922": [
-   "openai/gpt-6-luna-pro",
-   "OpenAI: GPT-6 Luna Pro (batch)",
-   "",
-   "openai"
-  ],
-  "thinkingmachines/inkling-2-mini-20261120": [
-   "thinkingmachines/inkling-2-mini",
-   "Thinking Machines: Inkling 2 Mini",
-   "thinkingmachines/Inkling-2-Mini",
-   "thinkingmachines"
-  ],
-  "meta-llama/llama-3.3-70b-instruct": [
-   "meta-llama/llama-3.3-70b-instruct",
-   "Meta: Llama 3.3 70B Instruct",
-   "meta-llama/Llama-3.3-70B-Instruct",
-   "meta-llama"
-  ],
-  "cohere/rerank-4-pro": [
-   "cohere/rerank-4-pro",
-   "Cohere: Rerank 4 Pro",
-   "",
-   "cohere"
-  ],
-  "nvidia/nemotron-3.5-super-vl-20261015": [
-   "nvidia/nemotron-3.5-super-vl",
-   "NVIDIA: Nemotron 3.5 Super VL",
-   "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-   "nvidia"
-  ],
-  "google/gemma-4-31b-it-20260402": [
-   "google/gemma-4-31b-it",
-   "Google: Gemma 4 31B",
-   "google/gemma-4-31B-it",
-   "google"
-  ],
-  "elevenlabs/eleven-v4-20260930": [
-   "elevenlabs/eleven-v4",
-   "ElevenLabs: Eleven v4",
-   "",
-   "elevenlabs"
-  ],
-  "elevenlabs/eleven-v3-20260930": [
-   "elevenlabs/eleven-v3",
-   "ElevenLabs: Eleven v3",
-   "",
-   "elevenlabs"
-  ],
-  "upstage/solar-pro4-20260810": [
-   "upstage/solar-pro4",
-   "Upstage: Solar Pro 4",
-   "",
-   "upstage"
-  ],
-  "thinkingmachines/inkling-small-20260730": [
-   "thinkingmachines/inkling-small",
-   "Thinking Machines: Inkling Small",
-   "thinkingmachines/Inkling-Small",
-   "thinkingmachines"
-  ],
-  "inclusionai/ling-3.1-flash-20261002": [
-   "inclusionai/ling-3.1-flash",
-   "inclusionAI: Ling 3.1 Flash",
-   "inclusionAI/Ling-3.1-flash",
-   "inclusionai"
-  ],
-  "anthropic/claude-haiku-5.5-20261007": [
-   "anthropic/claude-haiku-5.5",
-   "Anthropic: Claude Haiku 5.5",
-   "",
-   "anthropic"
-  ],
-  "nvidia/nemotron-3-ultra-550b-a55b-20260604": [
-   "nvidia/nemotron-3-ultra-550b-a55b",
-   "NVIDIA: Nemotron 3 Ultra",
-   "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-   "nvidia"
-  ],
-  "x-ai/grok-4.20-20260309": [
-   "x-ai/grok-4.20",
-   "SpaceXSI: Grok 4.20",
-   "",
-   "x-ai"
-  ],
-  "mistralai/ministral-8b-2512": [
-   "mistralai/ministral-8b-2512",
-   "Mistral: Ministral 3 8B 2512",
-   "mistralai/Ministral-3-8B-Instruct-2512",
-   "mistralai"
-  ],
-  "mistralai/mistral-large-4-0-20261006": [
-   "mistralai/mistral-large-4-0",
-   "Mistral: Mistral Large 4",
-   "mistralai/Mistral-Large-4-1T-A52B",
-   "mistralai"
-  ],
-  "radixark/daisyrose-27b-20261120": [
-   "radixark/daisyrose-27b",
-   "RadixArk: DaisyRose 27B",
-   "RadixArk/DaisyRose-27B",
-   "radixark"
-  ],
-  "openai/gpt-6.2-astra-20261117": [
-   "openai/gpt-6.2-astra",
-   "OpenAI: GPT-6.2 Astra",
-   "",
-   "openai"
-  ],
-  "meta-llama/llama-4-maverick-17b-128e-instruct": [
-   "meta-llama/llama-4-maverick",
-   "Meta: Llama 4 Maverick",
-   "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
-   "meta-llama"
-  ],
-  "qwen/qwen3-235b-a22b-07-25": [
-   "qwen/qwen3-235b-a22b-2507",
-   "Qwen: Qwen3 235B A22B Instruct 2507",
-   "Qwen/Qwen3-235B-A22B-Instruct-2507",
-   "qwen"
-  ],
-  "openai/gpt-5.6-luna-20260709": [
-   "openai/gpt-5.6-luna",
-   "OpenAI: GPT-5.6 Luna (batch)",
-   "",
-   "openai"
-  ],
-  "deepseek/deepseek-r1-0528": [
-   "deepseek/deepseek-r1-0528",
-   "DeepSeek: R1 0528",
-   "deepseek-ai/DeepSeek-R1-0528",
-   "deepseek"
-  ],
-  "openai/gpt-6-luna-20260922": [
-   "openai/gpt-6-luna",
-   "OpenAI: GPT-6 Luna (batch)",
-   "",
-   "openai"
-  ],
-  "scaledown/summarize-20260928": [
-   "scaledown/summarize",
-   "ScaleDown: Summarize",
-   "",
-   "scaledown"
-  ],
-  "google/gemma-3-12b-it": [
-   "google/gemma-3-12b-it",
-   "Google: Gemma 3 12B",
-   "google/gemma-3-12b-it",
-   "google"
-  ],
-  "google/gemini-3.5-flash-lite-20260721": [
-   "google/gemini-3.5-flash-lite",
-   "Google: Gemini 3.5 Flash Lite (batch)",
-   "",
-   "google"
-  ],
-  "heygen/heygen-decision-1-20261112": [
-   "heygen/heygen-decision-1",
-   "HeyGen: HeyGen Decision 1",
-   "",
-   "heygen"
-  ],
-  "google/gemini-3-pro-image-preview-20251120": [
-   "google/gemini-3-pro-image-preview",
-   "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-   "",
-   "google"
-  ],
-  "google/gemini-3-pro-image-20260528": [
-   "google/gemini-3-pro-image",
-   "Google: Nano Banana Pro (Gemini 3 Pro Image)",
-   "",
-   "google"
   ],
   "bytedance/seedance-2.0-20260414": [
    "bytedance/seedance-2.0",
@@ -6166,268 +5626,16 @@
    "",
    "bytedance"
   ],
-  "perplexity/pplx-decider-flash-v1.2-20261016": [
-   "perplexity/pplx-decider-flash-v1.2",
-   "Perplexity: Decider Flash V1.2",
-   "perplexity-ai/pplx-decider-flash-v1.2",
-   "perplexity"
-  ],
-  "google/gemini-3.5-flash-20260519": [
-   "google/gemini-3.5-flash",
-   "Google: Gemini 3.5 Flash (batch)",
+  "fish-audio/drama-3-20261013": [
+   "fish-audio/drama-3",
+   "Fish Audio: Drama 3",
    "",
-   "google"
+   "fish-audio"
   ],
-  "bytedance/seedance-2.5-20260807": [
-   "bytedance/seedance-2.5",
-   "ByteDance: Seedance 2.5",
+  "openai/gpt-6.1-terra-20261026": [
+   "openai/gpt-6.1-terra",
+   "OpenAI: GPT-6.1 Terra",
    "",
-   "bytedance"
-  ],
-  "z-ai/glm-5.1-20260406": [
-   "z-ai/glm-5.1",
-   "Z.ai: GLM 5.1",
-   "zai-org/GLM-5.1",
-   "z-ai"
-  ],
-  "google/gemini-3-flash-preview-20251217": [
-   "google/gemini-3-flash-preview",
-   "Google: Gemini 3 Flash Preview (batch)",
-   "",
-   "google"
-  ],
-  "openai/gpt-5.6-sol-20260709": [
-   "openai/gpt-5.6-sol",
-   "OpenAI: GPT-5.6 Sol (batch)",
-   "",
-   "openai"
-  ],
-  "nvidia/nemotron-3-nano-30b-a3b": [
-   "nvidia/nemotron-3-nano-30b-a3b",
-   "NVIDIA: Nemotron 3 Nano 30B A3B",
-   "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-   "nvidia"
-  ],
-  "perplexity/pplx-embed-v1-0.6B": [
-   "perplexity/pplx-embed-v1-0.6b",
-   "Perplexity: Embed V1 0.6B",
-   "",
-   "perplexity"
-  ],
-  "google/gemini-4-carbon-20261110": [
-   "google/gemini-4-carbon",
-   "Google: Gemini 4 Carbon",
-   "",
-   "google"
-  ],
-  "alibaba/wan-3.0-20260824": [
-   "alibaba/wan-3.0",
-   "Alibaba: Wan 3.0",
-   "",
-   "alibaba"
-  ],
-  "nvidia/nemotron-3-super-120b-a12b-20230311": [
-   "nvidia/nemotron-3-super-120b-a12b",
-   "NVIDIA: Nemotron 3 Super",
-   "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
-   "nvidia"
-  ],
-  "qwen/qwen3.5-122b-a10b-20260224": [
-   "qwen/qwen3.5-122b-a10b",
-   "Qwen: Qwen3.5-122B-A10B",
-   "Qwen/Qwen3.5-122B-A10B",
-   "qwen"
-  ],
-  "openai/gpt-image-2.6-sunburst-20261104": [
-   "openai/gpt-image-2.6-sunburst",
-   "OpenAI: GPT Image 2.6 Sunburst",
-   "",
-   "openai"
-  ],
-  "qwen/qwen3.7-max-20260520": [
-   "qwen/qwen3.7-max",
-   "Qwen: Qwen3.7 Max",
-   "",
-   "qwen"
-  ],
-  "openai/gpt-5.5-20260423": [
-   "openai/gpt-5.5",
-   "OpenAI: GPT-5.5 (batch)",
-   "",
-   "openai"
-  ],
-  "qwen/qwen3-vl-8b-instruct": [
-   "qwen/qwen3-vl-8b-instruct",
-   "Qwen: Qwen3 VL 8B Instruct",
-   "Qwen/Qwen3-VL-8B-Instruct",
-   "qwen"
-  ],
-  "nvidia/nemotron-3.5-lightning-20260807": [
-   "nvidia/nemotron-3.5-lightning",
-   "NVIDIA: Nemotron 3.5 Lightning",
-   "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-   "nvidia"
-  ],
-  "stepfun/step-5-preview-20261008": [
-   "stepfun/step-5-preview",
-   "StepFun: Step 5 Preview",
-   "stepfun-ai/Step-5-Preview",
-   "stepfun"
-  ],
-  "baidu/ernie-5.5-flash-preview-20261110": [
-   "baidu/ernie-5.5-flash-preview",
-   "Baidu: ERNIE-5.5-Flash-Preview (free)",
-   "baidu/ERNIE-5.5-Flash-Preview",
-   "baidu"
-  ],
-  "moonshotai/kimi-k2.6-20260420": [
-   "moonshotai/kimi-k2.6",
-   "MoonshotAI: Kimi K2.6",
-   "moonshotai/Kimi-K2.6",
-   "moonshotai"
-  ],
-  "bytedance-seed/seed-2.0-lite-20260309": [
-   "bytedance-seed/seed-2.0-lite",
-   "ByteDance Seed: Seed-2.0-Lite",
-   "",
-   "bytedance-seed"
-  ],
-  "qwen/qwen3.8-omni-flash-20260918": [
-   "qwen/qwen3.8-omni-flash",
-   "Qwen: Qwen3.8 Omni Flash",
-   "",
-   "qwen"
-  ],
-  "google/veo-3.1-fast-20260320": [
-   "google/veo-3.1-fast",
-   "Google: Veo 3.1 Fast",
-   "",
-   "google"
-  ],
-  "deepseek/deepseek-v4-pro-20260813": [
-   "deepseek/deepseek-v4-pro-0813",
-   "DeepSeek: DeepSeek V4 Pro 0813",
-   "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "deepseek"
-  ],
-  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428": [
-   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-   "NVIDIA: Nemotron 3 Nano Omni (free)",
-   "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
-   "nvidia"
-  ],
-  "voyageai/voyage-4-lite-20260727": [
-   "mongodb/voyage-4-lite",
-   "VoyageAI by MongoDB: voyage-4-lite",
-   "",
-   "mongodb"
-  ],
-  "anthropic/claude-sonnet-5-20260630": [
-   "anthropic/claude-sonnet-5",
-   "Anthropic: Claude Sonnet 5",
-   "",
-   "anthropic"
-  ],
-  "cohere/rerank-4-fast": [
-   "cohere/rerank-4-fast",
-   "Cohere: Rerank 4 Fast",
-   "",
-   "cohere"
-  ],
-  "qwen/qwen3-32b-04-28": [
-   "qwen/qwen3-32b",
-   "Qwen: Qwen3 32B",
-   "Qwen/Qwen3-32B",
-   "qwen"
-  ],
-  "openai/gpt-6-sol-20260922": [
-   "openai/gpt-6-sol",
-   "OpenAI: GPT-6 Sol (batch)",
-   "",
-   "openai"
-  ],
-  "mistralai/mistral-small-2603": [
-   "mistralai/mistral-small-2603",
-   "Mistral: Mistral Small 4",
-   "mistralai/Mistral-Small-4-119B-2603",
-   "mistralai"
-  ],
-  "qwen/qwen3.8-27b-20260814": [
-   "qwen/qwen3.8-27b",
-   "Qwen: Qwen3.8 27B (batch)",
-   "Qwen/Qwen3.8-27B",
-   "qwen"
-  ],
-  "openai/gpt-5.6-sol-pro-20260709": [
-   "openai/gpt-5.6-sol-pro",
-   "OpenAI: GPT-5.6 Sol Pro (batch)",
-   "",
-   "openai"
-  ],
-  "voyageai/rerank-3-lite-20260930": [
-   "mongodb/rerank-3-lite",
-   "VoyageAI by MongoDB: rerank-3-lite",
-   "",
-   "mongodb"
-  ],
-  "anthropic/claude-4.5-opus-20251124": [
-   "anthropic/claude-opus-4.5",
-   "Anthropic: Claude Opus 4.5",
-   "",
-   "anthropic"
-  ],
-  "anthropic/claude-5-fable-20260609": [
-   "anthropic/claude-fable-5",
-   "Anthropic: Claude Fable 5",
-   "",
-   "anthropic"
-  ],
-  "mistralai/ministral-3b-2512": [
-   "mistralai/ministral-3b-2512",
-   "Mistral: Ministral 3 3B 2512",
-   "mistralai/Ministral-3-3B-Instruct-2512",
-   "mistralai"
-  ],
-  "google/gemini-embedding-2": [
-   "google/gemini-embedding-2",
-   "Google: Gemini Embedding 2",
-   "",
-   "google"
-  ],
-  "perplexity/pplx-decider-flash-v1.3-20261112": [
-   "perplexity/pplx-decider-flash-v1.3",
-   "Perplexity: Decider Flash V1.3 (free)",
-   "",
-   "perplexity"
-  ],
-  "anthropic/claude-4.7-opus-20260416": [
-   "anthropic/claude-opus-4.7",
-   "Anthropic: Claude Opus 4.7",
-   "",
-   "anthropic"
-  ],
-  "cohere/rerank-5-fast-20261028": [
-   "cohere/rerank-5-fast",
-   "Cohere: Rerank 5 Fast",
-   "",
-   "cohere"
-  ],
-  "meta-llama/llama-4-scout-17b-16e-instruct": [
-   "meta-llama/llama-4-scout",
-   "Meta: Llama 4 Scout",
-   "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-   "meta-llama"
-  ],
-  "openai/gpt-6.1-sol-20260929": [
-   "openai/gpt-6.1-sol",
-   "OpenAI: GPT-6.1 Sol",
-   "",
-   "openai"
-  ],
-  "openai/whisper-large-v3-turbo": [
-   "openai/whisper-large-v3-turbo",
-   "OpenAI: Whisper Large V3 Turbo",
-   "openai/whisper-large-v3-turbo",
    "openai"
   ],
   "voyageai/voyage-4-large-20260727": [
@@ -6436,9 +5644,81 @@
    "",
    "mongodb"
   ],
-  "google/gemini-3.6-flash-20260721": [
-   "google/gemini-3.6-flash",
-   "Google: Gemini 3.6 Flash (batch)",
+  "mistralai/mistral-small-2603": [
+   "mistralai/mistral-small-2603",
+   "Mistral: Mistral Small 4",
+   "mistralai/Mistral-Small-4-119B-2603",
+   "mistralai"
+  ],
+  "openai/gpt-4o": [
+   "openai/gpt-4o",
+   "OpenAI: GPT-4o",
+   "",
+   "openai"
+  ],
+  "anthropic/claude-haiku-5.5-20261007": [
+   "anthropic/claude-haiku-5.5",
+   "Anthropic: Claude Haiku 5.5",
+   "",
+   "anthropic"
+  ],
+  "elevenlabs/eleven-v4-turbo-20260930": [
+   "elevenlabs/eleven-v4-turbo",
+   "ElevenLabs: Eleven v4 Turbo",
+   "",
+   "elevenlabs"
+  ],
+  "x-ai/grok-4.6-20260810": [
+   "x-ai/grok-4.6",
+   "SpaceXSI: Grok 4.6",
+   "",
+   "x-ai"
+  ],
+  "xiaomi/mimo-v2.6-pro-ultraspeed-20260921": [
+   "xiaomi/mimo-v2.6-pro-ultraspeed",
+   "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
+   "",
+   "xiaomi"
+  ],
+  "qwen/qwen3-coder-30b-a3b-instruct": [
+   "qwen/qwen3-coder-30b-a3b-instruct",
+   "Qwen: Qwen3 Coder 30B A3B Instruct",
+   "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+   "qwen"
+  ],
+  "google/gemini-embedding-2-preview": [
+   "google/gemini-embedding-2-preview",
+   "Google: Gemini Embedding 2 Preview",
+   "",
+   "google"
+  ],
+  "qwen/qwen3.5-flash-20260224": [
+   "qwen/qwen3.5-flash-02-23",
+   "Qwen: Qwen3.5-Flash",
+   "",
+   "qwen"
+  ],
+  "google/gemini-embedding-2": [
+   "google/gemini-embedding-2",
+   "Google: Gemini Embedding 2",
+   "",
+   "google"
+  ],
+  "x-ai/grok-4.5-20260708": [
+   "x-ai/grok-4.5",
+   "SpaceXSI: Grok 4.5",
+   "",
+   "x-ai"
+  ],
+  "z-ai/glm-4.7-20251222": [
+   "z-ai/glm-4.7",
+   "Z.ai: GLM 4.7",
+   "zai-org/GLM-4.7",
+   "z-ai"
+  ],
+  "google/gemini-3.1-flash-lite-image-20260630": [
+   "google/gemini-3.1-flash-lite-image",
+   "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
    "",
    "google"
   ],
@@ -6448,33 +5728,75 @@
    "",
    "liquid"
   ],
-  "bytedance-seed/seed-2-1-turbo-20260810": [
-   "bytedance-seed/seed-2-1-turbo",
-   "ByteDance Seed: Seed 2.1 Turbo",
+  "openai/gpt-4o-mini-2024-07-18": [
+   "openai/gpt-4o-mini-2024-07-18",
+   "OpenAI: GPT-4o-mini (2024-07-18)",
    "",
-   "bytedance-seed"
+   "openai"
   ],
-  "anthropic/claude-4.6-sonnet-20260217": [
-   "anthropic/claude-sonnet-4.6",
-   "Anthropic: Claude Sonnet 4.6",
+  "google/gemini-3-flash-preview-20251217": [
+   "google/gemini-3-flash-preview",
+   "Google: Gemini 3 Flash Preview (batch)",
    "",
-   "anthropic"
+   "google"
   ],
-  "upstage/solar-mini4-20260922": [
-   "upstage/solar-mini4",
-   "Upstage: Solar Mini 4",
+  "minimax/minimax-m3-20260531": [
+   "minimax/minimax-m3",
+   "MiniMax: MiniMax M3",
+   "MiniMaxAI/Minimax-M3",
+   "minimax"
+  ],
+  "google/gemini-3.6-flash-20260721": [
+   "google/gemini-3.6-flash",
+   "Google: Gemini 3.6 Flash (batch)",
    "",
-   "upstage"
+   "google"
   ],
-  "baseten/mammoth-1-20261021": [
-   "baseten/mammoth-1",
-   "Baseten: Mammoth 1",
-   "baselabs/mammoth-1",
+  "cohere/rerank-5-fast-20261028": [
+   "cohere/rerank-5-fast",
+   "Cohere: Rerank 5 Fast",
+   "",
+   "cohere"
+  ],
+  "baseten/joey-1-20261029": [
+   "baseten/joey-1",
+   "Baseten: Joey 1",
+   "baselabs/joey-1",
    "baseten"
   ],
-  "openai/text-embedding-3-small": [
-   "openai/text-embedding-3-small",
-   "OpenAI: Text Embedding 3 Small",
+  "mistralai/ministral-3b-2512": [
+   "mistralai/ministral-3b-2512",
+   "Mistral: Ministral 3 3B 2512",
+   "mistralai/Ministral-3-3B-Instruct-2512",
+   "mistralai"
+  ],
+  "z-ai/glm-5.3-flashx-20260918": [
+   "z-ai/glm-5.3-flashx",
+   "Z.ai: GLM 5.3 FlashX",
+   "",
+   "z-ai"
+  ],
+  "z-ai/glm-5.2-20260616": [
+   "z-ai/glm-5.2",
+   "Z.ai: GLM 5.2 (batch)",
+   "zai-org/GLM-5.2",
+   "z-ai"
+  ],
+  "meta-llama/llama-3.3-70b-instruct": [
+   "meta-llama/llama-3.3-70b-instruct",
+   "Meta: Llama 3.3 70B Instruct",
+   "meta-llama/Llama-3.3-70B-Instruct",
+   "meta-llama"
+  ],
+  "nvidia/nemotron-3-ultra-550b-a55b-20260604": [
+   "nvidia/nemotron-3-ultra-550b-a55b",
+   "NVIDIA: Nemotron 3 Ultra",
+   "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+   "nvidia"
+  ],
+  "openai/gpt-6.1-terra-pro-20261026": [
+   "openai/gpt-6.1-terra-pro",
+   "OpenAI: GPT-6.1 Terra Pro",
    "",
    "openai"
   ],
@@ -6484,131 +5806,11 @@
    "",
    "meta"
   ],
-  "openai/gpt-5.6-luna-pro-20260709": [
-   "openai/gpt-5.6-luna-pro",
-   "OpenAI: GPT-5.6 Luna Pro (batch)",
+  "bytedance/seedance-2.5-20260807": [
+   "bytedance/seedance-2.5",
+   "ByteDance: Seedance 2.5",
    "",
-   "openai"
-  ],
-  "xiaomi/mimo-v2.6-pro-ultraspeed-20260921": [
-   "xiaomi/mimo-v2.6-pro-ultraspeed",
-   "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
-   "",
-   "xiaomi"
-  ],
-  "qwen/qwen3.6-27b-20260422": [
-   "qwen/qwen3.6-27b",
-   "Qwen: Qwen3.6 27B",
-   "Qwen/Qwen3.6-27B",
-   "qwen"
-  ],
-  "meta/muse-spark-open-20261015": [
-   "meta/muse-spark-open",
-   "Meta: Muse Spark Open",
-   "meta-models/Muse-Spark-Open-816B-A42B",
-   "meta"
-  ],
-  "qwen/qwen3.5-flash-20260224": [
-   "qwen/qwen3.5-flash-02-23",
-   "Qwen: Qwen3.5-Flash",
-   "",
-   "qwen"
-  ],
-  "z-ai/glm-5-20260211": [
-   "z-ai/glm-5",
-   "Z.ai: GLM 5",
-   "zai-org/GLM-5",
-   "z-ai"
-  ],
-  "anthropic/claude-4.5-haiku-20251001": [
-   "anthropic/claude-haiku-4.5",
-   "Anthropic: Claude Haiku 4.5",
-   "",
-   "anthropic"
-  ],
-  "tencent/hy4-preview-20260827": [
-   "tencent/hy4-preview",
-   "Tencent: Hy4 preview",
-   "tencent/Hy4-preview",
-   "tencent"
-  ],
-  "qwen/qwen4-max-20261115": [
-   "qwen/qwen4-max",
-   "Qwen: Qwen4 Max",
-   "",
-   "qwen"
-  ],
-  "typesafe/jev-1.13-20260917": [
-   "typesafe/jev-1.13",
-   "TypeSafe: Jev 1.13",
-   "",
-   "typesafe"
-  ],
-  "xiaomi/mimo-v2.6-pro-20260921": [
-   "xiaomi/mimo-v2.6-pro",
-   "Xiaomi: MiMo-V2.6-Pro",
-   "XiaomiMiMo/MiMo-V2.6-Pro-RL",
-   "xiaomi"
-  ],
-  "elevenlabs/eleven-v4-turbo-20260930": [
-   "elevenlabs/eleven-v4-turbo",
-   "ElevenLabs: Eleven v4 Turbo",
-   "",
-   "elevenlabs"
-  ],
-  "elevenlabs/scribe-v2-20260929": [
-   "elevenlabs/scribe-v2",
-   "ElevenLabs: Scribe v2",
-   "",
-   "elevenlabs"
-  ],
-  "z-ai/glm-5.3-flashx-20260918": [
-   "z-ai/glm-5.3-flashx",
-   "Z.ai: GLM 5.3 FlashX",
-   "",
-   "z-ai"
-  ],
-  "z-ai/glm-4.6": [
-   "z-ai/glm-4.6",
-   "Z.ai: GLM 4.6",
-   "zai-org/GLM-4.6",
-   "z-ai"
-  ],
-  "google/veo-3.1-lite-20260331": [
-   "google/veo-3.1-lite",
-   "Google: Veo 3.1 Lite",
-   "",
-   "google"
-  ],
-  "google/gemini-3.8-flash-lite-tts-20260922": [
-   "google/gemini-3.8-flash-lite-tts",
-   "Google: Gemini 3.8 Flash Lite TTS",
-   "",
-   "google"
-  ],
-  "google/gemini-4-argon-20261013": [
-   "google/gemini-4-argon",
-   "Google: Gemini 4 Argon",
-   "",
-   "google"
-  ],
-  "moonshotai/kimi-k2.7-code-20260612": [
-   "moonshotai/kimi-k2.7-code",
-   "MoonshotAI: Kimi K2.7 Code",
-   "moonshotai/Kimi-K2.7-Code",
-   "moonshotai"
-  ],
-  "x-ai/grok-4.6-20260810": [
-   "x-ai/grok-4.6",
-   "SpaceXSI: Grok 4.6",
-   "",
-   "x-ai"
-  ],
-  "qwen/qwen3.5-397b-a17b-20260216": [
-   "qwen/qwen3.5-397b-a17b",
-   "Qwen: Qwen3.5 397B A17B",
-   "Qwen/Qwen3.5-397B-A17B",
-   "qwen"
+   "bytedance"
   ],
   "qwen/qwen3.8-2.4t-a95b-20260812": [
    "qwen/qwen3.8-2.4t-a95b",
@@ -6616,77 +5818,17 @@
    "Qwen/Qwen3.8-2.4T-A95B",
    "qwen"
   ],
-  "elevenlabs/eleven-flash-v2.5-20260930": [
-   "elevenlabs/eleven-flash-v2.5",
-   "ElevenLabs: Eleven Flash v2.5",
-   "",
-   "elevenlabs"
-  ],
-  "qwen/qwen3-embedding-8b": [
-   "qwen/qwen3-embedding-8b",
-   "Qwen: Qwen3 Embedding 8B",
-   "Qwen/Qwen3-Embedding-8B",
-   "qwen"
-  ],
-  "mistralai/mistral-nemo": [
-   "mistralai/mistral-nemo",
-   "Mistral: Mistral Nemo",
-   "mistralai/Mistral-Nemo-Instruct-2407",
-   "mistralai"
-  ],
-  "openai/gpt-transcribe-20260805": [
-   "openai/gpt-transcribe",
-   "OpenAI: GPT Transcribe",
-   "",
-   "openai"
-  ],
-  "deepseek/deepseek-v4.1-flash-20260910": [
-   "deepseek/deepseek-v4.1-flash",
-   "DeepSeek: DeepSeek V4.1 Flash",
-   "deepseek-ai/DeepSeek-V4.1-Flash",
-   "deepseek"
-  ],
-  "inclusionai/ling-3.0-flash-20260723": [
-   "inclusionai/ling-3.0-flash",
-   "inclusionAI: Ling 3.0 Flash",
-   "inclusionAI/Ling-3.0-flash",
+  "inclusionai/ling-3.1-flash-20261002": [
+   "inclusionai/ling-3.1-flash",
+   "inclusionAI: Ling 3.1 Flash",
+   "inclusionAI/Ling-3.1-flash",
    "inclusionai"
   ],
-  "z-ai/glm-5.3-20260816": [
-   "z-ai/glm-5.3",
-   "Z.ai: GLM 5.3 (batch)",
-   "zai-org/GLM-5.3",
-   "z-ai"
-  ],
-  "google/gemini-3.8-flash-20260902": [
-   "google/gemini-3.8-flash",
-   "Google: Gemini 3.8 Flash (batch)",
+  "microsoft/microsoft-decision-1-20261009": [
+   "microsoft/microsoft-decision-1",
+   "Microsoft: Microsoft-Decision-1",
    "",
-   "google"
-  ],
-  "google/gemini-3.7-flash-20260813": [
-   "google/gemini-3.7-flash",
-   "Google: Gemini 3.7 Flash (batch)",
-   "",
-   "google"
-  ],
-  "deepseek/deepseek-chat-v3-0324": [
-   "deepseek/deepseek-chat-v3-0324",
-   "DeepSeek: DeepSeek V3 0324",
-   "deepseek-ai/DeepSeek-V3-0324",
-   "deepseek"
-  ],
-  "google/gemini-2.5-flash": [
-   "google/gemini-2.5-flash",
-   "Google: Gemini 2.5 Flash",
-   "",
-   "google"
-  ],
-  "z-ai/glm-5.3-prime-20260921": [
-   "z-ai/glm-5.3-prime",
-   "Z.ai: GLM 5.3 Prime",
-   "",
-   "z-ai"
+   "microsoft"
   ],
   "google/gemini-4-neon-20261118": [
    "google/gemini-4-neon",
@@ -6694,29 +5836,653 @@
    "",
    "google"
   ],
+  "deepseek/deepseek-v4-flash-20260423": [
+   "deepseek/deepseek-v4-flash",
+   "DeepSeek: DeepSeek V4 Flash 0423",
+   "deepseek-ai/DeepSeek-V4-Flash",
+   "deepseek"
+  ],
+  "openai/text-embedding-3-large": [
+   "openai/text-embedding-3-large",
+   "OpenAI: Text Embedding 3 Large",
+   "",
+   "openai"
+  ],
+  "mistralai/mistral-nemo": [
+   "mistralai/mistral-nemo",
+   "Mistral: Mistral Nemo",
+   "mistralai/Mistral-Nemo-Instruct-2407",
+   "mistralai"
+  ],
+  "thinkingmachines/inkling-2-mini-20261120": [
+   "thinkingmachines/inkling-2-mini",
+   "Thinking Machines: Inkling 2 Mini",
+   "thinkingmachines/Inkling-2-Mini",
+   "thinkingmachines"
+  ],
+  "google/gemini-2.5-pro": [
+   "google/gemini-2.5-pro",
+   "Google: Gemini 2.5 Pro",
+   "",
+   "google"
+  ],
+  "cohere/rerank-v3.5": [
+   "cohere/rerank-v3.5",
+   "Cohere: Rerank v3.5",
+   "",
+   "cohere"
+  ],
+  "xiaomi/mimo-v2.6-flash-20260921": [
+   "xiaomi/mimo-v2.6-flash",
+   "Xiaomi: MiMo-V2.6-Flash",
+   "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+   "xiaomi"
+  ],
+  "meta/muse-wonder-20261012": [
+   "meta/muse-wonder",
+   "Meta: Muse Wonder",
+   "",
+   "meta"
+  ],
+  "meta-llama/llama-4-maverick-17b-128e-instruct": [
+   "meta-llama/llama-4-maverick",
+   "Meta: Llama 4 Maverick",
+   "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+   "meta-llama"
+  ],
+  "baseten/mammoth-1-20261021": [
+   "baseten/mammoth-1",
+   "Baseten: Mammoth 1",
+   "baselabs/mammoth-1",
+   "baseten"
+  ],
+  "google/gemma-4-26b-a4b-it-20260403": [
+   "google/gemma-4-26b-a4b-it",
+   "Google: Gemma 4 26B A4B ",
+   "google/gemma-4-26B-A4B-it",
+   "google"
+  ],
+  "anthropic/claude-4.5-sonnet-20250929": [
+   "anthropic/claude-sonnet-4.5",
+   "Anthropic: Claude Sonnet 4.5",
+   "",
+   "anthropic"
+  ],
+  "qwen/qwen3-next-80b-a3b-instruct-2509": [
+   "qwen/qwen3-next-80b-a3b-instruct",
+   "Qwen: Qwen3 Next 80B A3B Instruct",
+   "Qwen/Qwen3-Next-80B-A3B-Instruct",
+   "qwen"
+  ],
+  "openai/gpt-5.2-20251211": [
+   "openai/gpt-5.2",
+   "OpenAI: GPT-5.2 (batch)",
+   "",
+   "openai"
+  ],
+  "openai/gpt-6.2-astra-20261117": [
+   "openai/gpt-6.2-astra",
+   "OpenAI: GPT-6.2 Astra",
+   "",
+   "openai"
+  ],
+  "anthropic/claude-opus-5-20260723": [
+   "anthropic/claude-opus-5",
+   "Anthropic: Claude Opus 5",
+   "",
+   "anthropic"
+  ],
+  "openai/gpt-5.6-luna-pro-20260709": [
+   "openai/gpt-5.6-luna-pro",
+   "OpenAI: GPT-5.6 Luna Pro (batch)",
+   "",
+   "openai"
+  ],
+  "reflection/beam-1.0-501b-a23b-20261016": [
+   "reflection/beam-1.0-501b-a23b",
+   "Reflection: Beam 1.0 501B A23B",
+   "reflection/Beam-1.0-501B-A23B",
+   "reflection"
+  ],
+  "anthropic/claude-5-fable-20260609": [
+   "anthropic/claude-fable-5",
+   "Anthropic: Claude Fable 5",
+   "",
+   "anthropic"
+  ],
+  "z-ai/glm-5.3-20260816": [
+   "z-ai/glm-5.3",
+   "Z.ai: GLM 5.3 (batch)",
+   "zai-org/GLM-5.3",
+   "z-ai"
+  ],
+  "qwen/qwen3-embedding-8b": [
+   "qwen/qwen3-embedding-8b",
+   "Qwen: Qwen3 Embedding 8B",
+   "Qwen/Qwen3-Embedding-8B",
+   "qwen"
+  ],
+  "google/gemini-4-argon-20261013": [
+   "google/gemini-4-argon",
+   "Google: Gemini 4 Argon",
+   "",
+   "google"
+  ],
+  "openai/gpt-5.3-codex-20260224": [
+   "openai/gpt-5.3-codex",
+   "OpenAI: GPT-5.3-Codex",
+   "",
+   "openai"
+  ],
+  "stepfun/step-3.7-flash-20260528": [
+   "stepfun/step-3.7-flash",
+   "StepFun: Step 3.7 Flash",
+   "stepfun-ai/Step-3.7-Flash",
+   "stepfun"
+  ],
+  "voyageai/rerank-3-lite-20260930": [
+   "mongodb/rerank-3-lite",
+   "VoyageAI by MongoDB: rerank-3-lite",
+   "",
+   "mongodb"
+  ],
+  "perplexity/pplx-decider-flash-v1.2-20261016": [
+   "perplexity/pplx-decider-flash-v1.2",
+   "Perplexity: Decider Flash V1.2",
+   "perplexity-ai/pplx-decider-flash-v1.2",
+   "perplexity"
+  ],
+  "google/gemini-2.5-flash-lite": [
+   "google/gemini-2.5-flash-lite",
+   "Google: Gemini 2.5 Flash Lite",
+   "",
+   "google"
+  ],
+  "qwen/qwen3.8-max-20260902": [
+   "qwen/qwen3.8-max-0902",
+   "Qwen: Qwen3.8 Max (0902)",
+   "",
+   "qwen"
+  ],
+  "deepseek/deepseek-v4-flash-vision-exp-20260821": [
+   "deepseek/deepseek-v4-flash-vision-exp",
+   "DeepSeek: DeepSeek V4 Flash Vision Exp",
+   "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+   "deepseek"
+  ],
+  "google/gemini-4-hydrogen-20261112": [
+   "google/gemini-4-hydrogen",
+   "Google: Gemini 4 Hydrogen",
+   "",
+   "google"
+  ],
+  "moonshotai/kimi-k2.6-20260420": [
+   "moonshotai/kimi-k2.6",
+   "MoonshotAI: Kimi K2.6",
+   "moonshotai/Kimi-K2.6",
+   "moonshotai"
+  ],
+  "google/veo-3.1-fast-20260320": [
+   "google/veo-3.1-fast",
+   "Google: Veo 3.1 Fast",
+   "",
+   "google"
+  ],
+  "z-ai/glm-4.6": [
+   "z-ai/glm-4.6",
+   "Z.ai: GLM 4.6",
+   "zai-org/GLM-4.6",
+   "z-ai"
+  ],
+  "deepseek/deepseek-v4.1-flash-20260910": [
+   "deepseek/deepseek-v4.1-flash",
+   "DeepSeek: DeepSeek V4.1 Flash",
+   "deepseek-ai/DeepSeek-V4.1-Flash",
+   "deepseek"
+  ],
+  "cloudflare/clef-flash": [
+   "cloudflare/clef-flash",
+   "Cloudflare: Clef Flash",
+   "Cloudflare/clef-flash",
+   "cloudflare"
+  ],
+  "google/gemma-4-31b-it-20260402": [
+   "google/gemma-4-31b-it",
+   "Google: Gemma 4 31B",
+   "google/gemma-4-31B-it",
+   "google"
+  ],
+  "anthropic/claude-4.5-haiku-20251001": [
+   "anthropic/claude-haiku-4.5",
+   "Anthropic: Claude Haiku 4.5",
+   "",
+   "anthropic"
+  ],
+  "google/gemini-3.1-flash-lite-preview-20260303": [
+   "google/gemini-3.1-flash-lite-preview",
+   "Google: Gemini 3.1 Flash Lite Preview",
+   "",
+   "google"
+  ],
+  "openai/gpt-5.4-20260305": [
+   "openai/gpt-5.4",
+   "OpenAI: GPT-5.4 (batch)",
+   "",
+   "openai"
+  ],
+  "anthropic/claude-4.6-sonnet-20260217": [
+   "anthropic/claude-sonnet-4.6",
+   "Anthropic: Claude Sonnet 4.6",
+   "",
+   "anthropic"
+  ],
+  "amazon/nova-micro-v1": [
+   "amazon/nova-micro-v1",
+   "Amazon: Nova Micro 1.0",
+   "",
+   "amazon"
+  ],
+  "scaledown/summarize-20260928": [
+   "scaledown/summarize",
+   "ScaleDown: Summarize",
+   "",
+   "scaledown"
+  ],
+  "meta/muse-glimmer-30b-20260810": [
+   "meta/muse-glimmer-30b",
+   "Meta: Muse Glimmer 30B",
+   "meta-models/Muse-Glimmer-30B",
+   "meta"
+  ],
+  "perplexity/pplx-decider-v1.2-20261016": [
+   "perplexity/pplx-decider-v1.2",
+   "Perplexity: Decider V1.2",
+   "perplexity-ai/pplx-decider-v1.2",
+   "perplexity"
+  ],
+  "qwen/qwen3.5-122b-a10b-20260224": [
+   "qwen/qwen3.5-122b-a10b",
+   "Qwen: Qwen3.5-122B-A10B",
+   "Qwen/Qwen3.5-122B-A10B",
+   "qwen"
+  ],
+  "openai/gpt-4o-mini": [
+   "openai/gpt-4o-mini",
+   "OpenAI: GPT-4o-mini",
+   "",
+   "openai"
+  ],
+  "minimax/minimax-m3.1-flash-20261019": [
+   "minimax/minimax-m3.1-flash",
+   "MiniMax: MiniMax M3.1 Flash",
+   "MiniMaxAI/MiniMax-M3.1-Flash",
+   "minimax"
+  ],
+  "openai/gpt-5.1-20251113": [
+   "openai/gpt-5.1",
+   "OpenAI: GPT-5.1 (batch)",
+   "",
+   "openai"
+  ],
+  "scaledown/extract-20260928": [
+   "scaledown/extract",
+   "ScaleDown: Extract",
+   "",
+   "scaledown"
+  ],
+  "openai/gpt-4.1-nano-2025-04-14": [
+   "openai/gpt-4.1-nano",
+   "OpenAI: GPT-4.1 Nano",
+   "",
+   "openai"
+  ],
+  "nvidia/nemotron-3.5-super-vl-20261015": [
+   "nvidia/nemotron-3.5-super-vl",
+   "NVIDIA: Nemotron 3.5 Super VL",
+   "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+   "nvidia"
+  ],
+  "perplexity/pplx-decider-v1.3-20261112": [
+   "perplexity/pplx-decider-v1.3",
+   "Perplexity: Decider V1.3 (free)",
+   "",
+   "perplexity"
+  ],
+  "moonshotai/kimi-k3.1-pro-20261023": [
+   "moonshotai/kimi-k3.1-pro",
+   "MoonshotAI: Kimi K3.1 Pro (batch)",
+   "moonshotai/Kimi-K3.1-Pro",
+   "moonshotai"
+  ],
+  "nvidia/nemotron-3-super-120b-a12b-20230311": [
+   "nvidia/nemotron-3-super-120b-a12b",
+   "NVIDIA: Nemotron 3 Super",
+   "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+   "nvidia"
+  ],
+  "voyageai/voyage-4-lite-20260727": [
+   "mongodb/voyage-4-lite",
+   "VoyageAI by MongoDB: voyage-4-lite",
+   "",
+   "mongodb"
+  ],
+  "google/gemini-3-pro-image-20260528": [
+   "google/gemini-3-pro-image",
+   "Google: Nano Banana Pro (Gemini 3 Pro Image)",
+   "",
+   "google"
+  ],
+  "tencent/hy3-20260706": [
+   "tencent/hy3",
+   "Tencent: Hy3",
+   "tencent/Hy3",
+   "tencent"
+  ],
+  "qwen/qwen3-coder-next-2025-02-03": [
+   "qwen/qwen3-coder-next",
+   "Qwen: Qwen3 Coder Next",
+   "Qwen/Qwen3-Coder-Next",
+   "qwen"
+  ],
+  "upstage/solar-pro4-20260810": [
+   "upstage/solar-pro4",
+   "Upstage: Solar Pro 4",
+   "",
+   "upstage"
+  ],
+  "openai/gpt-6-luna-pro-20260922": [
+   "openai/gpt-6-luna-pro",
+   "OpenAI: GPT-6 Luna Pro (batch)",
+   "",
+   "openai"
+  ],
+  "xiaomi/mimo-v2.5-20260422": [
+   "xiaomi/mimo-v2.5",
+   "Xiaomi: MiMo-V2.5",
+   "XiaomiMiMo/MiMo-V2.5",
+   "xiaomi"
+  ],
+  "anthropic/claude-fable-5.1-20260831": [
+   "anthropic/claude-fable-5.1",
+   "Anthropic: Claude Fable 5.1",
+   "",
+   "anthropic"
+  ],
+  "anthropic/claude-opus-5.5-20260921": [
+   "anthropic/claude-opus-5.5",
+   "Anthropic: Claude Opus 5.5",
+   "",
+   "anthropic"
+  ],
+  "google/gemma-3-27b-it": [
+   "google/gemma-3-27b-it",
+   "Google: Gemma 3 27B",
+   "google/gemma-3-27b-it",
+   "google"
+  ],
+  "meta/muse-spark-1.3-contributor-20260902": [
+   "meta/muse-spark-1.3-contributor",
+   "Meta: Muse Spark 1.3 Contributor",
+   "",
+   "meta"
+  ],
+  "thinkingmachines/inkling-20260715": [
+   "thinkingmachines/inkling",
+   "Thinking Machines: Inkling",
+   "thinkingmachines/Inkling",
+   "thinkingmachines"
+  ],
+  "qwen/qwen3-reranker-8b": [
+   "qwen/qwen3-reranker-8b",
+   "Qwen3 Reranker 8B",
+   "Qwen/Qwen3-Reranker-8B",
+   "qwen"
+  ],
+  "openai/gpt-5.6-terra-20260709": [
+   "openai/gpt-5.6-terra",
+   "OpenAI: GPT-5.6 Terra (batch)",
+   "",
+   "openai"
+  ],
+  "openai/gpt-6-luna-20260922": [
+   "openai/gpt-6-luna",
+   "OpenAI: GPT-6 Luna (batch)",
+   "",
+   "openai"
+  ],
+  "z-ai/glm-5.3-flash-20260826": [
+   "z-ai/glm-5.3-flash",
+   "Z.ai: GLM 5.3 Flash",
+   "zai-org/GLM-5.3-Flash",
+   "z-ai"
+  ],
+  "anthropic/claude-4.8-opus-20260528": [
+   "anthropic/claude-opus-4.8",
+   "Anthropic: Claude Opus 4.8",
+   "",
+   "anthropic"
+  ],
+  "openai/whisper-large-v3-turbo": [
+   "openai/whisper-large-v3-turbo",
+   "OpenAI: Whisper Large V3 Turbo",
+   "openai/whisper-large-v3-turbo",
+   "openai"
+  ],
+  "anthropic/claude-sonnet-5.5-20260928": [
+   "anthropic/claude-sonnet-5.5",
+   "Anthropic: Claude Sonnet 5.5",
+   "",
+   "anthropic"
+  ],
+  "deepseek/deepseek-v4-pro-20260423": [
+   "deepseek/deepseek-v4-pro",
+   "DeepSeek: DeepSeek V4 Pro 0423",
+   "deepseek-ai/DeepSeek-V4-Pro",
+   "deepseek"
+  ],
+  "tencent/hy4-flash-20261116": [
+   "tencent/hy4-flash",
+   "Tencent: Hy4 flash",
+   "tencent/Hy4-flash",
+   "tencent"
+  ],
+  "typesafe/jev-1.13-20260917": [
+   "typesafe/jev-1.13",
+   "TypeSafe: Jev 1.13",
+   "",
+   "typesafe"
+  ],
+  "openai/gpt-6.2-sol-pro-20261117": [
+   "openai/gpt-6.2-sol-pro",
+   "OpenAI: GPT-6.2 Sol Pro",
+   "",
+   "openai"
+  ],
+  "nace-ai/drex-max-20261016": [
+   "nace-ai/drex-max",
+   "Nace.AI: Drex Max",
+   "",
+   "nace-ai"
+  ],
+  "openai/gpt-image-2.6-sunburst-20261104": [
+   "openai/gpt-image-2.6-sunburst",
+   "OpenAI: GPT Image 2.6 Sunburst",
+   "",
+   "openai"
+  ],
+  "openai/gpt-5.6-luna-20260709": [
+   "openai/gpt-5.6-luna",
+   "OpenAI: GPT-5.6 Luna (batch)",
+   "",
+   "openai"
+  ],
+  "openai/gpt-oss-120b": [
+   "openai/gpt-oss-120b",
+   "OpenAI: gpt-oss-120b",
+   "openai/gpt-oss-120b",
+   "openai"
+  ],
+  "perplexity/pplx-decider-flash-v1.3-20261112": [
+   "perplexity/pplx-decider-flash-v1.3",
+   "Perplexity: Decider Flash V1.3 (free)",
+   "",
+   "perplexity"
+  ],
+  "qwen/qwen3-coder-480b-a35b-07-25": [
+   "qwen/qwen3-coder",
+   "Qwen: Qwen3 Coder 480B A35B",
+   "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+   "qwen"
+  ],
+  "nex-agi/nex-n2.5-mini-20260908": [
+   "nex-agi/nex-n2.5-mini",
+   "Nex AGI: Nex-N2.5-Mini",
+   "nex-agi/Nex-N2.5-mini",
+   "nex-agi"
+  ],
+  "openai/gpt-oss-20b": [
+   "openai/gpt-oss-20b",
+   "OpenAI: gpt-oss-20b (batch)",
+   "openai/gpt-oss-20b",
+   "openai"
+  ],
+  "qwen/qwen3-vl-8b-instruct": [
+   "qwen/qwen3-vl-8b-instruct",
+   "Qwen: Qwen3 VL 8B Instruct",
+   "Qwen/Qwen3-VL-8B-Instruct",
+   "qwen"
+  ],
+  "google/gemini-3.7-flash-20260813": [
+   "google/gemini-3.7-flash",
+   "Google: Gemini 3.7 Flash (batch)",
+   "",
+   "google"
+  ],
+  "heygen/heygen-video-1-20260930": [
+   "heygen/heygen-video-1",
+   "HeyGen: HeyGen Video",
+   "",
+   "heygen"
+  ],
+  "deepseek/deepseek-r1-0528": [
+   "deepseek/deepseek-r1-0528",
+   "DeepSeek: R1 0528",
+   "deepseek-ai/DeepSeek-R1-0528",
+   "deepseek"
+  ],
+  "cohere/rerank-4-pro": [
+   "cohere/rerank-4-pro",
+   "Cohere: Rerank 4 Pro",
+   "",
+   "cohere"
+  ],
+  "openai/gpt-image-2.5-flare-20260908": [
+   "openai/gpt-image-2.5-flare",
+   "OpenAI: GPT Image 2.5 Flare",
+   "",
+   "openai"
+  ],
+  "qwen/qwen3-vl-30b-a3b-instruct": [
+   "qwen/qwen3-vl-30b-a3b-instruct",
+   "Qwen: Qwen3 VL 30B A3B Instruct",
+   "Qwen/Qwen3-VL-30B-A3B-Instruct",
+   "qwen"
+  ],
+  "openai/gpt-image-2.5-sunburst-20260908": [
+   "openai/gpt-image-2.5-sunburst",
+   "OpenAI: GPT Image 2.5 Sunburst",
+   "",
+   "openai"
+  ],
+  "elevenlabs/scribe-v2-20260929": [
+   "elevenlabs/scribe-v2",
+   "ElevenLabs: Scribe v2",
+   "",
+   "elevenlabs"
+  ],
+  "qwen/qwen4-max-20261115": [
+   "qwen/qwen4-max",
+   "Qwen: Qwen4 Max",
+   "",
+   "qwen"
+  ],
+  "deepseek/deepseek-chat-v3.1": [
+   "deepseek/deepseek-chat-v3.1",
+   "DeepSeek: DeepSeek V3.1",
+   "deepseek-ai/DeepSeek-V3.1",
+   "deepseek"
+  ],
+  "anthropic/claude-fable-5.2-20261109": [
+   "anthropic/claude-fable-5.2",
+   "Anthropic: Claude Fable 5.2",
+   "",
+   "anthropic"
+  ],
   "qwen/qwen3-embedding-4b": [
    "qwen/qwen3-embedding-4b",
    "Qwen: Qwen3 Embedding 4B",
    "Qwen/Qwen3-Embedding-4B",
    "qwen"
   ],
-  "moonshotai/kimi-k2.5-0127": [
-   "moonshotai/kimi-k2.5",
-   "MoonshotAI: Kimi K2.5",
-   "moonshotai/Kimi-K2.5",
-   "moonshotai"
-  ],
-  "respan/span-02-20261015": [
-   "respan/span-02",
-   "Respan: Span-02",
+  "openai/gpt-6-astra-20260903": [
+   "openai/gpt-6-astra",
+   "OpenAI: GPT-6 Astra",
    "",
-   "respan"
+   "openai"
   ],
-  "google/gemini-3.1-pro-preview-20260219": [
-   "google/gemini-3.1-pro-preview",
-   "Google: Gemini 3.1 Pro Preview (batch)",
+  "openai/gpt-5-mini-2025-08-07": [
+   "openai/gpt-5-mini",
+   "OpenAI: GPT-5 Mini (batch)",
+   "",
+   "openai"
+  ],
+  "google/veo-3.1-20260320": [
+   "google/veo-3.1",
+   "Google: Veo 3.1",
    "",
    "google"
+  ],
+  "openai/gpt-5-nano-2025-08-07": [
+   "openai/gpt-5-nano",
+   "OpenAI: GPT-5 Nano (batch)",
+   "",
+   "openai"
+  ],
+  "voyageai/voyage-4-20260727": [
+   "mongodb/voyage-4",
+   "VoyageAI by MongoDB: voyage-4",
+   "",
+   "mongodb"
+  ],
+  "meta-llama/llama-4-scout-17b-16e-instruct": [
+   "meta-llama/llama-4-scout",
+   "Meta: Llama 4 Scout",
+   "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+   "meta-llama"
+  ],
+  "thinkingmachines/inkling-2-small-20261107": [
+   "thinkingmachines/inkling-2-small",
+   "Thinking Machines: Inkling 2 Small",
+   "thinkingmachines/Inkling-2-Small",
+   "thinkingmachines"
+  ],
+  "x-ai/grok-4.7-20260916": [
+   "x-ai/grok-4.7",
+   "SpaceXSI: Grok 4.7",
+   "",
+   "x-ai"
+  ],
+  "qwen/qwen3.5-27b-20260224": [
+   "qwen/qwen3.5-27b",
+   "Qwen: Qwen3.5-27B",
+   "Qwen/Qwen3.5-27B",
+   "qwen"
+  ],
+  "qwen/qwen3-32b-04-28": [
+   "qwen/qwen3-32b",
+   "Qwen: Qwen3 32B",
+   "Qwen/Qwen3-32B",
+   "qwen"
   ],
   "google/gemini-embedding-001": [
    "google/gemini-embedding-001",
@@ -6730,95 +6496,17 @@
    "",
    "qwen"
   ],
-  "openai/gpt-4o-mini": [
-   "openai/gpt-4o-mini",
-   "OpenAI: GPT-4o-mini",
-   "",
-   "openai"
-  ],
-  "qwen/qwen3-vl-30b-a3b-instruct": [
-   "qwen/qwen3-vl-30b-a3b-instruct",
-   "Qwen: Qwen3 VL 30B A3B Instruct",
-   "Qwen/Qwen3-VL-30B-A3B-Instruct",
-   "qwen"
-  ],
-  "qwen/qwen3-next-80b-a3b-instruct-2509": [
-   "qwen/qwen3-next-80b-a3b-instruct",
-   "Qwen: Qwen3 Next 80B A3B Instruct",
-   "Qwen/Qwen3-Next-80B-A3B-Instruct",
-   "qwen"
-  ],
-  "moonshotai/kimi-k3-20260715": [
-   "moonshotai/kimi-k3",
-   "MoonshotAI: Kimi K3 (batch)",
-   "moonshotai/Kimi-K3",
-   "moonshotai"
-  ],
-  "google/gemini-3.1-flash-tts-preview": [
-   "google/gemini-3.1-flash-tts-preview",
-   "Google: Gemini 3.1 Flash TTS Preview",
-   "",
-   "google"
-  ],
-  "openai/gpt-4.1-nano-2025-04-14": [
-   "openai/gpt-4.1-nano",
-   "OpenAI: GPT-4.1 Nano",
-   "",
-   "openai"
-  ],
-  "qwen/qwen3.6-flash": [
-   "qwen/qwen3.6-flash",
-   "Qwen: Qwen3.6 Flash",
-   "",
-   "qwen"
-  ],
-  "google/gemma-3-27b-it": [
-   "google/gemma-3-27b-it",
-   "Google: Gemma 3 27B",
-   "google/gemma-3-27b-it",
-   "google"
-  ],
-  "z-ai/glm-4.7-flash-20260119": [
-   "z-ai/glm-4.7-flash",
-   "Z.ai: GLM 4.7 Flash",
-   "zai-org/GLM-4.7-Flash",
-   "z-ai"
-  ],
-  "voyageai/rerank-2.5-lite-20260727": [
-   "mongodb/rerank-2.5-lite",
-   "VoyageAI by MongoDB: rerank-2.5-lite",
-   "",
-   "mongodb"
-  ],
-  "anthropic/claude-4.5-sonnet-20250929": [
-   "anthropic/claude-sonnet-4.5",
-   "Anthropic: Claude Sonnet 4.5",
-   "",
-   "anthropic"
-  ],
-  "deepseek/deepseek-v4-flash-20260731": [
-   "deepseek/deepseek-v4-flash-0731",
-   "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
-   "deepseek-ai/DeepSeek-V4-Flash-0731",
+  "deepseek/deepseek-v4.1-flash-20261017": [
+   "deepseek/deepseek-v4.1-flash-1017",
+   "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "deepseek-ai/DeepSeek-V4.1-Flash-1017",
    "deepseek"
   ],
-  "openai/gpt-oss-20b": [
-   "openai/gpt-oss-20b",
-   "OpenAI: gpt-oss-20b (batch)",
-   "openai/gpt-oss-20b",
-   "openai"
-  ],
-  "openai/gpt-image-2.5-sunburst-20260908": [
-   "openai/gpt-image-2.5-sunburst",
-   "OpenAI: GPT Image 2.5 Sunburst",
-   "",
-   "openai"
-  ],
-  "meta-llama/llama-3.1-8b-instruct": [
-   "meta-llama/llama-3.1-8b-instruct",
-   "Meta: Llama 3.1 8B Instruct",
-   "meta-llama/Meta-Llama-3.1-8B-Instruct",
-   "meta-llama"
+  "mistralai/mistral-large-4-0-20261006": [
+   "mistralai/mistral-large-4-0",
+   "Mistral: Mistral Large 4",
+   "mistralai/Mistral-Large-4-1T-A52B",
+   "mistralai"
   ],
   "upstage/solar-mini-4-5-20261125": [
    "upstage/solar-mini-4-5",
@@ -6826,357 +6514,15 @@
    "",
    "upstage"
   ],
-  "google/gemini-3.1-flash-lite-preview-20260303": [
-   "google/gemini-3.1-flash-lite-preview",
-   "Google: Gemini 3.1 Flash Lite Preview",
+  "z-ai/glm-5.3-prime-20260921": [
+   "z-ai/glm-5.3-prime",
+   "Z.ai: GLM 5.3 Prime",
    "",
-   "google"
-  ],
-  "openai/gpt-5-2025-08-07": [
-   "openai/gpt-5",
-   "OpenAI: GPT-5",
-   "",
-   "openai"
-  ],
-  "microsoft/microsoft-decision-1-20261009": [
-   "microsoft/microsoft-decision-1",
-   "Microsoft: Microsoft-Decision-1",
-   "",
-   "microsoft"
-  ],
-  "voyageai/rerank-3-20260930": [
-   "mongodb/rerank-3",
-   "VoyageAI by MongoDB: rerank-3",
-   "",
-   "mongodb"
-  ],
-  "openai/gpt-5.1-20251113": [
-   "openai/gpt-5.1",
-   "OpenAI: GPT-5.1 (batch)",
-   "",
-   "openai"
-  ],
-  "qwen/qwen3.5-27b-20260224": [
-   "qwen/qwen3.5-27b",
-   "Qwen: Qwen3.5-27B",
-   "Qwen/Qwen3.5-27B",
-   "qwen"
-  ],
-  "anthropic/claude-fable-5.2-20261109": [
-   "anthropic/claude-fable-5.2",
-   "Anthropic: Claude Fable 5.2",
-   "",
-   "anthropic"
-  ],
-  "respan/span-01-lite-20260925": [
-   "respan/span-01-lite",
-   "Respan: Span-01 Lite (free)",
-   "",
-   "respan"
-  ],
-  "xiaomi/mimo-v2.5-20260422": [
-   "xiaomi/mimo-v2.5",
-   "Xiaomi: MiMo-V2.5",
-   "XiaomiMiMo/MiMo-V2.5",
-   "xiaomi"
-  ],
-  "deepseek/deepseek-v4-flash-20260423": [
-   "deepseek/deepseek-v4-flash",
-   "DeepSeek: DeepSeek V4 Flash 0423",
-   "deepseek-ai/DeepSeek-V4-Flash",
-   "deepseek"
-  ],
-  "baai/bge-m3-20251117": [
-   "baai/bge-m3",
-   "BAAI: bge-m3",
-   "BAAI/bge-m3",
-   "baai"
-  ],
-  "google/gemini-4-hydrogen-20261112": [
-   "google/gemini-4-hydrogen",
-   "Google: Gemini 4 Hydrogen",
-   "",
-   "google"
-  ],
-  "anthropic/claude-fable-5.1-20260831": [
-   "anthropic/claude-fable-5.1",
-   "Anthropic: Claude Fable 5.1",
-   "",
-   "anthropic"
-  ],
-  "heygen/heygen-video-1-20260930": [
-   "heygen/heygen-video-1",
-   "HeyGen: HeyGen Video",
-   "",
-   "heygen"
-  ],
-  "minimax/minimax-m3.1-flash-20261019": [
-   "minimax/minimax-m3.1-flash",
-   "MiniMax: MiniMax M3.1 Flash",
-   "MiniMaxAI/MiniMax-M3.1-Flash",
-   "minimax"
-  ],
-  "deepseek/deepseek-v4-flash-vision-exp-20260821": [
-   "deepseek/deepseek-v4-flash-vision-exp",
-   "DeepSeek: DeepSeek V4 Flash Vision Exp",
-   "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-   "deepseek"
-  ],
-  "nex-agi/nex-n2.5-mini-20260908": [
-   "nex-agi/nex-n2.5-mini",
-   "Nex AGI: Nex-N2.5-Mini",
-   "nex-agi/Nex-N2.5-mini",
-   "nex-agi"
-  ],
-  "deepseek/deepseek-v3.2-exp": [
-   "deepseek/deepseek-v3.2-exp",
-   "DeepSeek: DeepSeek V3.2 Exp",
-   "deepseek-ai/DeepSeek-V3.2-Exp",
-   "deepseek"
-  ],
-  "deepseek/deepseek-chat-v3": [
-   "deepseek/deepseek-chat",
-   "DeepSeek: DeepSeek V3",
-   "deepseek-ai/DeepSeek-V3",
-   "deepseek-ai"
-  ],
-  "voyageai/rerank-2.5-20260727": [
-   "mongodb/rerank-2.5",
-   "VoyageAI by MongoDB: rerank-2.5",
-   "",
-   "mongodb"
-  ],
-  "typesafe/jev-1.14-20261014": [
-   "typesafe/jev-1.14",
-   "TypeSafe: Jev 1.14",
-   "",
-   "typesafe"
-  ],
-  "meta/muse-spark-1.3-20260902": [
-   "meta/muse-spark-1.3",
-   "Meta: Muse Spark 1.3",
-   "",
-   "meta"
-  ],
-  "google/gemini-nano-banana-2.1-20261006": [
-   "google/gemini-nano-banana-2.1",
-   "Google: Nano Banana 2.1",
-   "",
-   "google"
-  ],
-  "google/gemini-2.5-pro": [
-   "google/gemini-2.5-pro",
-   "Google: Gemini 2.5 Pro",
-   "",
-   "google"
-  ],
-  "openai/gpt-5.4-20260305": [
-   "openai/gpt-5.4",
-   "OpenAI: GPT-5.4 (batch)",
-   "",
-   "openai"
-  ],
-  "minimax/minimax-m3-20260531": [
-   "minimax/minimax-m3",
-   "MiniMax: MiniMax M3",
-   "MiniMaxAI/Minimax-M3",
-   "minimax"
-  ],
-  "openai/gpt-6.2-sol-pro-20261117": [
-   "openai/gpt-6.2-sol-pro",
-   "OpenAI: GPT-6.2 Sol Pro",
-   "",
-   "openai"
-  ],
-  "cloudflare/clef-flash": [
-   "cloudflare/clef-flash",
-   "Cloudflare: Clef Flash",
-   "Cloudflare/clef-flash",
-   "cloudflare"
-  ],
-  "qwen/qwen3.8-max-prime-20260923": [
-   "qwen/qwen3.8-max-prime",
-   "Qwen: Qwen3.8 Max Prime",
-   "",
-   "qwen"
-  ],
-  "openai/gpt-4o-mini-2024-07-18": [
-   "openai/gpt-4o-mini-2024-07-18",
-   "OpenAI: GPT-4o-mini (2024-07-18)",
-   "",
-   "openai"
-  ],
-  "deepseek/deepseek-v4.1-flash-20261017": [
-   "deepseek/deepseek-v4.1-flash-1017",
-   "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "deepseek"
-  ],
-  "z-ai/glm-5.3-flash-20260826": [
-   "z-ai/glm-5.3-flash",
-   "Z.ai: GLM 5.3 Flash",
-   "zai-org/GLM-5.3-Flash",
    "z-ai"
   ],
-  "deepseek/deepseek-v3.2-20251201": [
-   "deepseek/deepseek-v3.2",
-   "DeepSeek: DeepSeek V3.2",
-   "deepseek-ai/DeepSeek-V3.2",
-   "deepseek"
-  ],
-  "openai/gpt-6.2-sol-20261117": [
-   "openai/gpt-6.2-sol",
-   "OpenAI: GPT-6.2 Sol",
-   "",
-   "openai"
-  ],
-  "qwen/qwen3.6-plus-04-02": [
-   "qwen/qwen3.6-plus",
-   "Qwen: Qwen3.6 Plus",
-   "",
-   "qwen"
-  ],
-  "openai/gpt-6.1-terra-pro-20261026": [
-   "openai/gpt-6.1-terra-pro",
-   "OpenAI: GPT-6.1 Terra Pro",
-   "",
-   "openai"
-  ],
-  "z-ai/glm-5.2-20260616": [
-   "z-ai/glm-5.2",
-   "Z.ai: GLM 5.2 (batch)",
-   "zai-org/GLM-5.2",
-   "z-ai"
-  ],
-  "mistralai/mistral-small-3.2-24b-instruct-2506": [
-   "mistralai/mistral-small-3.2-24b-instruct",
-   "Mistral: Mistral Small 3.2 24B",
-   "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
-   "mistralai"
-  ],
-  "qwen/qwen3.8-max-20260902": [
-   "qwen/qwen3.8-max-0902",
-   "Qwen: Qwen3.8 Max (0902)",
-   "",
-   "qwen"
-  ],
-  "google/gemini-3.8-flash-tts-20260922": [
-   "google/gemini-3.8-flash-tts",
-   "Google: Gemini 3.8 Flash TTS",
-   "",
-   "google"
-  ],
-  "google/gemini-decision-1-20261111": [
-   "google/gemini-decision-1",
-   "Google: Gemini Decision 1",
-   "",
-   "google"
-  ],
-  "stepfun/step-3.7-flash-20260528": [
-   "stepfun/step-3.7-flash",
-   "StepFun: Step 3.7 Flash",
-   "stepfun-ai/Step-3.7-Flash",
-   "stepfun"
-  ],
-  "google/veo-3.1-20260320": [
-   "google/veo-3.1",
-   "Google: Veo 3.1",
-   "",
-   "google"
-  ],
-  "openai/gpt-4o": [
-   "openai/gpt-4o",
-   "OpenAI: GPT-4o",
-   "",
-   "openai"
-  ],
-  "openai/gpt-5.4-mini-20260317": [
-   "openai/gpt-5.4-mini",
-   "OpenAI: GPT-5.4 Mini (batch)",
-   "",
-   "openai"
-  ],
-  "qwen/qwen3-coder-480b-a35b-07-25": [
-   "qwen/qwen3-coder",
-   "Qwen: Qwen3 Coder 480B A35B",
-   "Qwen/Qwen3-Coder-480B-A35B-Instruct",
-   "qwen"
-  ],
-  "anthropic/claude-4.8-opus-20260528": [
-   "anthropic/claude-opus-4.8",
-   "Anthropic: Claude Opus 4.8",
-   "",
-   "anthropic"
-  ],
-  "openai/gpt-6.1-sol-pro-20260929": [
-   "openai/gpt-6.1-sol-pro",
-   "OpenAI: GPT-6.1 Sol Pro",
-   "",
-   "openai"
-  ],
-  "deepseek/deepseek-v4-pro-20260423": [
-   "deepseek/deepseek-v4-pro",
-   "DeepSeek: DeepSeek V4 Pro 0423",
-   "deepseek-ai/DeepSeek-V4-Pro",
-   "deepseek"
-  ],
-  "liquid/lfm-3-1.7b-20261106": [
-   "liquid/lfm-3-1.7b",
-   "LiquidAI: LFM3-1.7B",
-   "LiquidAI/LFM3-1.7B",
-   "liquid"
-  ],
-  "microsoft/mai-transcribe-2-20260903": [
-   "microsoft/mai-transcribe-2",
-   "Microsoft AI: MAI-Transcribe 2",
-   "",
-   "microsoft"
-  ],
-  "cohere/rerank-v3.5": [
-   "cohere/rerank-v3.5",
-   "Cohere: Rerank v3.5",
-   "",
-   "cohere"
-  ],
-  "x-ai/grok-4.3-20260430": [
-   "x-ai/grok-4.3",
-   "SpaceXSI: Grok 4.3",
-   "",
-   "x-ai"
-  ],
-  "moonshotai/kimi-k3.1-pro-20261023": [
-   "moonshotai/kimi-k3.1-pro",
-   "MoonshotAI: Kimi K3.1 Pro (batch)",
-   "moonshotai/Kimi-K3.1-Pro",
-   "moonshotai"
-  ],
-  "perplexity/pplx-decider-v1.2-20261016": [
-   "perplexity/pplx-decider-v1.2",
-   "Perplexity: Decider V1.2",
-   "perplexity-ai/pplx-decider-v1.2",
-   "perplexity"
-  ],
-  "openai/gpt-audio": [
-   "openai/gpt-audio",
-   "OpenAI: GPT Audio",
-   "",
-   "openai"
-  ],
-  "fish-audio/drama-3-20261013": [
-   "fish-audio/drama-3",
-   "Fish Audio: Drama 3",
-   "",
-   "fish-audio"
-  ],
-  "openai/gpt-5.4-nano-20260317": [
-   "openai/gpt-5.4-nano",
-   "OpenAI: GPT-5.4 Nano (batch)",
-   "",
-   "openai"
-  ],
-  "anthropic/claude-opus-5-20260723": [
-   "anthropic/claude-opus-5",
-   "Anthropic: Claude Opus 5",
+  "anthropic/claude-4.7-opus-20260416": [
+   "anthropic/claude-opus-4.7",
+   "Anthropic: Claude Opus 4.7",
    "",
    "anthropic"
   ],
@@ -7186,35 +6532,689 @@
    "Qwen/Qwen3-30B-A3B-Instruct-2507",
    "qwen"
   ],
+  "nvidia/nemotron-3-nano-30b-a3b": [
+   "nvidia/nemotron-3-nano-30b-a3b",
+   "NVIDIA: Nemotron 3 Nano 30B A3B",
+   "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+   "nvidia"
+  ],
+  "tencent/hy4-20261104": [
+   "tencent/hy4",
+   "Tencent: Hy4",
+   "tencent/Hy4",
+   "tencent"
+  ],
+  "openai/gpt-6.2-sol-20261117": [
+   "openai/gpt-6.2-sol",
+   "OpenAI: GPT-6.2 Sol",
+   "",
+   "openai"
+  ],
+  "recursive/flint-v1.0-20261021": [
+   "recursive/flint-v1.0",
+   "Recursive: Flint (free)",
+   "RecursiveSI/flint",
+   "recursive"
+  ],
+  "inclusionai/ling-3.2-flash-20261113": [
+   "inclusionai/ling-3.2-flash",
+   "inclusionAI: Ling 3.2 Flash",
+   "inclusionAI/Ling-3.2-flash",
+   "inclusionai"
+  ],
+  "radixark/daisyrose-27b-20261120": [
+   "radixark/daisyrose-27b",
+   "RadixArk: DaisyRose 27B",
+   "RadixArk/DaisyRose-27B",
+   "radixark"
+  ],
+  "respan/span-02-20261015": [
+   "respan/span-02",
+   "Respan: Span-02",
+   "",
+   "respan"
+  ],
+  "z-ai/glm-5-20260211": [
+   "z-ai/glm-5",
+   "Z.ai: GLM 5",
+   "zai-org/GLM-5",
+   "z-ai"
+  ],
+  "scaledown/classify-1-20260928": [
+   "scaledown/classify-1",
+   "ScaleDown: Classify-1",
+   "",
+   "scaledown"
+  ],
+  "dots-studio/dots-3-note-preview-20260813": [
+   "dots-studio/dots-3-note-preview",
+   "Dots Studio: Dots3-Note Preview",
+   "dots-studio/dots3-note-prev",
+   "dots-studio"
+  ],
+  "google/gemini-3.1-pro-preview-20260219": [
+   "google/gemini-3.1-pro-preview",
+   "Google: Gemini 3.1 Pro Preview (batch)",
+   "",
+   "google"
+  ],
+  "qwen/qwen3.8-flash-20260826": [
+   "qwen/qwen3.8-flash",
+   "Qwen: Qwen3.8 Flash",
+   "Qwen/Qwen3.8-Flash-Next",
+   "qwen"
+  ],
+  "typesafe/jev-1.14-20261014": [
+   "typesafe/jev-1.14",
+   "TypeSafe: Jev 1.14",
+   "",
+   "typesafe"
+  ],
+  "google/gemini-3.8-flash-20260902": [
+   "google/gemini-3.8-flash",
+   "Google: Gemini 3.8 Flash (batch)",
+   "",
+   "google"
+  ],
+  "meta-llama/llama-3.1-8b-instruct": [
+   "meta-llama/llama-3.1-8b-instruct",
+   "Meta: Llama 3.1 8B Instruct",
+   "meta-llama/Meta-Llama-3.1-8B-Instruct",
+   "meta-llama"
+  ],
+  "cloudflare/clef": [
+   "cloudflare/clef",
+   "Cloudflare: Clef",
+   "Cloudflare/clef",
+   "cloudflare"
+  ],
+  "openai/gpt-5.4-nano-20260317": [
+   "openai/gpt-5.4-nano",
+   "OpenAI: GPT-5.4 Nano (batch)",
+   "",
+   "openai"
+  ],
+  "openai/gpt-6-sol-20260922": [
+   "openai/gpt-6-sol",
+   "OpenAI: GPT-6 Sol (batch)",
+   "",
+   "openai"
+  ],
+  "openai/text-embedding-3-small": [
+   "openai/text-embedding-3-small",
+   "OpenAI: Text Embedding 3 Small",
+   "",
+   "openai"
+  ],
+  "voyageai/rerank-2.5-20260727": [
+   "mongodb/rerank-2.5",
+   "VoyageAI by MongoDB: rerank-2.5",
+   "",
+   "mongodb"
+  ],
+  "elevenlabs/eleven-flash-v2.5-20260930": [
+   "elevenlabs/eleven-flash-v2.5",
+   "ElevenLabs: Eleven Flash v2.5",
+   "",
+   "elevenlabs"
+  ],
+  "openai/gpt-6.2-astra-pro-20261117": [
+   "openai/gpt-6.2-astra-pro",
+   "OpenAI: GPT-6.2 Astra Pro",
+   "",
+   "openai"
+  ],
+  "anthropic/claude-sonnet-5-20260630": [
+   "anthropic/claude-sonnet-5",
+   "Anthropic: Claude Sonnet 5",
+   "",
+   "anthropic"
+  ],
+  "liquid/d1-ultra-20261015": [
+   "liquid/d1-ultra",
+   "LiquidAI: d1-ultra",
+   "",
+   "liquid"
+  ],
+  "meta/muse-ember-20261109": [
+   "meta/muse-ember",
+   "Meta: Muse Ember",
+   "",
+   "meta"
+  ],
+  "qwen/qwen3-235b-a22b-07-25": [
+   "qwen/qwen3-235b-a22b-2507",
+   "Qwen: Qwen3 235B A22B Instruct 2507",
+   "Qwen/Qwen3-235B-A22B-Instruct-2507",
+   "qwen"
+  ],
+  "qwen/qwen3.8-omni-flash-20260918": [
+   "qwen/qwen3.8-omni-flash",
+   "Qwen: Qwen3.8 Omni Flash",
+   "",
+   "qwen"
+  ],
+  "mistralai/mistral-small-3.2-24b-instruct-2506": [
+   "mistralai/mistral-small-3.2-24b-instruct",
+   "Mistral: Mistral Small 3.2 24B",
+   "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "mistralai"
+  ],
+  "google/gemini-3.5-flash-20260519": [
+   "google/gemini-3.5-flash",
+   "Google: Gemini 3.5 Flash (batch)",
+   "",
+   "google"
+  ],
+  "baai/bge-m3-20251117": [
+   "baai/bge-m3",
+   "BAAI: bge-m3",
+   "BAAI/bge-m3",
+   "baai"
+  ],
+  "z-ai/glm-5.1-20260406": [
+   "z-ai/glm-5.1",
+   "Z.ai: GLM 5.1",
+   "zai-org/GLM-5.1",
+   "z-ai"
+  ],
+  "ibm-granite/granite-4.2-8b-20260831": [
+   "ibm-granite/granite-4.2-8b",
+   "IBM: Granite 4.2 8B",
+   "ibm-granite/granite-4.2-8b",
+   "ibm-granite"
+  ],
+  "openai/gpt-oss-safeguard-20b": [
+   "openai/gpt-oss-safeguard-20b",
+   "OpenAI: gpt-oss-safeguard-20b",
+   "openai/gpt-oss-safeguard-20b",
+   "openai"
+  ],
+  "google/gemma-3-12b-it": [
+   "google/gemma-3-12b-it",
+   "Google: Gemma 3 12B",
+   "google/gemma-3-12b-it",
+   "google"
+  ],
+  "mistralai/ministral-8b-2512": [
+   "mistralai/ministral-8b-2512",
+   "Mistral: Ministral 3 8B 2512",
+   "mistralai/Ministral-3-8B-Instruct-2512",
+   "mistralai"
+  ],
+  "openai/gpt-audio": [
+   "openai/gpt-audio",
+   "OpenAI: GPT Audio",
+   "",
+   "openai"
+  ],
+  "moonshotai/kimi-k3-20260715": [
+   "moonshotai/kimi-k3",
+   "MoonshotAI: Kimi K3 (batch)",
+   "moonshotai/Kimi-K3",
+   "moonshotai"
+  ],
+  "openai/gpt-transcribe-20260805": [
+   "openai/gpt-transcribe",
+   "OpenAI: GPT Transcribe",
+   "",
+   "openai"
+  ],
+  "qwen/qwen3.6-flash": [
+   "qwen/qwen3.6-flash",
+   "Qwen: Qwen3.6 Flash",
+   "",
+   "qwen"
+  ],
+  "google/veo-3.1-lite-20260331": [
+   "google/veo-3.1-lite",
+   "Google: Veo 3.1 Lite",
+   "",
+   "google"
+  ],
+  "alibaba/wan-3.0-20260824": [
+   "alibaba/wan-3.0",
+   "Alibaba: Wan 3.0",
+   "",
+   "alibaba"
+  ],
+  "particle-ai/particle-1-20261027": [
+   "particle-ai/particle-1",
+   "Particle AI: Particle-1",
+   "",
+   "particle-ai"
+  ],
+  "upstage/solar-mini4-20260922": [
+   "upstage/solar-mini4",
+   "Upstage: Solar Mini 4",
+   "",
+   "upstage"
+  ],
+  "google/gemini-nano-banana-2.1-20261006": [
+   "google/gemini-nano-banana-2.1",
+   "Google: Nano Banana 2.1",
+   "",
+   "google"
+  ],
+  "respan/span-01-lite-20260925": [
+   "respan/span-01-lite",
+   "Respan: Span-01 Lite (free)",
+   "",
+   "respan"
+  ],
+  "elevenlabs/eleven-v3-20260930": [
+   "elevenlabs/eleven-v3",
+   "ElevenLabs: Eleven v3",
+   "",
+   "elevenlabs"
+  ],
+  "qwen/qwen3.5-9b-20260310": [
+   "qwen/qwen3.5-9b",
+   "Qwen: Qwen3.5-9B",
+   "Qwen/Qwen3.5-9B",
+   "qwen"
+  ],
+  "google/gemini-3-pro-image-preview-20251120": [
+   "google/gemini-3-pro-image-preview",
+   "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+   "",
+   "google"
+  ],
+  "elevenlabs/eleven-v4-20260930": [
+   "elevenlabs/eleven-v4",
+   "ElevenLabs: Eleven v4",
+   "",
+   "elevenlabs"
+  ],
+  "thinkingmachines/inkling-small-20260730": [
+   "thinkingmachines/inkling-small",
+   "Thinking Machines: Inkling Small",
+   "thinkingmachines/Inkling-Small",
+   "thinkingmachines"
+  ],
+  "z-ai/glm-4.7-flash-20260119": [
+   "z-ai/glm-4.7-flash",
+   "Z.ai: GLM 4.7 Flash",
+   "zai-org/GLM-4.7-Flash",
+   "z-ai"
+  ],
+  "deepseek/deepseek-chat-v3": [
+   "deepseek/deepseek-chat",
+   "DeepSeek: DeepSeek V3",
+   "deepseek-ai/DeepSeek-V3",
+   "deepseek-ai"
+  ],
+  "deepseek/deepseek-v3.2-exp": [
+   "deepseek/deepseek-v3.2-exp",
+   "DeepSeek: DeepSeek V3.2 Exp",
+   "deepseek-ai/DeepSeek-V3.2-Exp",
+   "deepseek"
+  ],
+  "openai/gpt-5.6-sol-20260709": [
+   "openai/gpt-5.6-sol",
+   "OpenAI: GPT-5.6 Sol (batch)",
+   "",
+   "openai"
+  ],
+  "tencent/hy4-preview-20260827": [
+   "tencent/hy4-preview",
+   "Tencent: Hy4 preview",
+   "tencent/Hy4-preview",
+   "tencent"
+  ],
+  "qwen/qwen3.7-max-20260520": [
+   "qwen/qwen3.7-max",
+   "Qwen: Qwen3.7 Max",
+   "",
+   "qwen"
+  ],
+  "google/gemini-4-carbon-20261110": [
+   "google/gemini-4-carbon",
+   "Google: Gemini 4 Carbon",
+   "",
+   "google"
+  ],
+  "google/gemini-decision-1-20261111": [
+   "google/gemini-decision-1",
+   "Google: Gemini Decision 1",
+   "",
+   "google"
+  ],
+  "openai/gpt-5.5-20260423": [
+   "openai/gpt-5.5",
+   "OpenAI: GPT-5.5 (batch)",
+   "",
+   "openai"
+  ],
+  "openai/gpt-6-astra-pro-20260903": [
+   "openai/gpt-6-astra-pro",
+   "OpenAI: GPT-6 Astra Pro",
+   "",
+   "openai"
+  ],
+  "liquid/d1.1-20261027": [
+   "liquid/d1.1",
+   "LiquidAI: d1.1",
+   "",
+   "liquid"
+  ],
+  "qwen/qwen3.5-35b-a3b-20260224": [
+   "qwen/qwen3.5-35b-a3b",
+   "Qwen: Qwen3.5-35B-A3B",
+   "Qwen/Qwen3.5-35B-A3B",
+   "qwen"
+  ],
+  "inclusionai/ling-3.0-flash-20260723": [
+   "inclusionai/ling-3.0-flash",
+   "inclusionAI: Ling 3.0 Flash",
+   "inclusionAI/Ling-3.0-flash",
+   "inclusionai"
+  ],
+  "microsoft/microsoft-decision-1.1-20261117": [
+   "microsoft/microsoft-decision-1.1",
+   "Microsoft: Microsoft-Decision-1.1",
+   "",
+   "microsoft"
+  ],
+  "google/gemini-3.1-flash-lite-20260507": [
+   "google/gemini-3.1-flash-lite",
+   "Google: Gemini 3.1 Flash Lite (batch)",
+   "",
+   "google"
+  ],
+  "deepseek/deepseek-v3.2-20251201": [
+   "deepseek/deepseek-v3.2",
+   "DeepSeek: DeepSeek V3.2",
+   "deepseek-ai/DeepSeek-V3.2",
+   "deepseek"
+  ],
+  "moonshotai/kimi-k2.7-code-20260612": [
+   "moonshotai/kimi-k2.7-code",
+   "MoonshotAI: Kimi K2.7 Code",
+   "moonshotai/Kimi-K2.7-Code",
+   "moonshotai"
+  ],
+  "qwen/qwen3-vl-235b-a22b-instruct": [
+   "qwen/qwen3-vl-235b-a22b-instruct",
+   "Qwen: Qwen3 VL 235B A22B Instruct",
+   "Qwen/Qwen3-VL-235B-A22B-Instruct",
+   "qwen"
+  ],
+  "qwen/qwen3.7-plus-20260602": [
+   "qwen/qwen3.7-plus",
+   "Qwen: Qwen3.7 Plus",
+   "",
+   "qwen"
+  ],
+  "meta/muse-spark-1.3-20260902": [
+   "meta/muse-spark-1.3",
+   "Meta: Muse Spark 1.3",
+   "",
+   "meta"
+  ],
+  "google/gemini-3.8-flash-tts-20260922": [
+   "google/gemini-3.8-flash-tts",
+   "Google: Gemini 3.8 Flash TTS",
+   "",
+   "google"
+  ],
+  "openai/gpt-5-2025-08-07": [
+   "openai/gpt-5",
+   "OpenAI: GPT-5",
+   "",
+   "openai"
+  ],
+  "xiaomi/mimo-v2.6-flash-mopd-20260927": [
+   "xiaomi/mimo-v2.6-flash-mopd",
+   "Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+   "xiaomi"
+  ],
+  "openai/gpt-6.1-sol-pro-20260929": [
+   "openai/gpt-6.1-sol-pro",
+   "OpenAI: GPT-6.1 Sol Pro",
+   "",
+   "openai"
+  ],
+  "moonshotai/kimi-k2.5-0127": [
+   "moonshotai/kimi-k2.5",
+   "MoonshotAI: Kimi K2.5",
+   "moonshotai/Kimi-K2.5",
+   "moonshotai"
+  ],
+  "bytedance-seed/seed-2-1-turbo-20260810": [
+   "bytedance-seed/seed-2-1-turbo",
+   "ByteDance Seed: Seed 2.1 Turbo",
+   "",
+   "bytedance-seed"
+  ],
+  "nvidia/nemotron-3.5-lightning-20260807": [
+   "nvidia/nemotron-3.5-lightning",
+   "NVIDIA: Nemotron 3.5 Lightning",
+   "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+   "nvidia"
+  ],
+  "qwen/qwen3.8-27b-20260814": [
+   "qwen/qwen3.8-27b",
+   "Qwen: Qwen3.8 27B (batch)",
+   "Qwen/Qwen3.8-27B",
+   "qwen"
+  ],
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428": [
+   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "NVIDIA: Nemotron 3 Nano Omni (free)",
+   "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+   "nvidia"
+  ],
+  "openai/gpt-4.1-mini-2025-04-14": [
+   "openai/gpt-4.1-mini",
+   "OpenAI: GPT-4.1 Mini",
+   "",
+   "openai"
+  ],
+  "openai/gpt-5.4-mini-20260317": [
+   "openai/gpt-5.4-mini",
+   "OpenAI: GPT-5.4 Mini (batch)",
+   "",
+   "openai"
+  ],
+  "google/gemini-3.1-flash-image-20260528": [
+   "google/gemini-3.1-flash-image",
+   "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
+   "",
+   "google"
+  ],
+  "google/gemini-2.5-flash": [
+   "google/gemini-2.5-flash",
+   "Google: Gemini 2.5 Flash",
+   "",
+   "google"
+  ],
   "z-ai/glm-5.3-flashx-legal-20261102": [
    "z-ai/glm-5.3-flashx-legal",
    "Z.ai: GLM 5.3 FlashX Legal",
    "",
    "z-ai"
   ],
-  "baseten/joey-1-20261029": [
-   "baseten/joey-1",
-   "Baseten: Joey 1",
-   "baselabs/joey-1",
-   "baseten"
+  "deepseek/deepseek-v4-flash-20260731": [
+   "deepseek/deepseek-v4-flash-0731",
+   "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
+   "deepseek-ai/DeepSeek-V4-Flash-0731",
+   "deepseek"
   ],
-  "openai/gpt-oss-120b": [
-   "openai/gpt-oss-120b",
-   "OpenAI: gpt-oss-120b",
-   "openai/gpt-oss-120b",
-   "openai"
+  "liquid/lfm-3-1.7b-20261106": [
+   "liquid/lfm-3-1.7b",
+   "LiquidAI: LFM3-1.7B",
+   "LiquidAI/LFM3-1.7B",
+   "liquid"
   ],
-  "google/gemini-3.1-flash-lite-image-20260630": [
-   "google/gemini-3.1-flash-lite-image",
-   "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+  "google/gemini-3.8-flash-lite-tts-20260922": [
+   "google/gemini-3.8-flash-lite-tts",
+   "Google: Gemini 3.8 Flash Lite TTS",
    "",
    "google"
   ],
-  "voyageai/voyage-4-20260727": [
-   "mongodb/voyage-4",
-   "VoyageAI by MongoDB: voyage-4",
+  "heygen/heygen-decision-1-20261112": [
+   "heygen/heygen-decision-1",
+   "HeyGen: HeyGen Decision 1",
+   "",
+   "heygen"
+  ],
+  "stepfun/step-5-preview-20261008": [
+   "stepfun/step-5-preview",
+   "StepFun: Step 5 Preview",
+   "stepfun-ai/Step-5-Preview",
+   "stepfun"
+  ],
+  "qwen/qwen3.6-plus-04-02": [
+   "qwen/qwen3.6-plus",
+   "Qwen: Qwen3.6 Plus",
+   "",
+   "qwen"
+  ],
+  "x-ai/grok-4.20-20260309": [
+   "x-ai/grok-4.20",
+   "SpaceXSI: Grok 4.20",
+   "",
+   "x-ai"
+  ],
+  "voyageai/rerank-3-20260930": [
+   "mongodb/rerank-3",
+   "VoyageAI by MongoDB: rerank-3",
    "",
    "mongodb"
+  ],
+  "qwen/qwen3.6-35b-a3b-20260415": [
+   "qwen/qwen3.6-35b-a3b",
+   "Qwen: Qwen3.6 35B A3B",
+   "Qwen/Qwen3.6-35B-A3B",
+   "qwen"
+  ],
+  "microsoft/mai-transcribe-2-20260903": [
+   "microsoft/mai-transcribe-2",
+   "Microsoft AI: MAI-Transcribe 2",
+   "",
+   "microsoft"
+  ],
+  "qwen/qwen3.5-397b-a17b-20260216": [
+   "qwen/qwen3.5-397b-a17b",
+   "Qwen: Qwen3.5 397B A17B",
+   "Qwen/Qwen3.5-397B-A17B",
+   "qwen"
+  ],
+  "openai/gpt-4.1-2025-04-14": [
+   "openai/gpt-4.1",
+   "OpenAI: GPT-4.1",
+   "",
+   "openai"
+  ],
+  "anthropic/claude-4.6-opus-20260205": [
+   "anthropic/claude-opus-4.6",
+   "Anthropic: Claude Opus 4.6",
+   "",
+   "anthropic"
+  ],
+  "baidu/ernie-5.5-flash-preview-20261110": [
+   "baidu/ernie-5.5-flash-preview",
+   "Baidu: ERNIE-5.5-Flash-Preview (free)",
+   "baidu/ERNIE-5.5-Flash-Preview",
+   "baidu"
+  ],
+  "anthropic/claude-4.5-opus-20251124": [
+   "anthropic/claude-opus-4.5",
+   "Anthropic: Claude Opus 4.5",
+   "",
+   "anthropic"
+  ],
+  "openai/gpt-6-luna-decisions-20261006": [
+   "openai/gpt-6-luna-decisions",
+   "OpenAI: GPT-6 Luna Decisions",
+   "",
+   "openai"
+  ],
+  "bytedance-seed/seed-2.0-lite-20260309": [
+   "bytedance-seed/seed-2.0-lite",
+   "ByteDance Seed: Seed-2.0-Lite",
+   "",
+   "bytedance-seed"
+  ],
+  "qwen/qwen3.6-27b-20260422": [
+   "qwen/qwen3.6-27b",
+   "Qwen: Qwen3.6 27B",
+   "Qwen/Qwen3.6-27B",
+   "qwen"
+  ],
+  "perplexity/pplx-embed-v1-0.6B": [
+   "perplexity/pplx-embed-v1-0.6b",
+   "Perplexity: Embed V1 0.6B",
+   "",
+   "perplexity"
+  ],
+  "meta/muse-spark-open-20261015": [
+   "meta/muse-spark-open",
+   "Meta: Muse Spark Open",
+   "meta-models/Muse-Spark-Open-816B-A42B",
+   "meta"
+  ],
+  "liquid/d1.2-20261116": [
+   "liquid/d1.2",
+   "LiquidAI: d1.2",
+   "",
+   "liquid"
+  ],
+  "cohere/rerank-4-fast": [
+   "cohere/rerank-4-fast",
+   "Cohere: Rerank 4 Fast",
+   "",
+   "cohere"
+  ],
+  "google/gemini-3.1-flash-tts-preview": [
+   "google/gemini-3.1-flash-tts-preview",
+   "Google: Gemini 3.1 Flash TTS Preview",
+   "",
+   "google"
+  ],
+  "openai/gpt-5.6-sol-pro-20260709": [
+   "openai/gpt-5.6-sol-pro",
+   "OpenAI: GPT-5.6 Sol Pro (batch)",
+   "",
+   "openai"
+  ],
+  "deepseek/deepseek-chat-v3-0324": [
+   "deepseek/deepseek-chat-v3-0324",
+   "DeepSeek: DeepSeek V3 0324",
+   "deepseek-ai/DeepSeek-V3-0324",
+   "deepseek"
+  ],
+  "deepseek/deepseek-v4-pro-20260813": [
+   "deepseek/deepseek-v4-pro-0813",
+   "DeepSeek: DeepSeek V4 Pro 0813",
+   "deepseek-ai/DeepSeek-V4-Pro-0813",
+   "deepseek"
+  ],
+  "google/gemini-3.5-flash-lite-20260721": [
+   "google/gemini-3.5-flash-lite",
+   "Google: Gemini 3.5 Flash Lite (batch)",
+   "",
+   "google"
+  ],
+  "qwen/qwen3.8-max-prime-20260923": [
+   "qwen/qwen3.8-max-prime",
+   "Qwen: Qwen3.8 Max Prime",
+   "",
+   "qwen"
+  ],
+  "openai/gpt-6.1-sol-20260929": [
+   "openai/gpt-6.1-sol",
+   "OpenAI: GPT-6.1 Sol",
+   "",
+   "openai"
+  ],
+  "x-ai/grok-4.3-20260430": [
+   "x-ai/grok-4.3",
+   "SpaceXSI: Grok 4.3",
+   "",
+   "x-ai"
   ]
  },
  "endpoints": {
@@ -7258,7 +7258,7 @@
      1.0,
      1000000,
      "unknown",
-     null,
+     100.0,
      "anthropic"
     ]
    ]
@@ -7538,7 +7538,7 @@
      0.5,
      1000000,
      "unknown",
-     100.0,
+     null,
      "google-vertex/global"
     ],
     [
@@ -7798,7 +7798,7 @@
      0.3,
      1000000,
      "unknown",
-     null,
+     100.0,
      "google-vertex/global"
     ]
    ]
@@ -7962,7 +7962,7 @@
      0.13,
      160000,
      "unknown",
-     100.0,
+     96.7,
      "venice"
     ],
     [
@@ -7972,7 +7972,7 @@
      0.13,
      163840,
      "fp4",
-     100.0,
+     96.7,
      "deepinfra/fp4"
     ],
     [
@@ -8097,7 +8097,7 @@
      0.03,
      262144,
      "fp8",
-     100.0,
+     null,
      "featherless/fp8"
     ],
     [
@@ -8137,7 +8137,7 @@
      0.031,
      1048576,
      "unknown",
-     100.0,
+     86.7,
      "azure/us"
     ]
    ]
@@ -8262,7 +8262,7 @@
      0.05,
      262144,
      "fp8",
-     90.0,
+     100.0,
      "coreweave/fp8"
     ],
     [
@@ -8372,7 +8372,7 @@
      0.0266,
      1048576,
      "fp8",
-     63.2,
+     70.0,
      "novita/fp8"
     ],
     [
@@ -8622,7 +8622,7 @@
      0.044,
      1048576,
      "fp8",
-     96.7,
+     100.0,
      "coreweave/fp8"
     ],
     [
@@ -8702,7 +8702,7 @@
      0.044,
      1048576,
      "fp8",
-     100.0,
+     null,
      "siliconflow/fp8"
     ],
     [
@@ -8797,7 +8797,7 @@
      0.0034,
      1048576,
      "fp8",
-     80.0,
+     100.0,
      "deepinfra/fp8/flex"
     ],
     [
@@ -9252,7 +9252,7 @@
      0.0024,
      1048576,
      "fp8",
-     86.7,
+     100.0,
      "deepinfra/fp8/flex"
     ],
     [
@@ -9282,7 +9282,7 @@
      0.0018,
      1024000,
      "fp8",
-     100.0,
+     96.7,
      "streamlake/fp8"
     ],
     [
@@ -9372,7 +9372,7 @@
      0.003,
      1048576,
      "unknown",
-     52.9,
+     62.5,
      "fireworks/spot"
     ],
     [
@@ -9472,7 +9472,7 @@
      0.006,
      262144,
      "fp8",
-     100.0,
+     null,
      "featherless/fp8"
     ],
     [
@@ -9482,7 +9482,7 @@
      0.0048,
      1048576,
      "unknown",
-     100.0,
+     null,
      "primalabs"
     ],
     [
@@ -9542,7 +9542,7 @@
      0.0075,
      1000000,
      "fp8",
-     100.0,
+     null,
      "venice/fp8"
     ],
     [
@@ -9751,9 +9751,9 @@
    "hosts": [
     [
      "PrimeIntellect",
-     0.042,
-     0.152,
-     0.021,
+     0.047,
+     0.17,
+     0.024,
      262144,
      "bf16",
      100.0,
@@ -9941,7 +9941,7 @@
      0.012,
      131072,
      "fp4",
-     100.0,
+     96.7,
      "chutes/fp4"
     ],
     [
@@ -10006,12 +10006,12 @@
     ],
     [
      "PrimeIntellect",
-     0.186,
-     0.312,
-     0.093,
+     0.2,
+     0.335,
+     0.1,
      262144,
      "fp8",
-     100.0,
+     91.7,
      "primeintellect/fp8"
     ],
     [
@@ -10051,7 +10051,7 @@
      null,
      131072,
      "unknown",
-     100.0,
+     0.0,
      "sambanova"
     ],
     [
@@ -10151,7 +10151,7 @@
      0.06,
      1048576,
      "fp8",
-     95.5,
+     100.0,
      "parasail/fp8"
     ],
     [
@@ -10161,7 +10161,7 @@
      0.09,
      1048576,
      "fp8",
-     100.0,
+     93.3,
      "parasail/fast"
     ]
    ]
@@ -10196,7 +10196,7 @@
      0.015,
      1048576,
      "unknown",
-     63.3,
+     89.3,
      "fireworks"
     ],
     [
@@ -10411,7 +10411,7 @@
      0.224,
      1048576,
      "fp4",
-     81.8,
+     100.0,
      "inference-net/us"
     ],
     [
@@ -10421,7 +10421,7 @@
      0.224,
      1048576,
      "fp4",
-     85.0,
+     100.0,
      "inference-net/fp4"
     ],
     [
@@ -10491,7 +10491,7 @@
      0.185,
      1048576,
      "mxfp4",
-     100.0,
+     null,
      "chutes/mxfp4"
     ],
     [
@@ -10501,7 +10501,7 @@
      0.255,
      1048576,
      "unknown",
-     100.0,
+     null,
      "digitalocean"
     ],
     [
@@ -10886,7 +10886,7 @@
      0.2,
      1048576,
      "unknown",
-     57.1,
+     null,
      "together"
     ],
     [
@@ -10966,7 +10966,7 @@
      0.2,
      1048576,
      "mxfp4",
-     100.0,
+     null,
      "moonshotai/highspeed"
     ],
     [
@@ -11005,7 +11005,7 @@
      0.1,
      262144,
      "unknown",
-     null,
+     100.0,
      "kt"
     ],
     [
@@ -11035,7 +11035,7 @@
      0.1,
      256000,
      "fp8",
-     null,
+     100.0,
      "venice/fp8"
     ],
     [
@@ -11055,7 +11055,7 @@
      0.12,
      262144,
      "unknown",
-     null,
+     100.0,
      "fireworks"
     ],
     [
@@ -11215,7 +11215,7 @@
      0.02,
      1048576,
      "nvfp4",
-     93.8,
+     96.0,
      "primalabs/nvfp4"
     ],
     [
@@ -11255,7 +11255,7 @@
      0.04,
      1048576,
      "fp4",
-     100.0,
+     null,
      "baseten/fp4"
     ],
     [
@@ -11345,7 +11345,7 @@
      0.4,
      1050000,
      "unknown",
-     null,
+     100.0,
      "amazon-bedrock/global"
     ],
     [
@@ -11435,7 +11435,7 @@
      0.5,
      1050000,
      "unknown",
-     100.0,
+     null,
      "openai/flex"
     ],
     [
@@ -11855,7 +11855,7 @@
      null,
      131072,
      "unknown",
-     92.6,
+     95.5,
      "together"
     ],
     [
@@ -11880,9 +11880,9 @@
     ],
     [
      "PrimeIntellect",
-     0.322,
-     0.689,
-     0.289,
+     0.35,
+     0.75,
+     0.315,
      131072,
      "fp4",
      100.0,
@@ -11970,7 +11970,7 @@
      null,
      131072,
      "fp8",
-     100.0,
+     81.8,
      "siliconflow/fp8"
     ],
     [
@@ -12010,7 +12010,7 @@
      0.167,
      131072,
      "fp4",
-     null,
+     100.0,
      "primeintellect/fp4"
     ]
    ]
@@ -12155,9 +12155,9 @@
     ],
     [
      "PrimeIntellect",
-     0.056,
-     0.42,
-     0.05,
+     0.06,
+     0.45,
+     0.054,
      262144,
      "fp8",
      100.0,
@@ -12180,7 +12180,7 @@
      0.04,
      262144,
      "fp8",
-     90.0,
+     100.0,
      "ambient/fp8"
     ],
     [
@@ -12250,7 +12250,7 @@
      0.216,
      262144,
      "fp8",
-     null,
+     100.0,
      "primeintellect/fast"
     ],
     [
@@ -12260,7 +12260,7 @@
      0.15,
      262144,
      "fp8",
-     100.0,
+     null,
      "siliconflow/fp8"
     ]
    ]
@@ -12320,9 +12320,9 @@
     ],
     [
      "PrimeIntellect",
-     0.055,
-     1.775,
-     0.046,
+     0.048,
+     1.576,
+     0.04,
      262144,
      "fp8",
      100.0,
@@ -12395,7 +12395,7 @@
      0.035,
      1024000,
      "unknown",
-     100.0,
+     81.2,
      "streamlake"
     ],
     [
@@ -12445,7 +12445,7 @@
      0.15,
      262144,
      "fp8",
-     null,
+     100.0,
      "coreweave/fp8"
     ],
     [
@@ -12550,7 +12550,7 @@
      0.03,
      262144,
      "fp8",
-     100.0,
+     96.3,
      "featherless/fp8"
     ]
    ]
@@ -12569,7 +12569,7 @@
      0.1,
      262144,
      "fp8",
-     66.7,
+     100.0,
      "featherless/fp8"
     ],
     [
@@ -12789,7 +12789,7 @@
      0.06,
      1048576,
      "fp4",
-     null,
+     100.0,
      "nebius/fp4"
     ],
     [
@@ -12884,7 +12884,7 @@
      0.03,
      1048576,
      "fp8",
-     100.0,
+     null,
      "featherless/fp8"
     ],
     [
@@ -13074,7 +13074,7 @@
      0.1932,
      1000000,
      "fp8",
-     100.0,
+     null,
      "alibaba/fp8"
     ],
     [
@@ -13299,7 +13299,7 @@
      0.1,
      1048576,
      "fp4",
-     100.0,
+     null,
      "deepinfra/fp4/flex"
     ],
     [
@@ -13389,7 +13389,7 @@
      0.13,
      1048576,
      "unknown",
-     100.0,
+     null,
      "fireworks/flex"
     ],
     [
@@ -13499,7 +13499,7 @@
      0.221,
      786432,
      "fp4",
-     null,
+     100.0,
      "crusoe/fp4"
     ],
     [
@@ -13569,7 +13569,7 @@
      0.26,
      1000000,
      "unknown",
-     100.0,
+     null,
      "venice"
     ],
     [
@@ -13649,7 +13649,7 @@
      0.154,
      1048576,
      "nvfp4",
-     null,
+     100.0,
      "mistral/nvfp4/eu"
     ],
     [
@@ -13699,7 +13699,7 @@
      0.4,
      1048576,
      "fp4",
-     100.0,
+     null,
      "modelrun/fp4"
     ],
     [
@@ -13804,7 +13804,7 @@
      0.015,
      1048576,
      "unknown",
-     80.0,
+     100.0,
      "fireworks/flex"
     ],
     [
@@ -13834,7 +13834,7 @@
      0.0168,
      1048576,
      "fp8",
-     62.5,
+     83.3,
      "novita/fp8"
     ],
     [
@@ -13994,7 +13994,7 @@
      0.03,
      1048576,
      "fp8",
-     100.0,
+     90.0,
      "baidu/fp8"
     ],
     [
@@ -14014,7 +14014,7 @@
      0.03,
      1048576,
      "unknown",
-     100.0,
+     null,
      "kt"
     ],
     [
@@ -14024,7 +14024,7 @@
      0.03,
      1048576,
      "fp4",
-     100.0,
+     null,
      "nebius/fp4"
     ],
     [
@@ -14074,7 +14074,7 @@
      0.03,
      1048576,
      "fp8",
-     100.0,
+     96.7,
      "parasail/fp8"
     ],
     [
@@ -14114,7 +14114,7 @@
      0.0225,
      1048576,
      "fp4",
-     100.0,
+     null,
      "sail-research/us"
     ],
     [
@@ -14124,7 +14124,7 @@
      0.0225,
      1048576,
      "fp4",
-     100.0,
+     null,
      "sail-research/fp4"
     ],
     [
@@ -14164,50 +14164,58 @@
  "stats": {
   "anthropic/claude-fable-5": {
    "permaslug": "anthropic/claude-5-fable-20260609",
-   "eff_in": 2.9311,
-   "eff_out": 50.0021,
-   "cache_hit": 0.812,
+   "eff_in": 2.703,
+   "eff_out": 50.0015,
+   "cache_hit": 0.836,
    "tps_wmedian": 48.2,
    "activity7d": {
     "days": 7,
-    "prompt": 17803955799,
-    "completion": 261577565,
-    "cached": 14872568382,
-    "reasoning": 88042584,
-    "requests": 347385
+    "prompt": 17884650345,
+    "completion": 264600094,
+    "cached": 14919033352,
+    "reasoning": 89104457,
+    "requests": 352288
    },
    "providers": [
     [
      "Claude Platform on AWS",
-     2.7093,
+     2.8627,
      50.0,
-     0.829,
-     184262158,
+     0.813,
+     214636256,
      48.2
     ],
     [
      "Anthropic",
-     3.3799,
+     2.1609,
      50.0,
-     0.8,
-     40267835,
+     0.904,
+     138896519,
      53.9
+    ],
+    [
+     "Azure",
+     9.9624,
+     50.0,
+     0.005,
+     3493885,
+     53.5
     ],
     [
      "Amazon Bedrock",
      10.0,
      50.0,
      0.0,
-     2318231,
+     2717827,
      50.1
     ],
     [
-     "Azure",
+     "Google Vertex (2)",
      10.0,
      50.0,
      0.0,
-     1354163,
-     53.5
+     12203,
+     50.7
     ],
     [
      "Google Vertex (1)",
@@ -14216,54 +14224,46 @@
      0.0,
      4063,
      64.4
-    ],
-    [
-     "Google Vertex (2)",
-     10.0,
-     50.0,
-     0.0,
-     1687,
-     50.7
     ]
    ]
   },
   "anthropic/claude-fable-5.1": {
    "permaslug": "anthropic/claude-fable-5.1-20260831",
-   "eff_in": 1.679,
+   "eff_in": 1.4958,
    "eff_out": 50.0,
-   "cache_hit": 0.881,
+   "cache_hit": 0.896,
    "tps_wmedian": 66.6,
    "activity7d": {
     "days": 7,
-    "prompt": 73274589517,
-    "completion": 753279042,
-    "cached": 65774556511,
-    "reasoning": 302810014,
-    "requests": 672645
+    "prompt": 73898734169,
+    "completion": 760910941,
+    "cached": 66323009269,
+    "reasoning": 306001049,
+    "requests": 680349
    },
    "providers": [
     [
      "Anthropic",
-     1.2576,
+     1.1753,
      50.0,
-     0.917,
-     403676986,
+     0.924,
+     724723187,
      66.6
     ],
     [
      "Google Vertex (2)",
-     3.564,
+     4.0181,
      50.0,
-     0.72,
-     55368228,
+     0.68,
+     60888508,
      62.2
     ],
     [
      "Azure",
-     5.9011,
+     6.1245,
      50.0,
-     0.506,
-     17159108,
+     0.484,
+     19474287,
      62.4
     ],
     [
@@ -14278,349 +14278,349 @@
   },
   "anthropic/claude-fable-5.2": {
    "permaslug": "anthropic/claude-fable-5.2-20261109",
-   "eff_in": 0.6472,
-   "eff_out": 40.0058,
-   "cache_hit": 0.954,
-   "tps_wmedian": 80.5,
+   "eff_in": 0.6225,
+   "eff_out": 40.005,
+   "cache_hit": 0.957,
+   "tps_wmedian": 80.2,
    "activity7d": {
     "days": 7,
-    "prompt": 933387424561,
-    "completion": 10149399441,
-    "cached": 874741555427,
-    "reasoning": 5965917373,
-    "requests": 5663415
+    "prompt": 958504981243,
+    "completion": 10479378071,
+    "cached": 898428962423,
+    "reasoning": 6159616205,
+    "requests": 5864577
    },
    "providers": [
     [
      "Anthropic (1)",
-     0.6062,
+     0.5783,
      40.0,
-     0.959,
-     16056124639,
-     80.5
+     0.962,
+     25774725796,
+     80.2
     ],
     [
      "Azure",
-     0.6612,
+     0.664,
      40.0,
      0.952,
-     5990948812,
-     77.8
+     7546962965,
+     77.5
     ],
     [
      "Google Vertex",
-     0.7596,
+     0.7321,
      40.0,
-     0.943,
-     4447469794,
-     76.6
+     0.946,
+     6647266338,
+     77.0
     ],
     [
      "Amazon Bedrock",
-     1.2541,
+     1.3361,
      40.0,
-     0.904,
-     65322685,
+     0.894,
+     72251167,
      78.0
     ],
     [
      "Anthropic (2)",
-     14.7799,
+     15.1013,
      80.0,
-     0.089,
-     2458884,
-     173.1
+     0.066,
+     3331806,
+     173.3
     ]
    ]
   },
   "anthropic/claude-haiku-4.5": {
    "permaslug": "anthropic/claude-4.5-haiku-20251001",
-   "eff_in": 0.6393,
-   "eff_out": 5.0125,
-   "cache_hit": 0.442,
+   "eff_in": 0.6588,
+   "eff_out": 5.012,
+   "cache_hit": 0.42,
    "tps_wmedian": 90.0,
    "activity7d": {
     "days": 7,
-    "prompt": 106749660762,
-    "completion": 4791803005,
-    "cached": 45842616493,
-    "reasoning": 330203712,
-    "requests": 24123573
+    "prompt": 91119564947,
+    "completion": 4045444726,
+    "cached": 39800639934,
+    "reasoning": 288542454,
+    "requests": 20482506
    },
    "providers": [
     [
      "Amazon Bedrock (2)",
-     0.7357,
+     0.7457,
      5.0,
-     0.336,
-     895165410,
+     0.325,
+     1250086936,
      90.0
     ],
     [
      "Anthropic",
-     0.4549,
+     0.4716,
      5.0,
-     0.624,
-     227842286,
+     0.605,
+     308916027,
      82.9
     ],
     [
      "Amazon Bedrock (3)",
-     0.3879,
+     0.4096,
      5.4986,
-     0.768,
-     64123023,
+     0.744,
+     66497578,
      128.8
     ],
     [
      "Amazon Bedrock (1)",
-     0.3389,
+     0.3422,
      5.4989,
-     0.818,
-     63570953,
+     0.815,
+     63856192,
      133.3
     ],
     [
      "Google Vertex (2)",
-     0.7573,
+     0.7234,
      5.0,
-     0.309,
-     38824569,
+     0.344,
+     52725538,
      70.8
     ],
     [
      "Azure",
-     0.2667,
+     0.2764,
      5.0,
-     0.822,
-     34262212,
+     0.81,
+     44153541,
      78.4
     ],
     [
      "Google Vertex (1)",
-     1.173,
-     5.4996,
-     0.045,
-     2910540,
+     1.1519,
+     5.4997,
+     0.029,
+     4636966,
      123.9
     ],
     [
      "Google Vertex (3)",
-     1.1,
-     5.4996,
+     1.0999,
+     5.4993,
      0.0,
-     557235,
+     782079,
      99.3
     ]
    ]
   },
   "anthropic/claude-haiku-5.5": {
    "permaslug": "anthropic/claude-haiku-5.5-20261007",
-   "eff_in": 0.0672,
-   "eff_out": 0.5895,
-   "cache_hit": 0.649,
-   "tps_wmedian": 158.6,
+   "eff_in": 0.0684,
+   "eff_out": 0.5861,
+   "cache_hit": 0.64,
+   "tps_wmedian": 158.8,
    "activity7d": {
     "days": 7,
-    "prompt": 2901119374661,
-    "completion": 150131044580,
-    "cached": 1735457857633,
-    "reasoning": 84183532970,
-    "requests": 259152219
+    "prompt": 2529295532469,
+    "completion": 132747950857,
+    "cached": 1518767655911,
+    "reasoning": 74843710089,
+    "requests": 234448617
    },
    "providers": [
     [
      "Claude Platform on AWS",
-     0.0683,
-     0.5502,
-     0.581,
-     21283952625,
+     0.07,
+     0.5534,
+     0.582,
+     26757297980,
      168.1
     ],
     [
      "Anthropic",
-     0.0743,
-     0.6969,
-     0.721,
-     11570351033,
+     0.0748,
+     0.672,
+     0.698,
+     14019855631,
      157.6
     ],
     [
      "Google Vertex (1)",
-     0.074,
-     0.6424,
-     0.644,
-     6808978060,
+     0.0754,
+     0.6354,
+     0.624,
+     8560383296,
      154.2
     ],
     [
      "Amazon Bedrock (1)",
-     0.0522,
-     0.5611,
-     0.731,
-     6117381470,
+     0.0537,
+     0.5645,
+     0.725,
+     8089976520,
      148.1
     ],
     [
      "Azure (2)",
-     0.0444,
-     0.5231,
-     0.727,
-     3023711353,
+     0.0447,
+     0.5215,
+     0.723,
+     3957263665,
      170.8
     ],
     [
      "Google Vertex (2)",
-     0.0997,
-     0.5547,
-     0.283,
-     214997533,
+     0.1066,
+     0.56,
+     0.243,
+     395763869,
      158.6
     ],
     [
      "Google Vertex (3)",
-     0.0845,
-     0.59,
-     0.372,
-     174779677,
+     0.0841,
+     0.5873,
+     0.381,
+     228365956,
      166.8
     ],
     [
      "Amazon Bedrock (3)",
-     0.0822,
-     0.7465,
-     0.587,
-     81661160,
+     0.0935,
+     0.7919,
+     0.658,
+     120529901,
      158.8
     ],
     [
      "Amazon Bedrock (2)",
-     0.0683,
-     1.3753,
-     0.863,
-     58417075,
+     0.075,
+     1.2735,
+     0.839,
+     72335709,
      162.8
     ],
     [
      "Azure (1)",
-     0.048,
-     0.549,
-     0.676,
-     1277534,
+     0.0493,
+     0.5488,
+     0.666,
+     1365797,
      156.4
     ]
    ]
   },
   "anthropic/claude-opus-4.6": {
    "permaslug": "anthropic/claude-4.6-opus-20260205",
-   "eff_in": 2.0755,
-   "eff_out": 25.0038,
-   "cache_hit": 0.676,
-   "tps_wmedian": 40.0,
+   "eff_in": 2.0313,
+   "eff_out": 25.0028,
+   "cache_hit": 0.684,
+   "tps_wmedian": 39.9,
    "activity7d": {
     "days": 7,
-    "prompt": 93446255368,
-    "completion": 2588960667,
-    "cached": 66465582004,
-    "reasoning": 784976602,
-    "requests": 3406859
+    "prompt": 84996091459,
+    "completion": 2407581618,
+    "cached": 61078090142,
+    "reasoning": 754770563,
+    "requests": 3138423
    },
    "providers": [
     [
      "Claude Platform on AWS",
-     1.9079,
+     1.8178,
      25.0,
-     0.711,
-     700420911,
-     40.0
+     0.729,
+     972266336,
+     39.9
     ],
     [
      "Anthropic",
-     2.2661,
+     2.1208,
      25.0,
-     0.639,
-     131623006,
-     33.6
+     0.673,
+     181887028,
+     33.9
     ],
     [
      "Amazon Bedrock",
-     3.0627,
+     3.3948,
      25.0,
-     0.465,
-     69314969,
-     62.6
+     0.388,
+     111736092,
+     62.8
     ],
     [
      "Google Vertex (1)",
-     3.9952,
+     3.8004,
      25.0,
-     0.259,
-     14730260,
-     40.2
+     0.307,
+     25221739,
+     40.4
     ],
     [
      "Azure",
-     1.4691,
+     1.5549,
      25.0,
-     0.832,
-     4684692,
-     28.3
+     0.812,
+     4805416,
+     28.4
     ],
     [
      "Google Vertex (2)",
      5.5,
      27.4998,
      0.0,
-     196913,
+     208494,
      47.8
     ]
    ]
   },
   "anthropic/claude-opus-4.8": {
    "permaslug": "anthropic/claude-4.8-opus-20260528",
-   "eff_in": 1.6896,
-   "eff_out": 25.0916,
-   "cache_hit": 0.788,
+   "eff_in": 1.6924,
+   "eff_out": 25.1126,
+   "cache_hit": 0.784,
    "tps_wmedian": 66.1,
    "activity7d": {
     "days": 7,
-    "prompt": 97479736028,
-    "completion": 1594144475,
-    "cached": 77391947852,
-    "reasoning": 559576813,
-    "requests": 2147941
+    "prompt": 73900581025,
+    "completion": 1260518265,
+    "cached": 56831649389,
+    "reasoning": 394894978,
+    "requests": 1805744
    },
    "providers": [
     [
      "Claude Platform on AWS",
-     1.6611,
+     1.6412,
      25.0,
-     0.773,
-     338127454,
+     0.775,
+     447978220,
      66.1
     ],
     [
      "Anthropic (2)",
-     2.1238,
+     1.9826,
      25.0,
-     0.757,
-     204063055,
+     0.773,
+     268480881,
      56.3
     ],
     [
      "Amazon Bedrock (3)",
-     1.1239,
+     1.2812,
      25.0,
-     0.874,
-     175066748,
+     0.84,
+     197219313,
      67.8
     ],
     [
      "Google Vertex (2)",
-     2.2224,
+     2.1931,
      25.0,
-     0.697,
-     13684244,
+     0.698,
+     16381531,
      71.8
     ],
     [
@@ -14628,15 +14628,15 @@
      5.5,
      27.4998,
      0.0,
-     2092117,
+     2927284,
      93.4
     ],
     [
      "Anthropic (1)",
-     8.9735,
+     8.6559,
      50.0,
-     0.166,
-     511826,
+     0.212,
+     802654,
      172.8
     ],
     [
@@ -14644,15 +14644,15 @@
      5.0,
      25.0,
      0.0,
-     491254,
+     494536,
      59.0
     ],
     [
      "Amazon Bedrock (1)",
-     1.7064,
-     27.4914,
+     1.7073,
+     27.4921,
      0.817,
-     66657,
+     66705,
      70.7
     ],
     [
@@ -14660,72 +14660,72 @@
      5.4999,
      27.4997,
      0.0,
-     46462,
+     64933,
      73.4
     ]
    ]
   },
   "anthropic/claude-opus-5": {
    "permaslug": "anthropic/claude-opus-5-20260723",
-   "eff_in": 1.5262,
-   "eff_out": 25.1364,
-   "cache_hit": 0.797,
+   "eff_in": 1.2389,
+   "eff_out": 25.0913,
+   "cache_hit": 0.855,
    "tps_wmedian": 67.5,
    "activity7d": {
     "days": 7,
-    "prompt": 159008465770,
-    "completion": 2173571974,
-    "cached": 132046985377,
-    "reasoning": 854316161,
-    "requests": 2332710
+    "prompt": 143310344387,
+    "completion": 1843631764,
+    "cached": 119144408030,
+    "reasoning": 702726405,
+    "requests": 2014639
    },
    "providers": [
     [
      "Anthropic (2)",
-     1.3153,
+     0.9972,
      25.0,
-     0.845,
-     1074872282,
+     0.908,
+     2396490685,
      67.5
     ],
     [
      "Claude Platform on AWS",
-     1.9648,
+     1.8235,
      25.0,
-     0.699,
-     461001534,
+     0.728,
+     693579245,
      64.0
     ],
     [
      "Amazon Bedrock (2)",
-     1.388,
+     1.47,
      25.0,
-     0.82,
-     262458241,
+     0.802,
+     447248432,
      55.7
     ],
     [
      "Google Vertex (3)",
-     4.0263,
+     3.9946,
      25.0,
-     0.23,
-     20247834,
+     0.239,
+     22684427,
      52.4
     ],
     [
      "Anthropic (1)",
-     6.3534,
+     5.7654,
      50.0,
-     0.518,
-     1693560,
+     0.571,
+     2110488,
      172.9
     ],
     [
      "Google Vertex (1)",
      5.5,
-     27.4874,
+     27.4865,
      0.0,
-     1385214,
+     1860501,
      60.0
     ],
     [
@@ -14746,18 +14746,18 @@
     ],
     [
      "Azure (1)",
-     4.8908,
+     4.9238,
      25.0,
-     0.034,
-     82418,
+     0.023,
+     117598,
      63.4
     ],
     [
      "Amazon Bedrock (3)",
-     5.4998,
+     6.2206,
      27.4998,
      0.0,
-     7581,
+     12642,
      67.6
     ],
     [
@@ -14772,219 +14772,219 @@
   },
   "anthropic/claude-opus-5.5": {
    "permaslug": "anthropic/claude-opus-5.5-20260921",
-   "eff_in": 0.7356,
-   "eff_out": 20.1696,
-   "cache_hit": 0.89,
+   "eff_in": 0.7307,
+   "eff_out": 20.1572,
+   "cache_hit": 0.891,
    "tps_wmedian": 81.8,
    "activity7d": {
     "days": 7,
-    "prompt": 6428918289904,
-    "completion": 51725029896,
-    "cached": 5761168121626,
-    "reasoning": 22312816741,
-    "requests": 57474437
+    "prompt": 6454965358767,
+    "completion": 51994829000,
+    "cached": 5784489909239,
+    "reasoning": 22430059292,
+    "requests": 57737749
    },
    "providers": [
     [
      "Anthropic (1)",
-     0.7466,
+     0.745,
      20.0,
      0.905,
-     31967408017,
+     40052883595,
      85.2
     ],
     [
      "Claude Platform on AWS",
-     0.94,
+     0.9072,
      20.0,
-     0.825,
-     18922907839,
+     0.834,
+     25109952922,
      81.8
     ],
     [
      "Amazon Bedrock (2)",
-     0.7454,
+     0.7338,
      20.0,
-     0.878,
-     15828887310,
+     0.882,
+     21735736849,
      71.0
     ],
     [
      "Google Vertex (3)",
-     0.4384,
+     0.4404,
      20.0,
-     0.953,
-     15401638509,
+     0.952,
+     18321372347,
      81.7
     ],
     [
      "Amazon Bedrock (1)",
-     0.5899,
+     0.5877,
      22.0,
-     0.919,
-     433204731,
+     0.92,
+     519254724,
      49.1
     ],
     [
      "Anthropic (2)",
-     1.569,
+     1.5038,
      40.0,
-     0.866,
-     210296508,
+     0.874,
+     272426121,
      191.6
     ],
     [
      "Amazon Bedrock (3)",
-     0.4958,
+     0.505,
      22.0,
-     0.948,
-     209257953,
+     0.947,
+     243548183,
      81.6
     ],
     [
      "Azure (2)",
-     1.4305,
+     1.3337,
      20.0,
-     0.692,
-     96784337,
+     0.72,
+     122009608,
      79.4
     ],
     [
      "Google Vertex (2)",
-     2.1227,
+     2.2573,
      22.0,
-     0.597,
-     75902389,
+     0.562,
+     81072113,
      70.6
     ],
     [
      "Google Vertex (1)",
-     3.5951,
+     3.6478,
      22.0,
-     0.3,
-     11237733,
+     0.278,
+     13357974,
      93.1
     ]
    ]
   },
   "anthropic/claude-sonnet-4.5": {
    "permaslug": "anthropic/claude-4.5-sonnet-20250929",
-   "eff_in": 1.8472,
-   "eff_out": 15.0008,
-   "cache_hit": 0.445,
+   "eff_in": 1.8736,
+   "eff_out": 15.0007,
+   "cache_hit": 0.435,
    "tps_wmedian": 43.0,
    "activity7d": {
     "days": 7,
-    "prompt": 46702062442,
-    "completion": 2009908021,
-    "cached": 20518395486,
-    "reasoning": 118028766,
-    "requests": 5582561
+    "prompt": 39593346174,
+    "completion": 1721903626,
+    "cached": 17759843099,
+    "reasoning": 108566600,
+    "requests": 4795565
    },
    "providers": [
     [
      "Claude Platform on AWS",
-     1.8881,
+     1.9215,
      15.0006,
-     0.426,
-     672264748,
+     0.415,
+     917116332,
      43.0
     ],
     [
      "Amazon Bedrock (2)",
-     1.6508,
+     1.6576,
      15.0,
-     0.513,
-     151448572,
+     0.511,
+     207688191,
      47.4
     ],
     [
      "Anthropic",
-     1.9351,
+     1.9156,
      15.0,
      0.449,
-     57733257,
+     82995556,
      41.6
     ],
     [
      "Google Vertex (1)",
-     1.4363,
+     1.5873,
      15.0,
-     0.67,
-     7414311,
+     0.605,
+     10228104,
      35.0
     ],
     [
      "Azure",
-     3.2358,
+     3.1134,
      15.0,
-     0.006,
-     1016245,
+     0.003,
+     2117179,
      39.8
     ],
     [
      "Amazon Bedrock (1)",
      3.2999,
-     16.4982,
+     16.4978,
      0.0,
-     256266,
+     274208,
      77.6
     ],
     [
      "Google Vertex (2)",
-     3.0881,
-     0.0,
-     0.16,
-     13762,
+     3.2383,
+     16.3333,
+     0.124,
+     17740,
      null
     ]
    ]
   },
   "anthropic/claude-sonnet-4.6": {
    "permaslug": "anthropic/claude-4.6-sonnet-20260217",
-   "eff_in": 1.4576,
-   "eff_out": 15.0017,
-   "cache_hit": 0.612,
+   "eff_in": 1.3645,
+   "eff_out": 15.0015,
+   "cache_hit": 0.644,
    "tps_wmedian": 43.2,
    "activity7d": {
     "days": 7,
-    "prompt": 172440258103,
-    "completion": 7256687070,
-    "cached": 108536167884,
-    "reasoning": 239447344,
-    "requests": 12713979
+    "prompt": 174602919701,
+    "completion": 7353449325,
+    "cached": 109902613233,
+    "reasoning": 242431863,
+    "requests": 12935983
    },
    "providers": [
     [
      "Claude Platform on AWS",
-     1.7121,
+     1.648,
      15.0,
-     0.502,
-     1193364669,
+     0.525,
+     1661136041,
      43.2
     ],
     [
      "Amazon Bedrock (3)",
-     1.0436,
+     0.9673,
      15.0,
-     0.78,
-     857424251,
+     0.805,
+     1294406555,
      76.8
     ],
     [
      "Anthropic",
-     1.6554,
+     1.4872,
      15.0,
-     0.545,
-     389573071,
+     0.606,
+     534565586,
      41.5
     ],
     [
      "Google Vertex (3)",
-     1.1579,
+     1.2665,
      15.0,
-     0.737,
-     59114325,
+     0.7,
+     62788539,
      51.6
     ],
     [
@@ -14992,23 +14992,23 @@
      2.9419,
      16.4976,
      0.141,
-     1363513,
+     1363537,
      74.3
     ],
     [
      "Amazon Bedrock (1)",
-     3.2999,
-     16.4986,
+     3.2998,
+     16.4988,
      0.0,
-     989423,
+     1043311,
      95.0
     ],
     [
      "Azure",
-     3.031,
+     3.0563,
      15.0,
      0.0,
-     118942,
+     132069,
      43.3
     ],
     [
@@ -15022,83 +15022,91 @@
     [
      "Google Vertex (1)",
      3.2308,
-     16.4874,
+     16.4899,
      0.0,
-     394,
+     491,
      68.2
     ]
    ]
   },
   "anthropic/claude-sonnet-5": {
    "permaslug": "anthropic/claude-sonnet-5-20260630",
-   "eff_in": 0.7757,
-   "eff_out": 10.0118,
-   "cache_hit": 0.71,
+   "eff_in": 0.7388,
+   "eff_out": 10.0105,
+   "cache_hit": 0.731,
    "tps_wmedian": 77.8,
    "activity7d": {
     "days": 7,
-    "prompt": 399406017311,
-    "completion": 6496753246,
-    "cached": 312229188229,
-    "reasoning": 2908375202,
-    "requests": 11782647
+    "prompt": 333606206583,
+    "completion": 5451682227,
+    "cached": 260967465734,
+    "reasoning": 2487767366,
+    "requests": 9855107
    },
    "providers": [
     [
      "Claude Platform on AWS",
-     0.9047,
+     0.8946,
      10.0,
-     0.634,
-     2051863904,
+     0.64,
+     2680809668,
      77.8
     ],
     [
      "Anthropic",
-     0.64,
+     0.5948,
      10.0,
-     0.792,
-     1050352587,
+     0.814,
+     2067334582,
      74.4
     ],
     [
-     "Google Vertex (2)",
-     0.5174,
-     10.0,
-     0.857,
-     681212445,
-     82.8
-    ],
-    [
      "Amazon Bedrock (3)",
-     0.8456,
+     0.8225,
      10.0,
-     0.67,
-     667256438,
+     0.681,
+     951425160,
      53.5
     ],
     [
+     "Google Vertex (2)",
+     0.5145,
+     10.0,
+     0.861,
+     950333347,
+     82.8
+    ],
+    [
      "Google Vertex (3)",
-     1.4754,
+     1.6347,
      11.0,
-     0.388,
-     15815471,
+     0.304,
+     22165860,
      95.9
     ],
     [
      "Amazon Bedrock (1)",
-     0.4541,
+     0.4855,
      11.0,
-     0.902,
-     4070766,
+     0.888,
+     4272511,
      72.6
     ],
     [
      "Amazon Bedrock (2)",
-     1.396,
+     1.3042,
      11.0,
-     0.676,
-     692376,
+     0.703,
+     804363,
      61.5
+    ],
+    [
+     "Azure (1)",
+     1.9303,
+     10.0,
+     0.106,
+     798117,
+     83.8
     ],
     [
      "Azure (2)",
@@ -15107,103 +15115,95 @@
      0.657,
      539577,
      null
-    ],
-    [
-     "Azure (1)",
-     1.9333,
-     10.0,
-     0.117,
-     506818,
-     83.8
     ]
    ]
   },
   "anthropic/claude-sonnet-5.5": {
    "permaslug": "anthropic/claude-sonnet-5.5-20260928",
-   "eff_in": 0.5936,
-   "eff_out": 10.0271,
-   "cache_hit": 0.779,
+   "eff_in": 0.5905,
+   "eff_out": 10.0239,
+   "cache_hit": 0.78,
    "tps_wmedian": 105.5,
    "activity7d": {
     "days": 7,
-    "prompt": 2520567007735,
-    "completion": 42048502521,
-    "cached": 2018375857671,
-    "reasoning": 15323592237,
-    "requests": 60355456
+    "prompt": 2159290346115,
+    "completion": 36369452393,
+    "cached": 1719723823418,
+    "reasoning": 13086397991,
+    "requests": 52027431
    },
    "providers": [
     [
      "Claude Platform on AWS",
-     0.6366,
+     0.6382,
      10.0,
-     0.749,
-     9906675525,
+     0.748,
+     13515925473,
      110.0
     ],
     [
      "Amazon Bedrock (3)",
-     0.5853,
+     0.5733,
      10.0,
-     0.802,
-     8341468400,
+     0.806,
+     11370275016,
      88.6
     ],
     [
      "Anthropic",
-     0.602,
+     0.5837,
      10.0,
-     0.773,
-     6442972503,
+     0.782,
+     9342419990,
      103.8
     ],
     [
      "Google Vertex (1)",
-     0.518,
+     0.525,
      10.0,
-     0.804,
-     5061031584,
+     0.799,
+     7070685494,
      111.8
     ],
     [
      "Amazon Bedrock (2)",
-     0.3127,
+     0.3209,
      11.0,
-     0.923,
-     1200244659,
+     0.92,
+     1371410463,
      97.6
     ],
     [
      "Azure (2)",
-     1.1378,
+     1.1332,
      10.0,
-     0.49,
-     606628664,
+     0.488,
+     867411544,
      124.1
     ],
     [
      "Google Vertex (2)",
-     0.6306,
+     0.6424,
      11.0,
-     0.792,
-     341068526,
+     0.787,
+     362628458,
      109.8
     ],
     [
-     "Google Vertex (3)",
-     0.5388,
+     "Amazon Bedrock (1)",
+     0.5408,
      11.0,
-     0.832,
-     126974470,
-     105.5
+     0.83,
+     205159191,
+     115.9
     ],
     [
-     "Amazon Bedrock (1)",
-     0.4674,
+     "Google Vertex (3)",
+     0.5108,
      11.0,
-     0.858,
-     120940307,
-     115.9
+     0.844,
+     154322077,
+     105.5
     ],
     [
      "Azure (1)",
@@ -15223,11 +15223,11 @@
    "tps_wmedian": null,
    "activity7d": {
     "days": 7,
-    "prompt": 37045678899,
+    "prompt": 30919855412,
     "completion": 0,
     "cached": 0,
     "reasoning": 0,
-    "requests": 27102867
+    "requests": 23443492
    },
    "providers": [
     [
@@ -15235,557 +15235,557 @@
      0.0098,
      0.0,
      0.0,
-     367725271,
+     458369239,
      null
     ],
     [
      "DeepInfra",
-     0.0097,
+     0.0096,
      0.0,
      0.0,
-     142338233,
+     167057559,
      null
     ]
    ]
   },
   "deepseek/deepseek-v3.2": {
    "permaslug": "deepseek/deepseek-v3.2-20251201",
-   "eff_in": 0.1852,
-   "eff_out": 0.5438,
-   "cache_hit": 0.627,
+   "eff_in": 0.1854,
+   "eff_out": 0.5492,
+   "cache_hit": 0.625,
    "tps_wmedian": 23.1,
    "activity7d": {
     "days": 7,
-    "prompt": 276388041386,
-    "completion": 13387166396,
-    "cached": 182035854056,
-    "reasoning": 836238964,
-    "requests": 37009050
+    "prompt": 240668188163,
+    "completion": 11741049990,
+    "cached": 158227940011,
+    "reasoning": 710032804,
+    "requests": 32517393
    },
    "providers": [
     [
      "DeepInfra",
-     0.1753,
-     0.3787,
-     0.651,
-     2095106237,
+     0.1756,
+     0.3788,
+     0.649,
+     2710006894,
      23.1
     ],
     [
      "SiliconFlow",
-     0.1827,
+     0.1834,
      0.7991,
-     0.641,
-     1459458005,
+     0.635,
+     1951036588,
      16.5
     ],
     [
      "Venice",
-     0.1908,
+     0.1898,
      0.3789,
-     0.532,
-     407573337,
+     0.539,
+     539158807,
      25.5
     ],
     [
      "Featherless",
-     0.3603,
+     0.355,
      0.959,
-     0.374,
-     127438765,
+     0.385,
+     167287106,
      31.7
     ]
    ]
   },
   "deepseek/deepseek-v4-flash": {
    "permaslug": "deepseek/deepseek-v4-flash-20260423",
-   "eff_in": 0.0513,
-   "eff_out": 0.2518,
+   "eff_in": 0.0511,
+   "eff_out": 0.2542,
    "cache_hit": 0.668,
    "tps_wmedian": 115.1,
    "activity7d": {
     "days": 7,
-    "prompt": 1686956120267,
-    "completion": 96997060861,
-    "cached": 1136831230748,
-    "reasoning": 35532218359,
-    "requests": 210131066
+    "prompt": 1717381482848,
+    "completion": 98527697317,
+    "cached": 1157824654396,
+    "reasoning": 36130178140,
+    "requests": 213573164
    },
    "providers": [
     [
      "Wafer",
-     0.0491,
-     0.1693,
-     0.739,
-     8782938919,
+     0.0488,
+     0.1692,
+     0.741,
+     11909821391,
      115.1
     ],
     [
      "Relace",
-     0.049,
-     0.4496,
-     0.751,
-     5501512531,
+     0.0492,
+     0.4497,
+     0.743,
+     7031260557,
      138.5
     ],
     [
      "DeepInfra (3)",
-     0.0571,
+     0.0547,
      0.1792,
-     0.456,
-     3712304006,
+     0.489,
+     5589486047,
      77.6
     ],
     [
      "StreamLake",
-     0.0381,
-     0.1669,
-     0.68,
-     3608593081,
+     0.0383,
+     0.1665,
+     0.675,
+     4479298185,
      54.9
     ],
     [
      "SiliconFlow",
-     0.0413,
+     0.0407,
      0.2793,
-     0.869,
-     859755553,
+     0.875,
+     1154226215,
      84.4
     ],
     [
      "Fireworks",
-     0.0489,
-     0.1396,
-     0.375,
-     593509272,
+     0.0469,
+     0.1395,
+     0.412,
+     886677691,
      54.0
     ],
     [
      "Parasail",
-     0.1187,
-     0.2793,
-     0.304,
-     576349443,
+     0.1176,
+     0.2795,
+     0.319,
+     839940857,
      111.5
     ],
     [
      "DeepInfra (2)",
-     0.0903,
-     0.269,
-     0.413,
-     243902488,
+     0.0897,
+     0.2691,
+     0.419,
+     365134859,
      70.4
     ],
     [
      "Azure",
-     0.0791,
+     0.0783,
      0.5588,
-     0.731,
-     187141305,
+     0.735,
+     250040968,
      100.8
     ],
     [
      "Baidu Qianfan",
-     0.0974,
+     0.0976,
      0.2792,
-     0.38,
-     157930393,
+     0.378,
+     213828300,
      88.5
     ],
     [
      "Venice",
-     0.1043,
-     0.274,
-     0.306,
-     121481825,
+     0.0965,
+     0.2741,
+     0.377,
+     198284057,
      62.9
     ],
     [
      "DeepInfra (1)",
-     0.0356,
-     0.1421,
-     0.63,
-     115712570,
+     0.036,
+     0.142,
+     0.625,
+     151787286,
      63.9
     ]
    ]
   },
   "deepseek/deepseek-v4-flash-0731": {
    "permaslug": "deepseek/deepseek-v4-flash-20260731",
-   "eff_in": 0.0483,
-   "eff_out": 0.2639,
-   "cache_hit": 0.71,
-   "tps_wmedian": 99.1,
+   "eff_in": 0.0481,
+   "eff_out": 0.2609,
+   "cache_hit": 0.707,
+   "tps_wmedian": 101.4,
    "activity7d": {
     "days": 7,
-    "prompt": 2576367472377,
-    "completion": 159949617761,
-    "cached": 1893047390056,
-    "reasoning": 68627571802,
-    "requests": 336371785
+    "prompt": 2281626948275,
+    "completion": 138563584968,
+    "cached": 1695504054894,
+    "reasoning": 57680905737,
+    "requests": 308209354
    },
    "providers": [
     [
      "Wafer (2)",
-     0.0384,
+     0.0387,
      0.2694,
-     0.675,
-     7425211771,
-     99.1
-    ],
-    [
-     "DigitalOcean",
-     0.0359,
-     0.2375,
-     0.873,
-     4570961590,
-     182.6
+     0.651,
+     10394710336,
+     98.9
     ],
     [
      "Cohere",
-     0.0656,
+     0.0661,
      0.2194,
-     0.739,
-     3780327217,
-     147.1
+     0.731,
+     5969344339,
+     145.8
+    ],
+    [
+     "DigitalOcean",
+     0.0381,
+     0.2378,
+     0.85,
+     5793770952,
+     178.0
     ],
     [
      "DeepInfra (1)",
-     0.0535,
+     0.0524,
      0.2697,
-     0.54,
-     3475300765,
-     95.5
-    ],
-    [
-     "Nebius Token Factory",
-     0.0351,
-     0.2791,
-     0.807,
-     2269735616,
-     133.6
+     0.557,
+     5132023515,
+     101.4
     ],
     [
      "Relace",
-     0.0271,
-     0.1393,
-     0.767,
-     1911481001,
-     131.8
+     0.0226,
+     0.1394,
+     0.846,
+     4879395721,
+     129.9
     ],
     [
-     "Venice",
-     0.0472,
-     0.2594,
-     0.812,
-     1288824454,
-     142.6
-    ],
-    [
-     "Parasail",
-     0.1005,
-     0.2796,
-     0.438,
-     1266423028,
-     84.0
+     "Nebius Token Factory",
+     0.0356,
+     0.279,
+     0.803,
+     3801551130,
+     132.2
     ],
     [
      "CoreWeave",
-     0.0784,
-     0.2695,
-     0.644,
-     1203536880,
+     0.0806,
+     0.2699,
+     0.617,
+     2254205181,
      88.1
     ],
     [
-     "StreamLake",
-     0.0269,
-     0.2771,
-     0.74,
-     1147325976,
-     65.0
+     "Venice",
+     0.0478,
+     0.2594,
+     0.806,
+     1910373826,
+     143.2
+    ],
+    [
+     "Parasail",
+     0.1017,
+     0.2796,
+     0.425,
+     1822019738,
+     84.2
     ],
     [
      "Inceptron",
-     0.0468,
-     0.4945,
-     0.808,
-     825159479,
-     38.6
+     0.0456,
+     0.4944,
+     0.819,
+     1393688693,
+     37.1
+    ],
+    [
+     "StreamLake",
+     0.0324,
+     0.2991,
+     0.711,
+     1392101836,
+     63.0
     ],
     [
      "DeepInfra (3)",
-     0.0406,
+     0.0404,
      0.1784,
-     0.429,
-     712738381,
-     61.2
+     0.433,
+     1062647494,
+     64.1
     ]
    ]
   },
   "deepseek/deepseek-v4-pro": {
    "permaslug": "deepseek/deepseek-v4-pro-20260423",
-   "eff_in": 0.3037,
-   "eff_out": 1.9194,
-   "cache_hit": 0.834,
-   "tps_wmedian": 55.6,
+   "eff_in": 0.3051,
+   "eff_out": 1.9319,
+   "cache_hit": 0.832,
+   "tps_wmedian": 54.9,
    "activity7d": {
     "days": 7,
-    "prompt": 626869384892,
-    "completion": 21800921828,
-    "cached": 546514435661,
-    "reasoning": 13040683455,
-    "requests": 22394137
+    "prompt": 637446296503,
+    "completion": 22087344587,
+    "cached": 555634203848,
+    "reasoning": 13195327623,
+    "requests": 22962245
    },
    "providers": [
     [
      "Relace",
-     0.3092,
+     0.3132,
      1.5065,
-     0.84,
-     4552922987,
-     119.5
+     0.834,
+     5549763073,
+     120.4
     ],
     [
      "DeepInfra (2)",
-     0.3346,
+     0.3245,
      2.5993,
-     0.805,
-     2408977944,
-     55.6
+     0.813,
+     3528138996,
+     54.9
     ],
     [
      "StreamLake",
-     0.1787,
-     1.7832,
-     0.872,
-     1825867974,
-     39.1
+     0.1815,
+     1.786,
+     0.869,
+     2205684456,
+     39.2
     ],
     [
      "NovitaAI",
-     0.3087,
-     2.5595,
+     0.308,
+     2.5601,
      0.829,
-     800718885,
-     55.2
+     1059827806,
+     54.1
     ],
     [
      "DeepInfra (3)",
-     0.3784,
+     0.3808,
      3.8992,
-     0.873,
-     644890780,
-     46.9
+     0.872,
+     711003352,
+     45.4
     ],
     [
      "SiliconFlow",
-     0.2426,
-     1.6993,
-     0.802,
-     247785676,
-     35.1
+     0.246,
+     1.6994,
+     0.798,
+     299344903,
+     35.2
     ],
     [
      "Azure",
-     0.7151,
-     3.8291,
-     0.683,
-     113927528,
-     83.8
+     0.6084,
+     3.8294,
+     0.744,
+     211289197,
+     86.4
     ],
     [
      "Baidu Qianfan",
-     0.6573,
+     0.6569,
      3.3797,
      0.666,
-     74175537,
-     52.1
+     91095600,
+     52.6
     ],
     [
      "Alibaba Cloud Int. (2)",
-     0.3924,
-     2.8314,
-     0.789,
-     34918417,
-     38.1
+     0.3926,
+     2.8313,
+     0.788,
+     41164511,
+     38.2
     ],
     [
      "Venice",
-     0.8579,
-     3.3004,
-     0.6,
-     23016395,
-     49.7
+     0.8508,
+     3.3003,
+     0.605,
+     29194145,
+     47.5
     ],
     [
      "DeepInfra (1)",
-     0.5521,
+     0.5673,
      2.0794,
-     0.508,
-     7428771,
-     45.9
+     0.492,
+     8902808,
+     44.5
     ],
     [
      "Alibaba Cloud Int. (1)",
-     0.988,
+     0.9749,
      3.1194,
-     0.4,
-     2163817,
-     38.7
+     0.409,
+     2658611,
+     38.5
     ]
    ]
   },
   "deepseek/deepseek-v4-pro-0813": {
    "permaslug": "deepseek/deepseek-v4-pro-20260813",
-   "eff_in": 0.1831,
-   "eff_out": 4.0635,
-   "cache_hit": 0.796,
+   "eff_in": 0.182,
+   "eff_out": 4.1045,
+   "cache_hit": 0.801,
    "tps_wmedian": 79.2,
    "activity7d": {
     "days": 7,
-    "prompt": 696843411723,
-    "completion": 27791342405,
-    "cached": 549305894605,
-    "reasoning": 19355050833,
-    "requests": 39368727
+    "prompt": 709033900776,
+    "completion": 28173275323,
+    "cached": 558880162952,
+    "reasoning": 19575556048,
+    "requests": 40164010
    },
    "providers": [
     [
      "Relace",
      0.0999,
      5.0,
-     0.638,
-     2234946955,
+     0.665,
+     3332810020,
      95.0
     ],
     [
-     "DeepSeek",
-     0.1773,
-     3.1982,
-     0.863,
-     1952145581,
-     54.4
+     "Wafer (2)",
+     0.0993,
+     4.4391,
+     0.833,
+     2941417595,
+     79.2
     ],
     [
-     "Wafer (2)",
-     0.0995,
-     4.4391,
-     0.821,
-     1940487854,
-     79.2
+     "DeepSeek",
+     0.1898,
+     3.3771,
+     0.861,
+     2583973633,
+     54.4
     ],
     [
      "Wafer (1)",
      0.2841,
      4.2986,
-     0.886,
-     1398754284,
+     0.885,
+     1934321795,
      90.9
     ],
     [
      "StreamLake",
-     0.1156,
+     0.1197,
      1.9784,
-     0.853,
-     1054117948,
+     0.847,
+     1363232017,
      41.9
     ],
     [
      "DigitalOcean",
-     0.2464,
-     3.9591,
-     0.841,
-     973064564,
+     0.2483,
+     3.959,
+     0.84,
+     1236265115,
      105.2
     ],
     [
      "DeepInfra (3)",
-     0.332,
-     2.5992,
-     0.807,
-     341730647,
+     0.3282,
+     2.599,
+     0.81,
+     448380394,
      55.1
     ],
     [
+     "Pearl Research",
+     0.1359,
+     3.2997,
+     0.912,
+     197891043,
+     69.4
+    ],
+    [
      "CoreWeave",
-     0.7444,
+     0.6858,
      3.9597,
-     0.447,
-     133161074,
+     0.493,
+     194009129,
      57.8
     ],
     [
      "Together",
-     0.4867,
-     3.9581,
-     0.7,
-     124790733,
+     0.5097,
+     3.9582,
+     0.681,
+     153961491,
      76.1
     ],
     [
-     "Pearl Research",
-     0.1456,
-     3.2997,
-     0.903,
-     124196933,
-     69.4
-    ],
-    [
      "Baidu Qianfan",
-     0.3968,
+     0.4124,
      3.9587,
-     0.722,
-     75327427,
+     0.71,
+     94608174,
      43.8
     ],
     [
      "Parasail (1)",
-     0.3352,
+     0.3176,
      5.9397,
-     0.859,
-     56127040,
+     0.869,
+     86687246,
      75.5
     ]
    ]
   },
   "deepseek/deepseek-v4.1-flash": {
    "permaslug": "deepseek/deepseek-v4.1-flash-20260910",
-   "eff_in": 0.0247,
-   "eff_out": 0.6953,
-   "cache_hit": 0.895,
-   "tps_wmedian": 159.9,
+   "eff_in": 0.0241,
+   "eff_out": 0.68,
+   "cache_hit": 0.898,
+   "tps_wmedian": 159.8,
    "activity7d": {
     "days": 7,
-    "prompt": 12842964078915,
-    "completion": 304294250992,
-    "cached": 11544745965956,
-    "reasoning": 202816271732,
-    "requests": 453932379
+    "prompt": 13057346041116,
+    "completion": 308833272499,
+    "cached": 11740737768953,
+    "reasoning": 205767163534,
+    "requests": 462450649
    },
    "providers": [
     [
      "DeepInfra (3)",
-     0.0156,
-     0.4214,
-     0.917,
-     23989268600,
-     115.4
+     0.015,
+     0.4209,
+     0.921,
+     39820755218,
+     115.5
     ],
     [
      "Wafer (2)",
-     0.022,
+     0.0221,
      0.5667,
-     0.88,
-     21365593919,
-     179.1
+     0.876,
+     26978041567,
+     179.6
     ],
     [
      "Together (1)",
-     0.0301,
+     0.0311,
      1.4997,
-     0.938,
-     15675871191,
+     0.936,
+     20079056780,
      251.4
     ],
     [
@@ -15793,168 +15793,168 @@
      0.0166,
      0.6595,
      0.929,
-     12670720123,
-     151.5
+     16187843205,
+     151.9
     ],
     [
      "Relace",
-     0.0146,
+     0.0149,
      0.4997,
-     0.9,
-     12370430698,
-     119.2
+     0.898,
+     14989633895,
+     120.1
     ],
     [
      "DigitalOcean",
      0.0193,
      0.8995,
      0.933,
-     10658171973,
-     175.1
+     13345039954,
+     174.6
     ],
     [
      "Wafer (1)",
-     0.0273,
+     0.0276,
      0.6493,
-     0.914,
-     8521244699,
-     193.0
+     0.912,
+     10632644046,
+     194.9
     ],
     [
      "Together (2)",
-     0.0543,
+     0.0527,
      1.1993,
-     0.836,
-     7914744538,
-     260.4
+     0.841,
+     10049852863,
+     259.5
     ],
     [
      "inference.net (1)",
-     0.0189,
+     0.0181,
      0.5994,
-     0.885,
-     7048675624,
-     145.9
-    ],
-    [
-     "Baseten (1)",
-     0.023,
-     1.1996,
-     0.945,
-     6922902753,
-     200.1
+     0.893,
+     9613286858,
+     146.2
     ],
     [
      "Open Inference",
-     0.031,
+     0.0307,
      0.5999,
-     0.827,
-     6921769325,
-     159.9
+     0.837,
+     9202613108,
+     159.8
+    ],
+    [
+     "Baseten (1)",
+     0.0229,
+     1.1996,
+     0.946,
+     8896652886,
+     199.9
     ],
     [
      "inference.net (2)",
-     0.0212,
+     0.0211,
      0.5994,
-     0.861,
-     6467969046,
-     130.4
+     0.862,
+     8540913826,
+     129.9
     ]
    ]
   },
   "deepseek/deepseek-v4.1-flash-1017": {
    "permaslug": "deepseek/deepseek-v4.1-flash-20261017",
    "eff_in": 0.01,
-   "eff_out": 0.6938,
-   "cache_hit": 0.959,
+   "eff_out": 0.7127,
+   "cache_hit": 0.96,
    "tps_wmedian": 143.1,
    "activity7d": {
     "days": 7,
-    "prompt": 95481726171398,
-    "completion": 1210256257279,
-    "cached": 90818713768281,
-    "reasoning": 817331279089,
-    "requests": 1157632932
+    "prompt": 97581398693988,
+    "completion": 1230861850168,
+    "cached": 92838091123558,
+    "reasoning": 830721068233,
+    "requests": 1180180265
    },
    "providers": [
     [
      "DeepSeek",
      0.0088,
-     1.0504,
-     0.985,
-     721080575812,
+     1.0884,
+     0.987,
+     986396245313,
      143.1
     ],
     [
      "Pareto Inference",
-     0.005,
-     0.4818,
+     0.0053,
+     0.5111,
      0.979,
-     222690322897,
+     300141304991,
      94.2
     ],
     [
      "DeepInfra (1)",
-     0.0109,
-     0.3004,
-     0.92,
-     130214873614,
+     0.0104,
+     0.2997,
+     0.925,
+     167126912998,
      90.0
     ],
     [
      "Wafer (2)",
      0.0113,
      0.4998,
-     0.951,
-     86463443142,
+     0.95,
+     112601886468,
      135.5
     ],
     [
      "StreamLake",
-     0.0047,
+     0.0061,
      0.3597,
-     0.967,
-     62554682531,
+     0.951,
+     82297443262,
      79.9
     ],
     [
-     "Nebius Token Factory",
-     0.015,
-     0.7197,
-     0.936,
-     51748442983,
-     228.8
-    ],
-    [
      "Pearl Research",
-     0.0105,
+     0.0103,
      0.2998,
-     0.841,
-     51503813036,
+     0.844,
+     69103315954,
      130.0
     ],
     [
+     "Nebius Token Factory",
+     0.0151,
+     0.7197,
+     0.935,
+     65908290815,
+     228.8
+    ],
+    [
      "Crusoe",
-     0.0137,
+     0.0136,
      0.7797,
-     0.95,
-     37323620758,
+     0.951,
+     47574966909,
      180.1
     ],
     [
      "Cohere",
-     0.0085,
+     0.0086,
      0.3996,
      0.946,
-     32494356884,
+     42956454978,
      120.8
     ],
     [
      "Wafer (1)",
-     0.0095,
+     0.0096,
      0.4998,
-     0.95,
-     31651481329,
+     0.948,
+     40141589014,
      173.4
     ],
     [
@@ -15962,7 +15962,7 @@
      0.0065,
      0.8994,
      0.926,
-     29205411060,
+     38204660239,
      159.6
     ],
     [
@@ -15970,226 +15970,226 @@
      0.0058,
      0.2996,
      0.961,
-     26722001440,
+     35382239065,
      104.8
     ]
    ]
   },
   "google/gemini-3.7-flash": {
    "permaslug": "google/gemini-3.7-flash-20260813",
-   "eff_in": 0.411,
-   "eff_out": 3.8202,
-   "cache_hit": 0.504,
+   "eff_in": 0.4116,
+   "eff_out": 3.8181,
+   "cache_hit": 0.507,
    "tps_wmedian": 98.8,
    "activity7d": {
     "days": 7,
-    "prompt": 214974008551,
-    "completion": 21957336208,
-    "cached": 101281646057,
-    "reasoning": 10270088221,
-    "requests": 20014124
+    "prompt": 176922596790,
+    "completion": 12040267434,
+    "cached": 88143764151,
+    "reasoning": 5337469027,
+    "requests": 15094390
    },
    "providers": [
     [
      "Google Vertex (4)",
-     0.433,
-     4.0969,
-     0.502,
-     5017543315,
+     0.4394,
+     4.0735,
+     0.499,
+     5626090297,
      98.8
     ],
     [
      "Google AI Studio (3)",
-     0.3919,
-     4.223,
-     0.57,
-     602619433,
+     0.3905,
+     4.2088,
+     0.573,
+     802988775,
      73.0
     ],
     [
      "Google AI Studio (1)",
-     0.152,
+     0.1559,
      1.8743,
-     0.678,
-     422681374,
+     0.667,
+     565938643,
      70.6
     ],
     [
      "Google Vertex (1)",
-     0.3704,
-     1.8766,
-     0.015,
-     205642299,
+     0.3319,
+     1.8802,
+     0.135,
+     258102799,
      81.6
     ],
     [
      "Google Vertex (2)",
-     1.017,
-     8.522,
-     0.366,
-     18547950,
+     1.0001,
+     8.3574,
+     0.369,
+     25731337,
      72.4
     ],
     [
      "Google Vertex (3)",
-     1.1084,
-     8.2369,
-     0.358,
-     6786589,
+     1.153,
+     8.2414,
+     0.333,
+     10021331,
      80.0
     ],
     [
      "Google AI Studio (2)",
-     0.6619,
-     6.747,
-     0.567,
-     3541104,
+     0.6643,
+     6.7477,
+     0.565,
+     4095668,
      61.4
     ]
    ]
   },
   "google/gemma-4-26b-a4b-it": {
    "permaslug": "google/gemma-4-26b-a4b-it-20260403",
-   "eff_in": 0.0694,
-   "eff_out": 0.2696,
-   "cache_hit": 0.247,
-   "tps_wmedian": 119.9,
+   "eff_in": 0.0698,
+   "eff_out": 0.2681,
+   "cache_hit": 0.236,
+   "tps_wmedian": 118.5,
    "activity7d": {
     "days": 7,
-    "prompt": 662026813917,
-    "completion": 45180560764,
-    "cached": 119924587805,
-    "reasoning": 2713957667,
-    "requests": 204992730
+    "prompt": 674820466689,
+    "completion": 45904388143,
+    "cached": 122588952237,
+    "reasoning": 2749925524,
+    "requests": 208890961
    },
    "providers": [
     [
      "Nextbit",
-     0.0587,
+     0.059,
      0.2243,
-     0.293,
-     5982072583,
-     132.4
+     0.281,
+     7354486235,
+     131.9
     ],
     [
      "Makora",
-     0.0793,
+     0.0799,
      0.2793,
-     0.261,
-     3009396397,
-     119.9
-    ],
-    [
-     "CoreWeave",
-     0.0807,
-     0.2985,
-     0.385,
-     1375720885,
-     106.4
+     0.245,
+     3719228932,
+     118.5
     ],
     [
      "Darkbloom",
-     0.0431,
+     0.0434,
      0.168,
-     0.112,
-     1304969504,
-     58.1
+     0.103,
+     1650791484,
+     58.2
+    ],
+    [
+     "CoreWeave",
+     0.081,
+     0.2983,
+     0.379,
+     1648615609,
+     106.4
     ],
     [
      "Prime Intellect (1)",
-     0.0959,
-     0.3491,
-     0.029,
-     1011182169,
-     91.9
+     0.0962,
+     0.3496,
+     0.026,
+     1227464914,
+     91.2
     ],
     [
      "io.net",
      0.0635,
      0.2889,
-     0.124,
-     538305821,
-     63.1
+     0.123,
+     677366922,
+     62.4
     ],
     [
      "Cloudflare",
-     0.0969,
+     0.0968,
      0.2997,
-     0.061,
-     402329090,
-     46.4
+     0.064,
+     536420646,
+     47.1
     ],
     [
      "DeepInfra",
-     0.0698,
-     0.3385,
+     0.0699,
+     0.3386,
      0.0,
-     269454889,
-     57.5
+     354050883,
+     59.6
     ],
     [
      "Parasail",
-     0.0903,
-     0.3978,
-     0.496,
-     194206123,
-     84.0
+     0.0937,
+     0.3976,
+     0.453,
+     234001425,
+     84.2
     ],
     [
      "Google Vertex",
      0.1499,
      0.5997,
-     0.464,
-     161280874,
-     34.0
+     0.48,
+     211467215,
+     35.0
     ],
     [
      "AkashML",
-     0.0632,
+     0.0633,
      0.2386,
-     0.278,
-     87393019,
-     74.5
+     0.273,
+     100612052,
+     80.0
     ],
     [
      "SiliconFlow",
-     0.1062,
+     0.1073,
      0.3989,
-     0.375,
-     40601674,
-     72.1
+     0.363,
+     44475262,
+     70.4
     ]
    ]
   },
   "google/gemma-4-31b-it": {
    "permaslug": "google/gemma-4-31b-it-20260402",
-   "eff_in": 0.1327,
-   "eff_out": 0.4431,
-   "cache_hit": 0.274,
+   "eff_in": 0.1333,
+   "eff_out": 0.4439,
+   "cache_hit": 0.279,
    "tps_wmedian": 89.4,
    "activity7d": {
     "days": 7,
-    "prompt": 586699504564,
-    "completion": 47909944074,
-    "cached": 200190538769,
-    "reasoning": 7634929502,
-    "requests": 135292728
+    "prompt": 516197559905,
+    "completion": 43469953139,
+    "cached": 178895918950,
+    "reasoning": 6670686063,
+    "requests": 121440310
    },
    "providers": [
     [
      "KT",
      0.0999,
      0.3393,
-     0.15,
-     1807087795,
+     0.161,
+     2354335058,
      124.6
     ],
     [
      "DeepInfra (1)",
      0.1037,
      0.5088,
-     0.521,
-     1412269257,
+     0.52,
+     1797755456,
      50.0
     ],
     [
@@ -16197,331 +16197,331 @@
      0.1399,
      0.3992,
      0.101,
-     1159066690,
+     1463045135,
      101.6
     ],
     [
      "CoreWeave",
      0.0999,
-     0.3391,
-     0.452,
-     906229282,
+     0.339,
+     0.431,
+     1187507862,
      65.8
     ],
     [
      "Nextbit",
-     0.115,
+     0.1151,
      0.339,
-     0.199,
-     895411293,
+     0.197,
+     1110005067,
      89.4
+    ],
+    [
+     "ModelRun [by Modular]",
+     0.457,
+     1.0,
+     0.533,
+     491781302,
+     208.0
     ],
     [
      "DeepInfra (2)",
      0.1999,
      0.3989,
      0.0,
-     387256711,
+     478566302,
      22.0
     ],
     [
-     "ModelRun [by Modular]",
-     0.4631,
-     1.0,
-     0.521,
-     353295323,
-     208.0
-    ],
-    [
      "Parasail",
-     0.1295,
-     0.3985,
-     0.226,
-     336804357,
+     0.1271,
+     0.3986,
+     0.253,
+     472107034,
      39.0
     ],
     [
      "Venice",
-     0.0993,
-     0.3585,
-     0.294,
-     144595199,
+     0.0899,
+     0.3586,
+     0.429,
+     221010152,
      41.6
     ],
     [
      "Crusoe",
      0.1399,
      0.3989,
-     0.395,
-     107224231,
+     0.353,
+     127268964,
      53.5
     ],
     [
      "Modal",
-     0.2973,
+     0.2929,
      0.0994,
-     0.177,
-     63873436,
+     0.196,
+     99776384,
      136.3
     ],
     [
      "Chutes",
-     0.0392,
-     0.3685,
-     0.748,
-     47805195,
+     0.0422,
+     0.3686,
+     0.72,
+     57324893,
      20.0
     ]
    ]
   },
   "inclusionai/ling-3.0-flash": {
    "permaslug": "inclusionai/ling-3.0-flash-20260723",
-   "eff_in": 0.0117,
-   "eff_out": 0.0762,
-   "cache_hit": 0.626,
+   "eff_in": 0.0116,
+   "eff_out": 0.0756,
+   "cache_hit": 0.629,
    "tps_wmedian": 102.0,
    "activity7d": {
     "days": 7,
-    "prompt": 110136384804,
-    "completion": 6728409043,
-    "cached": 63073145586,
-    "reasoning": 2551311766,
-    "requests": 19442059
+    "prompt": 89717164981,
+    "completion": 5825142624,
+    "cached": 48994799640,
+    "reasoning": 2120536997,
+    "requests": 17207359
    },
    "providers": [
     [
      "Ant Digital",
-     0.0103,
+     0.0102,
      0.062,
-     0.636,
-     1946766986,
+     0.639,
+     2451574508,
      102.0
     ],
     [
      "DeepInfra",
-     0.0389,
-     0.1781,
-     0.435,
-     108614889,
+     0.0396,
+     0.1782,
+     0.421,
+     124585581,
      106.0
     ]
    ]
   },
   "minimax/minimax-m3": {
    "permaslug": "minimax/minimax-m3-20260531",
-   "eff_in": 0.0709,
-   "eff_out": 1.0896,
-   "cache_hit": 0.954,
-   "tps_wmedian": 18.5,
+   "eff_in": 0.0708,
+   "eff_out": 1.084,
+   "cache_hit": 0.953,
+   "tps_wmedian": 18.1,
    "activity7d": {
     "days": 7,
-    "prompt": 465025500485,
-    "completion": 5194137165,
-    "cached": 436106445792,
-    "reasoning": 3354685091,
-    "requests": 7477265
+    "prompt": 473924561166,
+    "completion": 5252885143,
+    "cached": 444701689418,
+    "reasoning": 3389889563,
+    "requests": 7571077
    },
    "providers": [
     [
      "MiniMax",
-     0.0613,
+     0.0616,
      1.1991,
-     0.994,
-     4883170418,
-     18.5
+     0.993,
+     6117282744,
+     18.1
     ],
     [
      "CoreWeave",
-     0.0941,
+     0.095,
      0.9593,
-     0.755,
-     566719974,
-     142.7
+     0.75,
+     749430723,
+     139.9
     ],
     [
      "Parasail (2)",
-     0.086,
+     0.0849,
      1.1996,
-     0.892,
-     341937371,
-     78.1
+     0.896,
+     404762793,
+     77.8
     ],
     [
      "Parasail (1)",
-     0.1519,
+     0.1514,
      1.7996,
-     0.828,
-     289170358,
-     60.8
+     0.829,
+     322444824,
+     59.0
     ],
     [
      "DeepInfra (2)",
-     0.0925,
-     1.0988,
-     0.837,
-     127129586,
-     31.4
+     0.0954,
+     1.0989,
+     0.824,
+     154623883,
+     30.5
     ],
     [
      "Venice",
-     0.1058,
+     0.1061,
      1.1995,
-     0.809,
-     68917178,
-     76.0
+     0.808,
+     98045506,
+     74.9
     ],
     [
      "DeepInfra (1)",
-     0.0854,
-     0.8754,
-     0.773,
-     43977995,
-     24.1
+     0.085,
+     0.8751,
+     0.775,
+     53052466,
+     23.2
     ]
    ]
   },
   "minimax/minimax-m3.1-flash": {
    "permaslug": "minimax/minimax-m3.1-flash-20261019",
-   "eff_in": 0.033,
-   "eff_out": 0.5042,
-   "cache_hit": 0.837,
+   "eff_in": 0.0342,
+   "eff_out": 0.5213,
+   "cache_hit": 0.834,
    "tps_wmedian": 92.4,
    "activity7d": {
     "days": 7,
-    "prompt": 4599043843029,
-    "completion": 70051202818,
-    "cached": 4170625547953,
-    "reasoning": 47559709474,
-    "requests": 64134790
+    "prompt": 4680069001632,
+    "completion": 71141879929,
+    "cached": 4243428724706,
+    "reasoning": 48294730863,
+    "requests": 65133915
    },
    "providers": [
     [
      "MiniMax",
-     0.022,
-     0.4937,
+     0.023,
+     0.5161,
      0.914,
-     65673649030,
+     83216708356,
      92.4
     ],
     [
      "Together",
-     0.0775,
+     0.079,
      0.5997,
-     0.537,
-     16458457488,
+     0.526,
+     21549074680,
      124.9
     ],
     [
      "Inferact vLLM",
-     0.0138,
+     0.0139,
      0.2995,
-     0.907,
-     4177199987,
+     0.905,
+     5375473021,
      157.2
     ],
     [
      "Wafer",
-     0.0193,
+     0.02,
      0.5395,
-     0.952,
-     1977635861,
+     0.947,
+     2444569097,
      185.8
     ],
     [
      "Parasail",
-     0.0195,
+     0.02,
      0.5997,
-     0.966,
-     1388504227,
+     0.963,
+     1744002052,
      154.6
     ],
     [
      "ModelRun [by Modular]",
-     0.1038,
+     0.1046,
      0.5996,
-     0.342,
-     883733864,
+     0.337,
+     1108735987,
      77.6
     ],
     [
      "Fireworks",
-     0.1226,
+     0.1211,
      0.5993,
-     0.203,
-     592070540,
+     0.214,
+     699730902,
      93.8
     ],
     [
      "DigitalOcean",
-     0.025,
+     0.0256,
      0.5997,
-     0.926,
-     482731200,
+     0.921,
+     640782150,
      177.4
     ],
     [
      "SambaNova",
-     0.0371,
-     0.5998,
-     0.836,
-     30859716,
+     0.0357,
+     0.5997,
+     0.847,
+     37373506,
      92.6
     ],
     [
      "inference.net (1)",
-     0.0171,
+     0.0185,
      0.5993,
-     0.984,
-     13687008,
+     0.974,
+     14462296,
      64.6
     ],
     [
      "Nebius Token Factory",
-     0.0785,
-     0.5992,
-     0.529,
-     10441779,
+     0.0898,
+     0.5989,
+     0.445,
+     14275729,
      138.6
     ],
     [
      "inference.net (2)",
-     0.0629,
-     0.5997,
-     0.645,
-     4217922,
+     0.0623,
+     0.5996,
+     0.649,
+     4688003,
      63.9
     ]
    ]
   },
   "mistralai/mistral-large-4-0": {
    "permaslug": "mistralai/mistral-large-4-0-20261006",
-   "eff_in": 0.0905,
-   "eff_out": 2.1215,
-   "cache_hit": 0.968,
+   "eff_in": 0.0918,
+   "eff_out": 2.1232,
+   "cache_hit": 0.966,
    "tps_wmedian": 74.8,
    "activity7d": {
     "days": 7,
-    "prompt": 145742559001,
-    "completion": 4906645580,
-    "cached": 136367468544,
-    "reasoning": 3975398950,
-    "requests": 2928536
+    "prompt": 141922997449,
+    "completion": 4467220165,
+    "cached": 133926756352,
+    "reasoning": 3585322345,
+    "requests": 2662019
    },
    "providers": [
     [
      "Mistral (1)",
-     0.0899,
+     0.0911,
      2.0996,
-     0.968,
-     5698020361,
+     0.966,
+     7169540811,
      74.8
     ],
     [
      "Mistral (2)",
-     0.1066,
+     0.1056,
      2.3097,
-     0.957,
-     211070918,
+     0.959,
+     342386982,
      69.8
     ]
    ]
@@ -16530,15 +16530,15 @@
    "permaslug": "mistralai/mistral-nemo",
    "eff_in": 0.03,
    "eff_out": 0.0321,
-   "cache_hit": 0.059,
-   "tps_wmedian": 33.2,
+   "cache_hit": 0.06,
+   "tps_wmedian": 34.4,
    "activity7d": {
     "days": 7,
-    "prompt": 361525027481,
-    "completion": 18427764449,
-    "cached": 24944659826,
+    "prompt": 370291041720,
+    "completion": 18883177682,
+    "cached": 25464234485,
     "reasoning": 0,
-    "requests": 165426781
+    "requests": 171035210
    },
    "providers": [
     [
@@ -16546,516 +16546,516 @@
      0.029,
      0.0296,
      0.0,
-     7623431083,
-     33.2
+     9367489328,
+     34.4
     ],
     [
      "Mistral",
-     0.049,
+     0.0484,
      0.1464,
-     0.748,
-     516157117,
-     86.2
+     0.752,
+     638943440,
+     88.5
     ],
     [
      "io.net",
      0.0136,
-     0.018,
+     0.0179,
      0.444,
-     137488800,
-     41.4
+     173850707,
+     42.5
     ],
     [
      "Nextbit",
-     0.0298,
-     0.0273,
-     0.559,
-     68440060,
-     40.3
+     0.0297,
+     0.0272,
+     0.524,
+     86160637,
+     40.8
     ],
     [
      "Parasail",
      0.0299,
      0.0269,
      0.129,
-     5711451,
-     44.8
+     6531300,
+     43.6
     ],
     [
      "DeepInfra (2)",
      0.023,
-     0.0224,
+     0.0225,
      0.0,
-     1295464,
-     34.6
+     1654878,
+     37.0
     ]
    ]
   },
   "moonshotai/kimi-k3": {
    "permaslug": "moonshotai/kimi-k3-20260715",
-   "eff_in": 0.3296,
-   "eff_out": 14.5296,
+   "eff_in": 0.3231,
+   "eff_out": 14.418,
    "cache_hit": 0.932,
-   "tps_wmedian": 98.0,
+   "tps_wmedian": 98.4,
    "activity7d": {
     "days": 7,
-    "prompt": 733081893321,
-    "completion": 12253863408,
-    "cached": 667653354489,
-    "reasoning": 7357096402,
-    "requests": 13787536
+    "prompt": 747321904473,
+    "completion": 12483377594,
+    "cached": 680923582777,
+    "reasoning": 7484745915,
+    "requests": 14047818
    },
    "providers": [
     [
      "Wafer (2)",
-     0.1363,
+     0.1365,
      9.5996,
-     0.957,
-     2820855633,
-     98.0
+     0.955,
+     3950707963,
+     99.1
     ],
     [
      "Wafer (3)",
      0.152,
      16.0,
-     0.948,
-     1740098471,
-     98.4
+     0.956,
+     2398368744,
+     98.1
     ],
     [
      "Nebius Token Factory",
-     0.4273,
+     0.4137,
      15.0,
-     0.953,
-     1567350543,
-     114.5
+     0.958,
+     2190154446,
+     113.8
     ],
     [
      "Wafer (1)",
-     0.1822,
+     0.1823,
      16.0,
-     0.976,
-     1543454549,
-     98.6
+     0.972,
+     1865417189,
+     98.4
     ],
     [
      "Amazon Bedrock (2)",
-     0.5699,
+     0.5709,
      15.0,
-     0.922,
-     802095169,
-     76.1
-    ],
-    [
-     "Alibaba Cloud Int.",
-     0.7852,
-     17.2495,
-     0.858,
-     601132129,
-     37.4
+     0.921,
+     1113098278,
+     75.6
     ],
     [
      "DeepInfra",
-     0.4013,
-     14.2494,
-     0.955,
-     582726869,
-     60.4
+     0.4056,
+     14.2495,
+     0.953,
+     783152442,
+     61.9
     ],
     [
      "inference.net (4)",
-     0.402,
+     0.4019,
      18.0,
-     0.96,
-     463264980,
-     104.1
+     0.962,
+     695711038,
+     107.1
     ],
     [
-     "inference.net (2)",
-     0.225,
-     15.7496,
-     0.95,
-     425224351,
-     80.1
+     "Alibaba Cloud Int.",
+     0.7627,
+     17.2495,
+     0.865,
+     690404122,
+     37.2
     ],
     [
      "KT",
-     0.1295,
+     0.1313,
      9.0,
-     0.803,
-     334081033,
-     77.1
+     0.792,
+     639475524,
+     76.5
+    ],
+    [
+     "inference.net (2)",
+     0.2252,
+     15.7496,
+     0.943,
+     502932179,
+     84.0
     ],
     [
      "inference.net (1)",
      0.4028,
      18.0,
      0.944,
-     292154397,
-     102.7
+     410518147,
+     104.9
     ],
     [
-     "inference.net (3)",
-     0.2254,
-     15.7495,
-     0.932,
-     249534559,
-     81.2
+     "Modal",
+     0.3957,
+     15.0,
+     0.965,
+     384059936,
+     73.4
     ]
    ]
   },
   "moonshotai/kimi-k3.1-pro": {
    "permaslug": "moonshotai/kimi-k3.1-pro-20261023",
-   "eff_in": 0.3037,
-   "eff_out": 10.0664,
-   "cache_hit": 0.92,
-   "tps_wmedian": 79.1,
+   "eff_in": 0.3041,
+   "eff_out": 10.0428,
+   "cache_hit": 0.918,
+   "tps_wmedian": 79.4,
    "activity7d": {
     "days": 7,
-    "prompt": 4564171468695,
-    "completion": 45826433549,
-    "cached": 4166164794076,
-    "reasoning": 28015477686,
-    "requests": 63011602
+    "prompt": 4622294639290,
+    "completion": 46648251509,
+    "cached": 4219498969050,
+    "reasoning": 28499879286,
+    "requests": 63879563
    },
    "providers": [
     [
      "Wafer (1)",
-     0.1839,
+     0.1843,
      8.7994,
-     0.947,
-     11801967795,
-     80.8
+     0.941,
+     14738741835,
+     81.6
     ],
     [
      "Amazon Bedrock (2)",
-     0.2346,
+     0.2331,
      22.0,
      0.997,
-     7146198137,
-     76.1
+     8411112762,
+     74.9
     ],
     [
      "Relace",
-     0.2033,
+     0.2038,
      8.1517,
-     0.917,
-     6872325895,
-     59.2
+     0.906,
+     8377430941,
+     60.0
     ],
     [
      "Nebius Token Factory",
-     0.4334,
+     0.4102,
      10.0,
-     0.87,
-     5130057705,
-     112.1
+     0.883,
+     6890710085,
+     111.1
     ],
     [
      "DigitalOcean",
-     0.3105,
+     0.3015,
      9.4998,
-     0.93,
-     5046084520,
-     72.9
+     0.935,
+     6887576121,
+     72.4
     ],
     [
      "Wafer (2)",
-     0.3429,
+     0.3441,
      9.0,
      0.899,
-     3250779093,
-     95.8
+     4417049955,
+     96.1
     ],
     [
      "Modal",
-     0.3566,
+     0.349,
      10.0,
-     0.913,
-     2826894994,
-     103.4
-    ],
-    [
-     "Together",
-     0.3012,
-     10.0,
-     0.944,
-     1901147978,
-     40.4
-    ],
-    [
-     "inference.net (2)",
-     0.3755,
-     9.0,
-     0.906,
-     1900522599,
-     79.1
+     0.917,
+     3936083111,
+     102.8
     ],
     [
      "inference.net (1)",
-     0.4342,
+     0.4254,
      13.4996,
-     0.932,
-     1723104890,
-     98.1
+     0.936,
+     2546439586,
+     95.9
+    ],
+    [
+     "inference.net (2)",
+     0.3853,
+     9.0,
+     0.899,
+     2182328913,
+     79.4
+    ],
+    [
+     "Together",
+     0.3017,
+     10.0,
+     0.943,
+     1905971126,
+     40.1
     ],
     [
      "Moonshot AI (1)",
-     0.4654,
+     0.4809,
      10.0,
-     0.853,
-     1120340118,
+     0.844,
+     1358929467,
      28.1
     ],
     [
      "Pareto Inference",
-     0.2035,
+     0.2049,
      7.0,
-     0.95,
-     888106468,
-     65.9
+     0.948,
+     1355329670,
+     64.3
     ]
    ]
   },
   "nvidia/nemotron-3-ultra-550b-a55b": {
    "permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
-   "eff_in": 0.3058,
-   "eff_out": 2.2714,
-   "cache_hit": 0.526,
+   "eff_in": 0.2966,
+   "eff_out": 2.2601,
+   "cache_hit": 0.545,
    "tps_wmedian": 109.6,
    "activity7d": {
     "days": 7,
-    "prompt": 68808356885,
-    "completion": 1450570922,
-    "cached": 56599951678,
-    "reasoning": 653833503,
-    "requests": 3181152
+    "prompt": 69198125928,
+    "completion": 1465964410,
+    "cached": 56876166134,
+    "reasoning": 660693614,
+    "requests": 3215587
    },
    "providers": [
     [
-     "CoreWeave",
-     0.2163,
-     2.1492,
-     0.709,
-     165938617,
-     207.2
-    ],
-    [
      "DeepInfra (2)",
-     0.3409,
-     2.1995,
-     0.398,
-     119044706,
+     0.2898,
+     2.1993,
+     0.525,
+     182132335,
      96.2
     ],
     [
+     "CoreWeave",
+     0.2191,
+     2.1492,
+     0.702,
+     175097063,
+     207.2
+    ],
+    [
      "Baseten",
-     0.5683,
-     2.3963,
-     0.066,
-     34798233,
+     0.5701,
+     2.3962,
+     0.062,
+     46056318,
      109.6
     ],
     [
      "Venice",
-     0.1461,
-     2.1995,
-     0.885,
-     15990730,
+     0.153,
+     2.1994,
+     0.867,
+     16450725,
      102.0
     ],
     [
      "DeepInfra (1)",
-     0.6582,
+     0.6589,
      3.2996,
-     0.153,
-     15542968,
+     0.152,
+     15825257,
      80.9
     ],
     [
      "Fireworks",
-     0.2194,
+     0.2425,
      2.3995,
-     0.793,
-     8683966,
+     0.745,
+     9986036,
      150.1
     ],
     [
      "KT",
-     0.2349,
+     0.2384,
      2.0,
-     0.1,
-     4740962,
+     0.077,
+     6846975,
      138.2
     ],
     [
      "DeepInfra (3)",
-     0.3324,
-     1.758,
-     0.21,
-     16200,
+     0.3395,
+     1.7581,
+     0.188,
+     17977,
      101.5
     ]
    ]
   },
   "nvidia/nemotron-3.5-lightning": {
    "permaslug": "nvidia/nemotron-3.5-lightning-20260807",
-   "eff_in": 0.0428,
-   "eff_out": 0.1881,
-   "cache_hit": 0.691,
+   "eff_in": 0.0427,
+   "eff_out": 0.1863,
+   "cache_hit": 0.693,
    "tps_wmedian": 574.1,
    "activity7d": {
     "days": 7,
-    "prompt": 23754514562,
-    "completion": 3655130719,
-    "cached": 15768703502,
-    "reasoning": 2887811011,
-    "requests": 3411677
+    "prompt": 24420784841,
+    "completion": 3729096396,
+    "cached": 16179408339,
+    "reasoning": 2943329826,
+    "requests": 3503741
    },
    "providers": [
     [
      "ModelRun [by Modular]",
-     0.0444,
+     0.0445,
      0.1996,
-     0.852,
-     192742553,
+     0.847,
+     213731978,
      574.1
     ],
     [
      "DeepInfra",
-     0.0499,
-     0.1583,
-     0.334,
-     63270053,
+     0.0498,
+     0.1589,
+     0.339,
+     67549137,
      212.4
     ],
     [
      "Fireworks",
-     0.0199,
+     0.0204,
      0.1997,
-     0.752,
-     43946591,
+     0.738,
+     45063895,
      301.1
     ],
     [
      "CoreWeave",
      0.0614,
-     0.1962,
-     0.281,
-     22376232,
+     0.1969,
+     0.283,
+     23134157,
      194.6
     ],
     [
      "Darkbloom",
      0.0134,
-     0.0958,
-     0.658,
-     11072743,
+     0.0957,
+     0.656,
+     14622632,
      75.8
     ],
     [
      "Venice",
      0.0748,
-     0.2995,
-     0.108,
-     554241,
+     0.2996,
+     0.101,
+     623910,
      264.5
     ]
    ]
   },
   "nvidia/nemotron-3.5-super-vl": {
    "permaslug": "nvidia/nemotron-3.5-super-vl-20261015",
-   "eff_in": 0.0547,
-   "eff_out": 0.4566,
-   "cache_hit": 0.597,
+   "eff_in": 0.0575,
+   "eff_out": 0.4561,
+   "cache_hit": 0.568,
    "tps_wmedian": 180.4,
    "activity7d": {
     "days": 7,
-    "prompt": 118498733117,
-    "completion": 9262871836,
-    "cached": 87038250928,
-    "reasoning": 7262034186,
-    "requests": 5586481
+    "prompt": 112321410548,
+    "completion": 8556643135,
+    "cached": 82337648400,
+    "reasoning": 6702664887,
+    "requests": 5081127
    },
    "providers": [
     [
      "Prime Intellect",
-     0.0295,
+     0.0297,
      0.4497,
-     0.927,
-     164015084,
+     0.925,
+     165571409,
      180.4
     ],
     [
      "Darkbloom",
-     0.041,
-     0.3421,
-     0.378,
-     97731724,
+     0.04,
+     0.3422,
+     0.398,
+     134715092,
      21.3
     ],
     [
      "DeepInfra",
-     0.0811,
+     0.0745,
      0.4999,
-     0.529,
-     81245152,
+     0.581,
+     109329099,
      240.6
     ],
     [
      "Crusoe",
-     0.098,
+     0.0973,
      0.3998,
-     0.099,
-     76645076,
+     0.131,
+     102172899,
      133.4
     ],
     [
      "Together",
-     0.0566,
+     0.0579,
      0.4998,
-     0.719,
-     46042034,
+     0.708,
+     57685720,
      188.6
     ],
     [
      "CoreWeave",
-     0.0757,
-     0.4688,
-     0.57,
-     30151097,
+     0.0972,
+     0.4687,
+     0.405,
+     48857347,
      302.4
     ],
     [
      "io.net",
-     0.0808,
+     0.0819,
      0.4399,
-     0.658,
-     6126125,
+     0.645,
+     6385442,
      70.5
     ],
     [
      "River",
-     0.0693,
+     0.0702,
      0.4496,
-     0.62,
-     4484069,
+     0.613,
+     4581366,
      85.0
     ],
     [
      "Baseten",
-     0.0627,
+     0.0636,
      0.4988,
-     0.856,
-     2224361,
+     0.851,
+     2239380,
      346.2
     ],
     [
      "Venice",
-     0.1246,
+     0.127,
      0.4998,
-     0.47,
-     529953,
+     0.456,
+     568465,
      291.4
     ],
     [
@@ -17063,226 +17063,226 @@
      0.2998,
      0.8999,
      0.0,
-     290540,
+     335469,
      197.9
     ]
    ]
   },
   "openai/gpt-5.6-luna": {
    "permaslug": "openai/gpt-5.6-luna-20260709",
-   "eff_in": 0.1182,
-   "eff_out": 1.2073,
-   "cache_hit": 0.584,
+   "eff_in": 0.1159,
+   "eff_out": 1.2024,
+   "cache_hit": 0.59,
    "tps_wmedian": 70.1,
    "activity7d": {
     "days": 7,
-    "prompt": 983971924516,
-    "completion": 29620960971,
-    "cached": 596593573768,
-    "reasoning": 12101383063,
-    "requests": 97422578
+    "prompt": 830671920591,
+    "completion": 24890041868,
+    "cached": 502631796059,
+    "reasoning": 10164233469,
+    "requests": 83193657
    },
    "providers": [
     [
      "OpenAI (2)",
-     0.1037,
-     1.2011,
-     0.649,
-     8576626198,
+     0.1044,
+     1.201,
+     0.644,
+     11670504112,
      70.1
     ],
     [
      "Azure (3)",
-     0.224,
+     0.2212,
      1.3195,
-     0.197,
-     799093427,
+     0.208,
+     813775889,
      111.8
     ],
     [
      "Azure (1)",
-     0.149,
+     0.1407,
      1.1996,
-     0.435,
-     584118418,
+     0.47,
+     781311819,
      64.5
     ],
     [
      "Amazon Bedrock (1)",
-     0.2169,
-     1.1991,
-     0.145,
-     325723777,
+     0.2176,
+     1.199,
+     0.141,
+     438304032,
      132.1
     ],
     [
      "OpenAI (3)",
-     0.0717,
+     0.0702,
      0.599,
-     0.456,
-     245384319,
+     0.46,
+     378000050,
      94.4
     ],
     [
      "Azure (2)",
-     0.1004,
-     1.318,
-     0.679,
-     42267327,
+     0.1044,
+     1.3179,
+     0.662,
+     61285689,
      103.2
     ],
     [
-     "OpenAI (1)",
-     0.2085,
-     2.3993,
-     0.631,
-     39230989,
-     152.0
+     "Amazon Bedrock (2)",
+     0.1408,
+     1.3187,
+     0.524,
+     50993656,
+     156.0
     ],
     [
-     "Amazon Bedrock (2)",
-     0.1471,
-     1.3185,
-     0.497,
-     31814820,
-     156.0
+     "OpenAI (1)",
+     0.2189,
+     2.3993,
+     0.608,
+     50480865,
+     152.0
     ]
    ]
   },
   "openai/gpt-5.6-sol": {
    "permaslug": "openai/gpt-5.6-sol-20260709",
-   "eff_in": 1.7252,
-   "eff_out": 15.4188,
-   "cache_hit": 0.701,
+   "eff_in": 1.6327,
+   "eff_out": 14.9672,
+   "cache_hit": 0.718,
    "tps_wmedian": 77.0,
    "activity7d": {
     "days": 7,
-    "prompt": 107189846321,
-    "completion": 3189421472,
-    "cached": 83180257347,
-    "reasoning": 1241403142,
-    "requests": 5506943
+    "prompt": 108274723746,
+    "completion": 3247524781,
+    "cached": 84045733077,
+    "reasoning": 1267419530,
+    "requests": 5574995
    },
    "providers": [
     [
      "OpenAI (3)",
-     1.892,
-     20.0316,
-     0.695,
-     619866722,
+     1.7276,
+     20.0421,
+     0.731,
+     885285790,
      77.0
     ],
     [
      "Azure (1)",
-     1.0956,
-     20.0218,
-     0.851,
-     130385171,
+     1.1047,
+     20.0174,
+     0.848,
+     149999223,
      56.6
     ],
     [
      "OpenAI (1)",
-     1.6927,
+     1.7697,
      10.0,
-     0.268,
-     74671183,
+     0.247,
+     114411159,
      100.4
     ],
     [
      "Amazon Bedrock (1)",
-     1.0563,
+     1.0724,
      20.0,
-     0.857,
-     23709487,
+     0.854,
+     28458746,
      65.8
     ],
     [
      "OpenAI (2)",
-     6.6891,
+     6.7511,
      40.0,
-     0.353,
-     112967,
+     0.352,
+     777063,
      115.5
     ],
     [
-     "Azure (3)",
-     2.4913,
+     "Azure (2)",
+     3.5328,
      22.0,
-     0.581,
-     41801,
-     72.8
+     0.388,
+     53572,
+     76.0
     ],
     [
-     "Azure (2)",
-     3.0817,
+     "Azure (3)",
+     2.5048,
      22.0,
-     0.477,
-     38723,
-     76.0
+     0.576,
+     42111,
+     72.8
     ]
    ]
   },
   "openai/gpt-5.6-terra": {
    "permaslug": "openai/gpt-5.6-terra-20260709",
-   "eff_in": 0.7923,
-   "eff_out": 11.8355,
-   "cache_hit": 0.741,
+   "eff_in": 0.7836,
+   "eff_out": 11.8588,
+   "cache_hit": 0.747,
    "tps_wmedian": 73.9,
    "activity7d": {
     "days": 7,
-    "prompt": 92032479513,
-    "completion": 2120378747,
-    "cached": 65374137101,
-    "reasoning": 670137223,
-    "requests": 5956070
+    "prompt": 94061240723,
+    "completion": 2161873516,
+    "cached": 66757262430,
+    "reasoning": 680580134,
+    "requests": 6052490
    },
    "providers": [
     [
      "OpenAI (1)",
-     0.8595,
-     12.0053,
-     0.713,
-     1204846998,
+     0.8636,
+     12.0078,
+     0.714,
+     1402276509,
      73.9
     ],
     [
      "Azure (3)",
-     0.49,
-     12.0306,
-     0.876,
-     271917527,
+     0.5129,
+     12.0215,
+     0.865,
+     423470610,
      71.4
     ],
     [
      "OpenAI (2)",
-     0.3994,
+     0.4243,
      6.0,
-     0.713,
-     14554799,
+     0.685,
+     15527146,
      85.8
     ],
     [
      "Amazon Bedrock",
-     1.8754,
+     1.8537,
      13.1988,
-     0.337,
-     5954503,
+     0.346,
+     7474246,
      83.5
     ],
     [
      "OpenAI (3)",
-     0.9701,
+     0.8003,
      24.0,
-     0.876,
-     2017721,
+     0.913,
+     5099528,
      82.6
     ],
     [
      "Azure (1)",
-     1.1683,
-     13.1974,
-     0.617,
-     2003267,
+     1.1906,
+     13.1973,
+     0.607,
+     2287122,
      71.2
     ],
     [
@@ -17297,66 +17297,66 @@
   },
   "openai/gpt-6-astra": {
    "permaslug": "openai/gpt-6-astra-20260903",
-   "eff_in": 2.0719,
-   "eff_out": 50.7894,
-   "cache_hit": 0.922,
+   "eff_in": 2.0636,
+   "eff_out": 50.5024,
+   "cache_hit": 0.919,
    "tps_wmedian": 39.0,
    "activity7d": {
     "days": 7,
-    "prompt": 141560173983,
-    "completion": 2050052338,
-    "cached": 126786845731,
-    "reasoning": 854733330,
-    "requests": 4395677
+    "prompt": 114765535779,
+    "completion": 1533036235,
+    "cached": 102684141052,
+    "reasoning": 681017945,
+    "requests": 3205019
    },
    "providers": [
     [
      "OpenAI (4)",
-     2.0556,
-     50.4136,
-     0.919,
-     1500668013,
+     2.0645,
+     50.281,
+     0.916,
+     1967243785,
      39.0
     ],
     [
      "Azure (1)",
-     2.2334,
-     53.1997,
-     0.94,
-     258145152,
+     2.1383,
+     52.6203,
+     0.941,
+     309935670,
      40.1
     ],
     [
      "OpenAI (2)",
-     0.986,
+     0.9733,
      25.0,
-     0.915,
-     22362475,
+     0.918,
+     31305129,
      54.7
     ],
     [
      "Azure (2)",
-     4.593,
+     4.8257,
      55.0,
-     0.723,
-     2980622,
+     0.697,
+     3094704,
      39.7
     ],
     [
-     "Amazon Bedrock (1)",
-     10.3079,
-     50.0,
-     0.189,
-     46246,
-     52.9
+     "OpenAI (1)",
+     5.8651,
+     100.0,
+     0.827,
+     398988,
+     68.1
     ],
     [
-     "OpenAI (1)",
-     20.0,
-     100.0,
-     0.0,
-     34362,
-     68.1
+     "Amazon Bedrock (1)",
+     10.3078,
+     50.0,
+     0.189,
+     46284,
+     52.9
     ],
     [
      "Amazon Bedrock (2)",
@@ -17378,170 +17378,170 @@
   },
   "openai/gpt-6-luna": {
    "permaslug": "openai/gpt-6-luna-20260922",
-   "eff_in": 0.0458,
-   "eff_out": 0.4741,
-   "cache_hit": 0.686,
+   "eff_in": 0.0455,
+   "eff_out": 0.4732,
+   "cache_hit": 0.688,
    "tps_wmedian": 89.1,
    "activity7d": {
     "days": 7,
-    "prompt": 6931885299538,
-    "completion": 321403488479,
-    "cached": 4759989801285,
-    "reasoning": 186040467510,
-    "requests": 622968025
+    "prompt": 7021733750324,
+    "completion": 325104546526,
+    "cached": 4823968501577,
+    "reasoning": 188063856751,
+    "requests": 631909292
    },
    "providers": [
     [
      "OpenAI (1)",
-     0.0491,
-     0.5012,
-     0.669,
-     59336763818,
+     0.0486,
+     0.5013,
+     0.674,
+     73947878386,
      89.1
     ],
     [
      "Azure (1)",
-     0.04,
-     0.5033,
-     0.76,
-     7860255426,
+     0.0415,
+     0.5034,
+     0.749,
+     9514453715,
      68.8
     ],
     [
      "OpenAI (3)",
-     0.0231,
+     0.0233,
      0.2502,
-     0.668,
-     7290325705,
+     0.666,
+     9153906567,
      33.5
     ],
     [
      "Azure (3)",
-     0.0294,
-     0.5693,
-     0.897,
-     2502779597,
+     0.0288,
+     0.5689,
+     0.907,
+     3290747712,
      76.4
     ],
     [
      "Google Vertex (2)",
-     0.0575,
+     0.0568,
      0.5001,
-     0.483,
-     1889161788,
+     0.491,
+     2292184856,
      113.9
     ],
     [
      "Amazon Bedrock (2)",
-     0.0416,
+     0.042,
      0.4997,
-     0.714,
-     1790110996,
+     0.709,
+     2230428726,
      106.6
     ],
     [
      "OpenAI (2)",
-     0.0638,
-     1.0014,
-     0.809,
-     1700025469,
+     0.0656,
+     1.0019,
+     0.801,
+     1972190316,
      125.0
     ],
     [
      "Amazon Bedrock (1)",
-     0.0572,
-     0.5487,
-     0.648,
-     1218574872,
+     0.0553,
+     0.5488,
+     0.668,
+     1517983118,
      113.4
     ],
     [
      "Azure (2)",
-     0.0423,
+     0.0425,
      0.5998,
-     0.775,
-     1051817249,
+     0.774,
+     1175589796,
      68.2
     ],
     [
      "Google Vertex (1)",
-     0.1075,
+     0.1069,
      0.5481,
-     0.024,
-     714437,
+     0.03,
+     1280141,
      115.8
     ]
    ]
   },
   "openai/gpt-6-sol": {
    "permaslug": "openai/gpt-6-sol-20260922",
-   "eff_in": 0.8881,
-   "eff_out": 9.79,
-   "cache_hit": 0.703,
+   "eff_in": 0.8505,
+   "eff_out": 9.8467,
+   "cache_hit": 0.722,
    "tps_wmedian": 48.5,
    "activity7d": {
     "days": 7,
-    "prompt": 172590178881,
-    "completion": 7163906243,
-    "cached": 137013074876,
-    "reasoning": 3296200285,
-    "requests": 13634562
+    "prompt": 174485878565,
+    "completion": 7184480572,
+    "cached": 138298373588,
+    "reasoning": 3305151606,
+    "requests": 13699710
    },
    "providers": [
     [
      "Azure (2)",
-     0.9634,
-     10.0091,
-     0.674,
-     1266044202,
+     0.9033,
+     10.0228,
+     0.702,
+     1887857937,
      48.5
     ],
     [
      "OpenAI (1)",
-     0.7587,
-     10.0265,
-     0.761,
-     757112955,
+     0.7538,
+     10.0335,
+     0.766,
+     1082372424,
      81.5
     ],
     [
      "OpenAI (3)",
-     0.4709,
+     0.4887,
      5.0,
-     0.676,
-     56291467,
+     0.661,
+     69075816,
      98.1
     ],
     [
      "OpenAI (2)",
-     4.2757,
+     2.1327,
      20.0,
-     0.157,
-     6176734,
+     0.623,
+     17138669,
      110.2
     ],
     [
      "Azure (3)",
-     1.2947,
+     1.3164,
      11.0,
-     0.463,
-     4638035,
+     0.452,
+     4749765,
      96.0
     ],
     [
      "Azure (1)",
-     2.5819,
+     2.621,
      12.0,
-     0.124,
-     1939977,
+     0.116,
+     2625637,
      90.5
     ],
     [
      "Amazon Bedrock (1)",
-     2.2411,
+     1.7024,
      10.0,
-     0.112,
-     126647,
+     0.343,
+     291000,
      73.9
     ],
     [
@@ -17556,81 +17556,81 @@
   },
   "openai/gpt-6.1-sol": {
    "permaslug": "openai/gpt-6.1-sol-20260929",
-   "eff_in": 0.3233,
-   "eff_out": 9.3804,
-   "cache_hit": 0.907,
+   "eff_in": 0.3362,
+   "eff_out": 9.4066,
+   "cache_hit": 0.903,
    "tps_wmedian": 40.6,
    "activity7d": {
     "days": 7,
-    "prompt": 1785101954066,
-    "completion": 37492959637,
-    "cached": 1570409638575,
-    "reasoning": 13846595657,
-    "requests": 98344859
+    "prompt": 1540325995828,
+    "completion": 22903491251,
+    "cached": 1356680118619,
+    "reasoning": 8388337325,
+    "requests": 79027612
    },
    "providers": [
     [
      "OpenAI (4)",
-     0.2846,
-     10.2346,
-     0.943,
-     41862207768,
+     0.3,
+     10.2299,
+     0.937,
+     53345439556,
      40.6
     ],
     [
      "Azure (1)",
-     0.3388,
-     10.0589,
+     0.3421,
+     10.07,
      0.907,
-     2497261423,
+     3661340099,
      35.6
     ],
     [
      "OpenAI (2)",
-     1.0133,
-     5.0035,
-     0.198,
-     2100502200,
+     1.0151,
+     5.0028,
+     0.196,
+     2583395709,
      51.4
     ],
     [
      "Amazon Bedrock (1)",
-     0.7515,
-     10.1498,
-     0.739,
-     284851957,
+     0.6729,
+     10.33,
+     0.779,
+     405950691,
      47.8
     ],
     [
      "Azure (3)",
-     0.5432,
-     13.6131,
-     0.842,
-     155442903,
+     0.5385,
+     13.5198,
+     0.845,
+     197733150,
      36.1
     ],
     [
      "Azure (2)",
-     0.3298,
+     0.3751,
      11.0,
-     0.916,
-     95302265,
+     0.899,
+     134313668,
      35.9
     ],
     [
      "OpenAI (3)",
-     2.39,
+     2.4906,
      20.0,
-     0.541,
-     12361477,
+     0.52,
+     17517700,
      62.4
     ],
     [
      "Amazon Bedrock (2)",
-     2.73,
+     2.7301,
      11.0,
      0.0,
-     346940,
+     348149,
      54.3
     ],
     [
@@ -17645,154 +17645,154 @@
   },
   "openai/gpt-oss-120b": {
    "permaslug": "openai/gpt-oss-120b",
-   "eff_in": 0.0877,
-   "eff_out": 0.3322,
-   "cache_hit": 0.534,
+   "eff_in": 0.0876,
+   "eff_out": 0.3285,
+   "cache_hit": 0.54,
    "tps_wmedian": 199.3,
    "activity7d": {
     "days": 7,
-    "prompt": 339224253955,
-    "completion": 50314547997,
-    "cached": 156676801716,
-    "reasoning": 29143447996,
-    "requests": 104396540
+    "prompt": 295255991075,
+    "completion": 43894293873,
+    "cached": 135764623989,
+    "reasoning": 25298039597,
+    "requests": 91648144
    },
    "providers": [
     [
      "Crusoe",
      0.0499,
      0.2497,
-     0.598,
-     692158692,
+     0.59,
+     853875263,
      199.3
     ],
     [
      "Google Vertex",
      0.0899,
-     0.3596,
-     0.487,
-     556093290,
+     0.3595,
+     0.486,
+     670914380,
      208.6
     ],
     [
      "DeepInfra",
-     0.0284,
+     0.028,
      0.1693,
-     0.455,
-     415475741,
+     0.475,
+     548969819,
      21.1
     ],
     [
      "AkashML",
      0.0299,
      0.1866,
-     0.598,
-     393044864,
+     0.603,
+     481009762,
      58.4
-    ],
-    [
-     "NEAR AI",
-     0.0199,
-     0.1493,
-     0.668,
-     333664778,
-     42.4
     ],
     [
      "CoreWeave",
      0.0299,
      0.1696,
-     0.663,
-     321521997,
+     0.672,
+     440377900,
      70.8
     ],
     [
      "Cerebras",
      0.3499,
      0.7495,
-     0.572,
-     314284273,
+     0.558,
+     396112174,
      799.9
     ],
     [
+     "NEAR AI",
+     0.0197,
+     0.1493,
+     0.678,
+     391054572,
+     42.4
+    ],
+    [
      "Groq",
-     0.1189,
-     0.5993,
-     0.413,
-     284308144,
+     0.1182,
+     0.5992,
+     0.422,
+     357996861,
      347.0
     ],
     [
      "Baseten (2)",
      0.0999,
      0.4997,
-     0.623,
-     178089093,
+     0.664,
+     255147713,
      175.1
     ],
     [
      "Baseten (1)",
      0.0998,
-     0.4998,
-     0.474,
-     101104543,
+     0.4997,
+     0.462,
+     132959056,
      175.5
-    ],
-    [
-     "SambaNova",
-     0.14,
-     0.9497,
-     0.0,
-     76607931,
-     252.2
     ],
     [
      "Amazon Bedrock (1)",
      0.1498,
      0.5996,
      0.0,
-     68364877,
+     91351952,
      262.6
+    ],
+    [
+     "SambaNova",
+     0.14,
+     0.9497,
+     0.0,
+     79462293,
+     252.2
     ]
    ]
   },
   "openai/gpt-oss-20b": {
    "permaslug": "openai/gpt-oss-20b",
-   "eff_in": 0.0392,
-   "eff_out": 0.1399,
-   "cache_hit": 0.195,
+   "eff_in": 0.0399,
+   "eff_out": 0.1433,
+   "cache_hit": 0.202,
    "tps_wmedian": 150.9,
    "activity7d": {
     "days": 7,
-    "prompt": 107956453910,
-    "completion": 32227710063,
-    "cached": 30953258731,
-    "reasoning": 24839755692,
-    "requests": 51658787
+    "prompt": 93716745393,
+    "completion": 28151276042,
+    "cached": 25960374026,
+    "reasoning": 21598696368,
+    "requests": 39009353
    },
    "providers": [
     [
-     "Darkbloom",
-     0.0159,
-     0.0847,
-     0.107,
-     510998734,
-     80.1
+     "Groq",
+     0.062,
+     0.2995,
+     0.344,
+     594702862,
+     441.2
     ],
     [
-     "Groq",
-     0.0621,
-     0.2995,
-     0.342,
-     480887571,
-     441.2
+     "Darkbloom",
+     0.0158,
+     0.0847,
+     0.123,
+     579310073,
+     80.1
     ],
     [
      "CoreWeave",
      0.0299,
      0.1297,
      0.121,
-     351786367,
+     418551989,
      150.9
     ],
     [
@@ -17800,63 +17800,63 @@
      0.0698,
      0.1495,
      0.0,
-     161728228,
+     216184171,
      349.9
     ],
     [
      "AkashML",
-     0.0155,
+     0.0154,
      0.0895,
-     0.265,
-     159312321,
+     0.274,
+     191703339,
      78.9
     ],
     [
      "DeepInfra (2)",
-     0.0257,
-     0.1394,
-     0.28,
-     61165445,
+     0.0254,
+     0.1395,
+     0.3,
+     78536252,
      87.4
     ],
     [
      "Amazon Bedrock (2)",
      0.0698,
-     0.1492,
+     0.1491,
      0.0,
-     20750905,
+     30202563,
      143.9
     ],
     [
      "Parasail",
-     0.0247,
+     0.0245,
      0.1498,
-     0.516,
-     13676087,
+     0.541,
+     24123530,
      106.1
     ],
     [
      "SiliconFlow",
      0.0399,
-     0.1795,
+     0.1794,
      0.0,
-     7864579,
+     8935627,
      57.2
     ],
     [
      "Prime Intellect",
-     0.1824,
-     0.2874,
-     0.532,
-     3408284,
+     0.1821,
+     0.287,
+     0.52,
+     3978538,
      162.7
     ],
     [
      "DeepInfra (1)",
-     0.0171,
-     0.1092,
-     0.558,
-     135563,
+     0.0173,
+     0.1095,
+     0.545,
+     148917,
      91.4
     ]
    ]
@@ -17869,11 +17869,11 @@
    "tps_wmedian": null,
    "activity7d": {
     "days": 7,
-    "prompt": 420093593845,
-    "completion": 1082024656,
+    "prompt": 363746213154,
+    "completion": 962662659,
     "cached": 0,
     "reasoning": 0,
-    "requests": 196223167
+    "requests": 170419732
    },
    "providers": [
     [
@@ -17881,7 +17881,7 @@
      0.02,
      0.0,
      0.0,
-     6703606597,
+     9209199314,
      null
     ]
    ]
@@ -17894,11 +17894,11 @@
    "tps_wmedian": null,
    "activity7d": {
     "days": 7,
-    "prompt": 15939061945,
+    "prompt": 13953188923,
     "completion": 0,
     "cached": 0,
     "reasoning": 0,
-    "requests": 8866894
+    "requests": 7742421
    },
    "providers": [
     [
@@ -17906,7 +17906,7 @@
      0.0195,
      0.0,
      0.0,
-     82602501,
+     111120350,
      null
     ]
    ]
@@ -17919,133 +17919,133 @@
    "tps_wmedian": null,
    "activity7d": {
     "days": 7,
-    "prompt": 165954418917,
+    "prompt": 168205469726,
     "completion": 0,
     "cached": 0,
     "reasoning": 0,
-    "requests": 57449263
+    "requests": 58419808
    },
    "providers": [
-    [
-     "Nebius Token Factory",
-     0.0099,
-     0.0,
-     0.0,
-     1219617828,
-     null
-    ],
     [
      "DeepInfra",
      0.0099,
      0.0,
      0.0,
-     1142395080,
+     1568512248,
+     null
+    ],
+    [
+     "Nebius Token Factory",
+     0.0099,
+     0.0,
+     0.0,
+     1509497905,
      null
     ],
     [
      "SiliconFlow",
-     0.0397,
+     0.0396,
      0.0,
      0.0,
-     46382747,
+     60045128,
      null
     ]
    ]
   },
   "qwen/qwen3.6-35b-a3b": {
    "permaslug": "qwen/qwen3.6-35b-a3b-20260415",
-   "eff_in": 0.08,
-   "eff_out": 0.8035,
+   "eff_in": 0.0782,
+   "eff_out": 0.8,
    "cache_hit": 0.474,
-   "tps_wmedian": 48.6,
+   "tps_wmedian": 48.0,
    "activity7d": {
     "days": 7,
-    "prompt": 427621988309,
-    "completion": 62998592868,
-    "cached": 52761086011,
-    "reasoning": 20232018549,
-    "requests": 251303394
+    "prompt": 347255260260,
+    "completion": 51957578399,
+    "cached": 44276917384,
+    "reasoning": 19467616009,
+    "requests": 192303153
    },
    "providers": [
     [
      "AkashML",
-     0.0782,
-     0.8971,
-     0.434,
-     1376271574,
-     48.6
+     0.0756,
+     0.8973,
+     0.488,
+     2444004549,
+     47.1
     ],
     [
      "Prime Intellect (1)",
-     0.1046,
-     0.8369,
-     0.651,
-     528561963,
-     160.9
+     0.1052,
+     0.8389,
+     0.64,
+     591857556,
+     158.2
+    ],
+    [
+     "Ambient",
+     0.0765,
+     0.8784,
+     0.392,
+     515734475,
+     50.9
     ],
     [
      "Darkbloom",
-     0.0399,
+     0.0394,
      0.697,
-     0.403,
-     317015877,
-     47.6
+     0.419,
+     417307952,
+     48.0
     ],
     [
      "Prime Intellect (2)",
-     0.0568,
+     0.057,
      0.4354,
-     0.194,
-     258084821,
-     226.8
+     0.159,
+     323726072,
+     224.0
     ],
     [
      "DeepInfra (2)",
      0.0999,
      0.9496,
-     0.577,
-     250499292,
-     59.9
-    ],
-    [
-     "Ambient",
-     0.0683,
-     0.8784,
-     0.528,
-     233960196,
-     66.2
+     0.554,
+     287232601,
+     61.0
     ],
     [
      "Venice",
      0.1,
      1.0,
-     0.722,
-     183909711,
-     58.0
+     0.709,
+     191264527,
+     57.2
     ],
     [
      "CoreWeave",
-     0.0858,
+     0.0865,
      0.8894,
-     0.218,
-     122688901,
-     86.6
+     0.207,
+     152944701,
+     88.5
     ],
     [
      "DeepInfra (3)",
      0.1498,
-     1.4246,
-     0.286,
-     24116138,
-     54.0
+     1.4245,
+     0.257,
+     37790965,
+     54.2
     ],
     [
      "Prime Intellect (3)",
-     0.2274,
-     1.7994,
-     0.519,
-     8031612,
-     305.7
+     0.2291,
+     1.7993,
+     0.447,
+     11404196,
+     274.0
     ],
     [
      "DeepInfra (1)",
@@ -18053,454 +18053,454 @@
      0.7599,
      0.782,
      6037247,
-     66.3
+     66.2
     ],
     [
      "SiliconFlow",
      0.2397,
-     1.7936,
+     1.7937,
      0.0,
-     1396378,
-     31.1
+     1717804,
+     31.4
     ]
    ]
   },
   "qwen/qwen3.8-27b": {
    "permaslug": "qwen/qwen3.8-27b-20260814",
-   "eff_in": 0.097,
-   "eff_out": 2.0925,
+   "eff_in": 0.0969,
+   "eff_out": 2.075,
    "cache_hit": 0.691,
-   "tps_wmedian": 208.0,
+   "tps_wmedian": 210.9,
    "activity7d": {
     "days": 7,
-    "prompt": 632175860802,
-    "completion": 44013683146,
-    "cached": 396062524355,
-    "reasoning": 13771229651,
-    "requests": 164173805
+    "prompt": 558454495307,
+    "completion": 37990760276,
+    "cached": 358139072467,
+    "reasoning": 12409676264,
+    "requests": 139433082
    },
    "providers": [
     [
      "Nebius Token Factory",
-     0.1411,
+     0.1378,
      3.0,
-     0.882,
-     1510773427,
-     208.0
+     0.892,
+     1786107890,
+     210.9
     ],
     [
      "Wafer",
      0.0593,
      1.9597,
-     0.658,
-     1184352195,
-     266.1
+     0.662,
+     1424054859,
+     288.5
     ],
     [
      "NEAR AI",
-     0.0266,
-     1.3485,
-     0.607,
-     588123358,
-     49.6
+     0.0268,
+     1.3484,
+     0.597,
+     699966983,
+     54.8
     ],
     [
      "Chutes",
-     0.0192,
+     0.0199,
      1.249,
-     0.564,
-     454948275,
-     31.0
+     0.542,
+     523752992,
+     32.5
     ],
     [
      "Modal",
-     0.0222,
+     0.0221,
      2.2995,
-     0.891,
-     351560349,
-     90.9
+     0.896,
+     464040926,
+     98.2
     ],
     [
      "DeepInfra",
-     0.08,
-     1.8745,
-     0.622,
-     324496728,
-     36.2
-    ],
-    [
-     "Pearl Research",
-     0.0342,
-     2.0,
-     0.822,
-     161388674,
-     82.0
+     0.0816,
+     1.8746,
+     0.608,
+     384848576,
+     38.1
     ],
     [
      "Darkbloom",
-     0.0294,
+     0.0295,
      1.4998,
-     0.319,
-     156475478,
-     30.6
+     0.312,
+     179214268,
+     31.0
+    ],
+    [
+     "Pearl Research",
+     0.0348,
+     2.0,
+     0.815,
+     177293492,
+     87.9
     ],
     [
      "Reka AI",
-     0.3724,
+     0.376,
      3.1997,
-     0.194,
-     141647239,
-     79.4
+     0.185,
+     164202161,
+     101.8
     ],
     [
      "Cloudflare",
      0.45,
      3.1994,
      0.0,
-     111962203,
-     30.0
-    ],
-    [
-     "Alibaba Cloud Int.",
-     0.0741,
-     2.5483,
-     0.923,
-     71972031,
-     56.5
+     126780817,
+     28.9
     ],
     [
      "River",
-     0.0378,
+     0.0398,
      2.0,
-     0.777,
-     66212301,
-     156.0
+     0.752,
+     78074481,
+     120.0
+    ],
+    [
+     "Alibaba Cloud Int.",
+     0.0875,
+     2.5473,
+     0.888,
+     74956492,
+     56.6
     ]
    ]
   },
   "qwen/qwen3.8-flash": {
    "permaslug": "qwen/qwen3.8-flash-20260826",
-   "eff_in": 0.0303,
+   "eff_in": 0.0311,
    "eff_out": 0.4699,
-   "cache_hit": 0.894,
-   "tps_wmedian": 52.8,
+   "cache_hit": 0.888,
+   "tps_wmedian": 52.4,
    "activity7d": {
     "days": 7,
-    "prompt": 815912514519,
-    "completion": 38398574658,
-    "cached": 661554358436,
-    "reasoning": 17106618075,
-    "requests": 105925077
+    "prompt": 704277995586,
+    "completion": 34272284459,
+    "cached": 567068393917,
+    "reasoning": 15275861444,
+    "requests": 94802014
    },
    "providers": [
     [
      "Alibaba Cloud Int. (2)",
-     0.0302,
+     0.0307,
      0.4697,
-     0.894,
-     5035879319,
-     52.8
+     0.89,
+     6380419587,
+     52.4
     ],
     [
      "Alibaba Cloud Int. (1)",
-     0.03,
+     0.0312,
      0.4697,
-     0.896,
-     2853670059,
-     64.5
+     0.887,
+     3609517265,
+     64.2
     ],
     [
      "Featherless",
-     0.0503,
+     0.0511,
      0.4996,
-     0.83,
-     66574434,
-     28.7
+     0.824,
+     87279972,
+     28.9
     ]
    ]
   },
   "stepfun/step-5-preview": {
    "permaslug": "stepfun/step-5-preview-20261008",
-   "eff_in": 0.2713,
+   "eff_in": 0.2398,
    "eff_out": 2.6998,
-   "cache_hit": 0.81,
-   "tps_wmedian": 69.7,
+   "cache_hit": 0.845,
+   "tps_wmedian": 65.8,
    "activity7d": {
     "days": 7,
-    "prompt": 1471711443016,
-    "completion": 6991231774,
-    "cached": 1397988596779,
-    "reasoning": 81008278,
-    "requests": 5823828
+    "prompt": 957838324045,
+    "completion": 4562240511,
+    "cached": 909839888295,
+    "reasoning": 70874025,
+    "requests": 3802885
    },
    "providers": [
     [
      "Featherless",
-     0.1897,
+     0.1929,
      2.6998,
-     0.9,
-     6488025,
-     69.7
+     0.897,
+     18491024,
+     65.8
     ],
     [
      "StepFun",
-     0.5778,
+     0.5936,
      2.6998,
-     0.469,
-     2817737,
-     53.0
+     0.452,
+     3658531,
+     56.4
     ]
    ]
   },
   "tencent/hy4": {
    "permaslug": "tencent/hy4-20261104",
-   "eff_in": 0.0661,
-   "eff_out": 2.1831,
-   "cache_hit": 0.957,
-   "tps_wmedian": 53.8,
+   "eff_in": 0.0649,
+   "eff_out": 2.2116,
+   "cache_hit": 0.959,
+   "tps_wmedian": 53.1,
    "activity7d": {
     "days": 7,
-    "prompt": 1100394867292,
-    "completion": 13300730291,
-    "cached": 1034583644352,
-    "reasoning": 9785694417,
-    "requests": 8491647
+    "prompt": 733177645317,
+    "completion": 9664406973,
+    "cached": 698650548672,
+    "reasoning": 7326989769,
+    "requests": 5895476
    },
    "providers": [
     [
      "Tencent Cloud",
-     0.0583,
-     1.6756,
-     0.957,
-     6287809289,
-     53.8
+     0.0573,
+     1.6983,
+     0.959,
+     8379365156,
+     53.1
     ],
     [
      "Together",
-     0.0783,
+     0.0762,
      2.5009,
-     0.954,
-     3244505031,
-     84.0
+     0.957,
+     4550967767,
+     83.8
     ],
     [
      "DeepInfra",
-     0.0717,
+     0.0697,
      2.5008,
-     0.962,
-     1702758570,
-     53.5
+     0.965,
+     2722783731,
+     53.2
     ]
    ]
   },
   "tencent/hy4-flash": {
    "permaslug": "tencent/hy4-flash-20261116",
-   "eff_in": 0.0051,
-   "eff_out": 0.2186,
+   "eff_in": 0.005,
+   "eff_out": 0.2167,
    "cache_hit": 0.947,
-   "tps_wmedian": 61.6,
+   "tps_wmedian": 61.2,
    "activity7d": {
     "days": 7,
-    "prompt": 30536990761008,
-    "completion": 205718002751,
-    "cached": 29084989010538,
-    "reasoning": 123632101711,
-    "requests": 253780065
+    "prompt": 25920295051272,
+    "completion": 175451129458,
+    "cached": 24709147637288,
+    "reasoning": 105139873801,
+    "requests": 219628153
    },
    "providers": [
     [
      "Tencent Cloud",
-     0.0051,
-     0.2179,
-     0.948,
-     494175399624,
-     61.6
+     0.005,
+     0.2161,
+     0.947,
+     645141176635,
+     61.2
     ],
     [
      "Pearl Research",
-     0.006,
+     0.0061,
      0.1998,
-     0.935,
-     2591424720,
-     42.5
+     0.934,
+     3342770782,
+     44.5
     ],
     [
      "DeepInfra",
-     0.0116,
+     0.0113,
      0.2805,
-     0.871,
-     1356444482,
-     45.1
+     0.875,
+     1847708943,
+     45.6
     ],
     [
      "Fireworks",
-     0.0084,
+     0.009,
      0.2803,
-     0.919,
-     172665266,
-     120.8
+     0.91,
+     213033876,
+     122.5
     ]
    ]
   },
   "thinkingmachines/inkling-2-mini": {
    "permaslug": "thinkingmachines/inkling-2-mini-20261120",
-   "eff_in": 0.0203,
-   "eff_out": 0.2605,
-   "cache_hit": 0.869,
-   "tps_wmedian": 126.6,
+   "eff_in": 0.0201,
+   "eff_out": 0.2589,
+   "cache_hit": 0.87,
+   "tps_wmedian": 128.4,
    "activity7d": {
     "days": 7,
-    "prompt": 443524066541,
-    "completion": 13345459809,
-    "cached": 388651281792,
-    "reasoning": 10726915662,
-    "requests": 10776274
+    "prompt": 456920580661,
+    "completion": 13509835376,
+    "cached": 400971976448,
+    "reasoning": 10840932328,
+    "requests": 10947514
    },
    "providers": [
     [
      "Prime Intellect (2)",
-     0.0161,
-     0.2394,
-     0.914,
-     3857959154,
-     126.6
+     0.0163,
+     0.2395,
+     0.911,
+     4750233422,
+     128.4
     ],
     [
      "Prime Intellect (3)",
-     0.0353,
+     0.0359,
      0.5994,
-     0.956,
-     983464033,
-     220.9
+     0.951,
+     1067722260,
+     224.5
     ],
     [
      "Darkbloom",
-     0.0193,
+     0.0192,
      0.1045,
-     0.481,
-     445148291,
-     34.3
+     0.488,
+     470213059,
+     35.0
     ],
     [
      "Prime Intellect (1)",
-     0.0168,
-     0.148,
-     0.687,
-     266958765,
-     132.4
+     0.0163,
+     0.1481,
+     0.706,
+     393742094,
+     133.3
     ],
     [
      "DeepInfra",
-     0.032,
+     0.0299,
      0.2993,
-     0.716,
-     244657794,
-     177.6
+     0.75,
+     351969112,
+     175.4
     ],
     [
      "io.net",
-     0.0305,
+     0.0303,
      0.3496,
-     0.774,
-     26468448,
-     102.1
+     0.776,
+     30073314,
+     104.4
     ]
    ]
   },
   "thinkingmachines/inkling-2-small": {
    "permaslug": "thinkingmachines/inkling-2-small-20261107",
-   "eff_in": 0.0464,
-   "eff_out": 0.8528,
-   "cache_hit": 0.902,
-   "tps_wmedian": 125.9,
+   "eff_in": 0.0435,
+   "eff_out": 0.8432,
+   "cache_hit": 0.922,
+   "tps_wmedian": 129.0,
    "activity7d": {
     "days": 7,
-    "prompt": 689656825266,
-    "completion": 11825788624,
-    "cached": 629865908352,
-    "reasoning": 8370126101,
-    "requests": 11130585
+    "prompt": 696883595608,
+    "completion": 11965572852,
+    "cached": 636722611200,
+    "reasoning": 8468493646,
+    "requests": 11272956
    },
    "providers": [
     [
      "Prime Intellect (3)",
-     0.0423,
+     0.0405,
      0.4998,
-     0.897,
-     1366861788,
-     125.9
-    ],
-    [
-     "Together",
-     0.0386,
-     1.0,
-     0.968,
-     355111508,
-     193.8
-    ],
-    [
-     "Modal",
-     0.0568,
-     1.0,
-     0.901,
-     162168434,
-     173.0
+     0.912,
+     2076529519,
+     129.0
     ],
     [
      "Cloudflare",
-     0.0808,
+     0.0493,
      1.0,
-     0.812,
-     138488759,
-     176.7
+     0.929,
+     548508097,
+     170.2
+    ],
+    [
+     "Together",
+     0.0416,
+     1.0,
+     0.957,
+     465289806,
+     193.2
+    ],
+    [
+     "Modal",
+     0.045,
+     1.0,
+     0.944,
+     382498200,
+     169.2
     ],
     [
      "Prime Intellect (1)",
-     0.0164,
+     0.0166,
      0.2497,
-     0.977,
-     93471027,
-     112.9
+     0.973,
+     134374114,
+     112.4
     ],
     [
      "DeepInfra",
-     0.1062,
+     0.0957,
      0.9499,
-     0.697,
-     80619938,
-     126.7
+     0.738,
+     96840193,
+     114.1
     ],
     [
      "Prime Intellect (2)",
-     0.0845,
+     0.0731,
      1.0,
-     0.898,
-     38682187,
-     143.8
+     0.945,
+     82759350,
+     141.9
     ],
     [
      "Nebius Token Factory",
-     0.149,
+     0.1848,
      1.0,
-     0.627,
-     3030457,
-     73.3
+     0.479,
+     5698640,
+     69.4
     ]
    ]
   },
   "xiaomi/mimo-v2.6-flash": {
    "permaslug": "xiaomi/mimo-v2.6-flash-20260921",
-   "eff_in": 0.0152,
+   "eff_in": 0.0151,
    "eff_out": 0.2797,
-   "cache_hit": 0.91,
+   "cache_hit": 0.911,
    "tps_wmedian": 31.5,
    "activity7d": {
     "days": 7,
-    "prompt": 2617133862757,
-    "completion": 33914361880,
-    "cached": 2408017907282,
-    "reasoning": 12077164687,
-    "requests": 37857988
+    "prompt": 2654652322932,
+    "completion": 34533011683,
+    "cached": 2442438583748,
+    "reasoning": 12213458687,
+    "requests": 38448109
    },
    "providers": [
     [
@@ -18508,39 +18508,39 @@
      0.0135,
      0.2796,
      0.922,
-     30385423565,
+     40213665410,
      31.5
     ],
     [
      "Cohere",
-     0.0237,
+     0.023,
      0.2796,
-     0.849,
-     2206003727,
+     0.854,
+     2948695566,
      92.1
     ],
     [
      "DeepInfra",
-     0.0168,
+     0.0159,
      0.2795,
-     0.898,
-     1652427233,
+     0.905,
+     2347614782,
      76.9
     ],
     [
      "Makora",
-     0.0396,
-     0.2795,
-     0.738,
-     1372602497,
+     0.0397,
+     0.2796,
+     0.737,
+     1747359702,
      116.2
     ],
     [
      "Venice",
-     0.013,
+     0.0127,
      0.2789,
-     0.925,
-     775428737,
+     0.927,
+     976904070,
      64.9
     ],
     [
@@ -18548,403 +18548,403 @@
      0.0078,
      0.3287,
      0.976,
-     103656676,
+     112322441,
      51.2
     ],
     [
      "Darkbloom",
-     0.0911,
+     0.0923,
      0.279,
-     0.091,
-     14392507,
+     0.078,
+     19581127,
      22.1
     ],
     [
      "Featherless",
-     0.0726,
-     0.4756,
-     0.643,
-     458530,
+     0.0838,
+     0.4764,
+     0.549,
+     540718,
      147.3
     ]
    ]
   },
   "xiaomi/mimo-v2.6-pro": {
    "permaslug": "xiaomi/mimo-v2.6-pro-20260921",
-   "eff_in": 0.0876,
-   "eff_out": 1.2135,
+   "eff_in": 0.0878,
+   "eff_out": 1.2263,
    "cache_hit": 0.836,
    "tps_wmedian": 32.4,
    "activity7d": {
     "days": 7,
-    "prompt": 723051791016,
-    "completion": 13439619890,
-    "cached": 622546488731,
-    "reasoning": 7326020789,
-    "requests": 14049715
+    "prompt": 738461788587,
+    "completion": 13702853919,
+    "cached": 635701690810,
+    "reasoning": 7445339787,
+    "requests": 14347381
    },
    "providers": [
     [
      "Xiaomi",
-     0.0543,
+     0.0558,
      0.8696,
-     0.883,
-     9792206811,
+     0.879,
+     13341797990,
      32.4
     ],
     [
      "DeepInfra",
-     0.2173,
+     0.2248,
      0.7822,
-     0.442,
-     1362252840,
+     0.423,
+     1667965456,
      38.9
     ],
     [
      "PrimaLabs",
-     0.2507,
-     5.2797,
-     0.913,
-     946218664,
+     0.2447,
+     5.2796,
+     0.916,
+     1303484361,
      120.2
     ]
    ]
   },
   "z-ai/glm-5.2": {
    "permaslug": "z-ai/glm-5.2-20260616",
-   "eff_in": 0.132,
-   "eff_out": 3.6344,
-   "cache_hit": 0.853,
-   "tps_wmedian": 127.5,
+   "eff_in": 0.1335,
+   "eff_out": 3.5311,
+   "cache_hit": 0.852,
+   "tps_wmedian": 130.5,
    "activity7d": {
     "days": 7,
-    "prompt": 882714812807,
-    "completion": 24154611946,
-    "cached": 727921730397,
-    "reasoning": 10150609055,
-    "requests": 29455475
+    "prompt": 900349118614,
+    "completion": 24615572083,
+    "cached": 742675142196,
+    "reasoning": 10295200214,
+    "requests": 30141893
    },
    "providers": [
     [
      "Wafer (1)",
      0.0061,
      6.7996,
-     0.912,
-     8838149076,
-     127.5
+     0.911,
+     11357853934,
+     130.5
     ],
     [
      "StreamLake",
-     0.1631,
-     1.8354,
+     0.1654,
+     1.8668,
      0.878,
-     2946022042,
-     44.1
+     3735652367,
+     44.5
     ],
     [
      "CoreWeave",
-     0.2833,
+     0.2855,
      2.4195,
-     0.702,
-     1049196476,
-     186.0
+     0.697,
+     1323521790,
+     191.9
     ],
     [
      "DeepInfra (2)",
-     0.1763,
+     0.176,
      1.4393,
      0.748,
-     835703277,
-     47.2
+     1080365913,
+     47.8
     ],
     [
      "Morph",
-     0.3086,
+     0.3084,
      1.977,
      0.785,
-     716821316,
-     70.0
+     955422024,
+     70.5
     ],
     [
      "Together",
-     0.4585,
-     4.3989,
-     0.826,
-     373477099,
-     146.4
-    ],
-    [
-     "Wafer (2)",
-     0.1816,
-     8.0,
+     0.4497,
+     4.3988,
      0.834,
-     265678890,
-     125.2
+     469165331,
+     144.2
     ],
     [
      "Nebius Token Factory",
-     0.7246,
+     0.726,
      4.3992,
-     0.536,
-     244050152,
-     86.4
+     0.535,
+     324195655,
+     86.8
+    ],
+    [
+     "Wafer (2)",
+     0.1818,
+     8.0,
+     0.822,
+     285683155,
+     126.1
     ],
     [
      "Relace",
-     0.0788,
-     2.6092,
-     0.585,
-     191786189,
-     90.2
+     0.0797,
+     2.6093,
+     0.592,
+     259582251,
+     89.8
+    ],
+    [
+     "Baseten (2)",
+     0.2832,
+     4.3996,
+     0.886,
+     229123736,
+     77.6
     ],
     [
      "Z.ai",
-     0.3708,
+     0.3599,
      4.3995,
-     0.903,
-     159310666,
-     42.9
+     0.912,
+     217390580,
+     43.9
     ],
     [
      "SiliconFlow",
-     0.2075,
+     0.2031,
      2.0452,
-     0.851,
-     153390622,
-     68.5
-    ],
-    [
-     "Friendli",
-     0.3812,
-     4.3976,
-     0.894,
-     146788416,
-     109.5
+     0.86,
+     209467351,
+     68.4
     ]
    ]
   },
   "z-ai/glm-5.3": {
    "permaslug": "z-ai/glm-5.3-20260816",
-   "eff_in": 0.1953,
-   "eff_out": 3.0792,
-   "cache_hit": 0.934,
+   "eff_in": 0.1919,
+   "eff_out": 3.0531,
+   "cache_hit": 0.932,
    "tps_wmedian": 95.9,
    "activity7d": {
     "days": 7,
-    "prompt": 4168407397698,
-    "completion": 99576292948,
-    "cached": 3756572293332,
-    "reasoning": 73014861059,
-    "requests": 92028186
+    "prompt": 4239333976065,
+    "completion": 100745694298,
+    "cached": 3822482741197,
+    "reasoning": 73769370764,
+    "requests": 93603067
    },
    "providers": [
     [
      "Wafer (1)",
      0.069,
      1.3996,
-     0.911,
-     9965563907,
+     0.913,
+     13467731861,
      95.9
     ],
     [
      "Amazon Bedrock",
-     0.3291,
-     5.2797,
-     0.987,
-     7775814522,
+     0.3286,
+     5.2796,
+     0.988,
+     8158144438,
      96.9
-    ],
-    [
-     "Mistral (1)",
-     0.1573,
-     4.3992,
-     0.986,
-     6461372751,
-     89.0
     ],
     [
      "Wafer (2)",
      0.1781,
      1.3995,
-     0.93,
-     5308968513,
+     0.929,
+     6896686254,
      93.6
     ],
     [
      "Tenstorrent",
-     0.1763,
-     2.4995,
-     0.921,
-     4516908669,
+     0.1723,
+     2.4994,
+     0.93,
+     6861595487,
      114.0
+    ],
+    [
+     "Mistral (1)",
+     0.1588,
+     4.3992,
+     0.985,
+     6541184628,
+     89.0
+    ],
+    [
+     "Z.ai",
+     0.3952,
+     4.3999,
+     0.881,
+     3843536983,
+     68.2
     ],
     [
      "inference.net (2)",
      0.0792,
      3.5995,
-     0.951,
-     2950888182,
+     0.952,
+     3734193752,
      85.8
     ],
     [
-     "Z.ai",
-     0.3957,
-     4.3999,
-     0.881,
-     2890583037,
-     68.2
+     "CoreWeave",
+     0.2387,
+     3.0,
+     0.913,
+     3466521866,
+     99.5
     ],
     [
      "Relace",
      0.0702,
      1.3192,
-     0.88,
-     2706863285,
+     0.877,
+     3373624668,
      77.2
     ],
     [
-     "CoreWeave",
-     0.2413,
-     3.0,
-     0.908,
-     2632349339,
-     99.5
-    ],
-    [
-     "Together (1)",
-     0.32,
-     4.3996,
-     0.947,
-     2482642368,
-     112.4
-    ],
-    [
      "inference.net (1)",
-     0.0795,
+     0.0794,
      3.5992,
-     0.905,
-     2275766432,
+     0.908,
+     3085868370,
      85.5
     ],
     [
+     "Together (1)",
+     0.3216,
+     4.3996,
+     0.946,
+     3081487285,
+     112.4
+    ],
+    [
      "Inceptron",
-     0.1751,
+     0.1769,
      3.3997,
-     0.949,
-     2067686925,
+     0.947,
+     2910229952,
      98.8
     ]
    ]
   },
   "z-ai/glm-5.3-flash": {
    "permaslug": "z-ai/glm-5.3-flash-20260826",
-   "eff_in": 0.0573,
-   "eff_out": 0.4345,
-   "cache_hit": 0.75,
+   "eff_in": 0.0561,
+   "eff_out": 0.4347,
+   "cache_hit": 0.76,
    "tps_wmedian": 109.2,
    "activity7d": {
     "days": 7,
-    "prompt": 11349025012176,
-    "completion": 280008360526,
-    "cached": 9265249715630,
-    "reasoning": 157033204850,
-    "requests": 461714836
+    "prompt": 11539451321757,
+    "completion": 286684334455,
+    "cached": 9402273183652,
+    "reasoning": 159536379034,
+    "requests": 474143652
    },
    "providers": [
     [
      "Fireworks (2)",
-     0.0426,
+     0.0431,
      0.4999,
-     0.895,
-     26692656515,
+     0.891,
+     36961927245,
      109.2
     ],
     [
      "Fireworks (3)",
-     0.0647,
+     0.0652,
      0.7498,
-     0.891,
-     22398260338,
+     0.888,
+     30823205523,
      131.4
     ],
     [
      "Baseten",
-     0.1363,
+     0.1357,
      0.5,
-     0.114,
-     15064960919,
+     0.119,
+     19869699783,
      106.0
     ],
     [
      "Z.ai",
-     0.1218,
+     0.1195,
      0.4999,
-     0.235,
-     14386648005,
+     0.254,
+     18273964525,
      40.5
     ],
     [
      "Cohere",
-     0.0253,
+     0.025,
      0.3394,
-     0.938,
-     12076940290,
+     0.941,
+     16509696363,
      99.1
     ],
     [
      "Wafer (2)",
      0.0411,
      0.1835,
-     0.837,
-     7935415325,
+     0.847,
+     10993146291,
      126.6
     ],
     [
      "Particle AI",
-     0.049,
+     0.0486,
      0.6496,
-     0.9,
-     7452052131,
+     0.904,
+     10525960945,
      163.7
     ],
     [
+     "Together (1)",
+     0.0471,
+     0.4997,
+     0.858,
+     9470391408,
+     153.8
+    ],
+    [
      "Pareto Inference",
-     0.0116,
+     0.0115,
      0.1244,
-     0.863,
-     6696530024,
+     0.866,
+     9349227045,
      59.4
     ],
     [
      "CoreWeave",
-     0.0307,
+     0.0298,
      0.3795,
-     0.893,
-     6209755240,
+     0.902,
+     8999079617,
      120.4
     ],
     [
-     "Together (1)",
-     0.0484,
-     0.4997,
-     0.846,
-     6102857756,
-     153.8
-    ],
-    [
      "DeepInfra",
-     0.0283,
-     0.301,
-     0.869,
-     5699988696,
+     0.0284,
+     0.3022,
+     0.866,
+     7434582392,
      97.8
     ],
     [
      "Relace",
-     0.031,
+     0.0309,
      0.0811,
-     0.824,
-     5485706981,
+     0.829,
+     7385646836,
      82.2
     ]
    ]
