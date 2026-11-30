@@ -2584,9 +2584,47 @@
    "first_seen": "2026-11-30",
    "status": "new",
    "matched_contract": "SpaceX/xAI - Google (Colossus 2 bridge capacity)"
+  },
+  {
+   "title": "Anthropic Said in Talks to Anchor 2.4GW Data Center in Donghae, South Korea, With Possible Equity Stake in GS Group",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vUGtyZWVjaUlCVUNOeUMtRm5jMGFZRThPZjlkVHhCYmNUVzE2MUd5ZUVVUUkyeGJOVjh4NUd3al81aWo2UXZqMzFxNWl0YmtOTUtlMHVXWUJLUlVyVGdwNlhvb1VBVGZvSkdIbWh4VWtaN0Yzdmc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-30",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": null,
+   "gpus": null,
+   "mw": 2400.0,
+   "chip": null,
+   "parties": [
+    "Anthropic"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-01",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "Hut 8 Signed 949 MW. Now It Must Deliver.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkpTYUJ3cXRudU1FaDdFNjJOSFlJSFFMUHJKV19aRmVkYTFrclo5YzItb3pHNi10Z3UxNFh4b3R5eXhuRTl1a3I5bWdQSlUwM0RLSGFLdTlFQ1RtUjVwUEdIb3ZsQzNvZnMtWDYyS2hvODNRbmNBb2Y4OHR4dEc1UDZ4dw?oc=5",
+   "source": "Global Data Center Hub",
+   "published": "2026-11-26",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": null,
+   "gpus": null,
+   "mw": 949.0,
+   "chip": null,
+   "parties": [
+    "Hut 8"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-01",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-11-30",
+ "scanned_on": "2026-12-01",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
