@@ -8311,3 +8311,108 @@
 2026-11-30 15:22:13  == infographic
 2026-11-30 15:22:13     infographic.html written: capex $44.8B, ROIC rent 25.5% / lab 39.7% / open 57.9% / AWS 61.4% at default dials
 2026-11-30 15:22:13  done. all steps clean
+2026-11-30 15:40:04  run: --scheduled
+2026-11-30 15:40:04  == openrouter
+2026-11-30 15:40:28     stats failed for baidu/ernie-5.5-flash-preview: float() argument must be a string or a real number, not 'NoneType'
+2026-11-30 15:40:31     stats failed for dots-studio/dots-3-note-preview: float() argument must be a string or a real number, not 'NoneType'
+2026-11-30 15:40:36     stats failed for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning: float() argument must be a string or a real number, not 'NoneType'
+2026-11-30 15:40:41     stats failed for openai/whisper-large-v3-turbo: float() argument must be a string or a real number, not 'NoneType'
+2026-11-30 15:40:43     stats failed for qwen/qwen3-reranker-8b: float() argument must be a string or a real number, not 'NoneType'
+2026-11-30 15:40:45     stats failed for recursive/flint-v1.0: float() argument must be a string or a real number, not 'NoneType'
+2026-11-30 15:40:49     40 task types, 250 model rows, 65 models priced, 59 with stats, week of 2026-11-29 00:00:00
+2026-11-30 15:40:49  == orshare
+2026-11-30 15:40:50     openrouter share: 53 weeks from the Top Models chart (2025-12-01 to 2026-11-30); read of 702 models: closed 21.9% of all tokens, 35.6% of output tokens; week of 2026-11-23: named closed 5.5%, named open 65.8%, unsplit 'Others' 28.7%
+2026-11-30 15:40:50  == tokrev
+2026-11-30 15:41:02     token revenue: 197 models read (99.5% of 30-day tokens), 5 new effective / 0 list price points; week of 2026-11-23: $32.0M on 252.2T tokens ($0.127/M, full); chart estimate $34.3M; 14 weeks (10 full, 4 chart)
+2026-11-30 15:41:02  == vercel
+2026-11-30 15:41:05     vercel gateway: 62 weeks from 2025-09-29; week of 2026-11-23 spend shares anthropic 51.3%, openai 14.7%, google 10.4%
+2026-11-30 15:41:05  == ramp
+2026-11-30 15:41:06     ramp tokens: 97 weeks (2025-01-12 to 2026-11-15); week ending 2026-11-15 spend Anthropic 58.7%, OpenAI 37.2%; spend +12.0%, volume +27.2% on four weeks earlier; blended $0.45/M; 0 weeks revised by Ramp since the last read
+2026-11-30 15:41:06  == labprices
+2026-11-30 15:41:06     14 lab prices checked, 0 moved and applied
+2026-11-30 15:41:06  == inferencex
+2026-11-30 15:41:06     InferenceX also publishes: DeepSeek-V4.1-Flash, GLM-5.3-Flash, Kimi-K3.1-Pro, Llama-3.3-70B-Instruct-FP8, MiniMax-M3.1-Flash, Muse-Spark-Open, Qwen3.8-27B, Qwen3.8-27B-Eager (not mapped in data/models.json)
+2026-11-30 15:41:07     DeepSeek-R1-0528        1333 rows ->  8 curves (newest 2026-10-20)
+2026-11-30 15:41:07     DeepSeek-V4-Pro          935 rows -> 12 curves (newest 2026-10-29)
+2026-11-30 15:41:07     GLM-5                    512 rows ->  8 curves (newest 2026-09-14)
+2026-11-30 15:41:08     GLM-5.2                  166 rows ->  4 curves (newest 2026-11-11)
+2026-11-30 15:41:08     Kimi-K2.5                381 rows ->  8 curves (newest 2026-08-07)
+2026-11-30 15:41:08     Kimi-K3                  114 rows ->  4 curves (newest 2026-10-27)
+2026-11-30 15:41:08     MiniMax-M2.5             704 rows ->  8 curves (newest 2026-06-13)
+2026-11-30 15:41:09     MiniMax-M3              1247 rows -> 12 curves (newest 2026-10-27)
+2026-11-30 15:41:09     Qwen-3.5-397B-A17B      1060 rows -> 12 curves (newest 2026-11-28)
+2026-11-30 15:41:09     Qwen3.8-Flash-Next       119 rows ->  3 curves (newest 2026-11-29)
+2026-11-30 15:41:09     gpt-oss-120b             439 rows ->  4 curves (newest 2026-05-31)
+2026-11-30 15:41:09  inferencex: 11 models refreshed, 0 failed, 83 curves -> throughput.json
+2026-11-30 15:41:09  == rentals
+2026-11-30 15:41:10     CoreWeave              GB200  on-demand      $10.50/GPU-hr
+2026-11-30 15:41:10     CoreWeave              GB300  on-demand      not published (the vendor shows 'Contact sales' for this row (no published )
+2026-11-30 15:41:10     CoreWeave              B200   on-demand      $8.60/GPU-hr
+2026-11-30 15:41:10     CoreWeave              H100   on-demand      $6.16/GPU-hr
+2026-11-30 15:41:10     CoreWeave              B300   spot           $4.48/GPU-hr
+2026-11-30 15:41:10     CoreWeave              B200   spot           $4.26/GPU-hr
+2026-11-30 15:41:10     AWS                    GB200  capacity-block $10.58/GPU-hr
+2026-11-30 15:41:10     AWS                    B200   capacity-block $14.21/GPU-hr
+2026-11-30 15:41:10     AWS                    B300   capacity-block $16.15/GPU-hr
+2026-11-30 15:41:10     Microsoft Azure        GB200  on-demand      $27.04/GPU-hr
+2026-11-30 15:41:11     Microsoft Azure        H200   on-demand      $10.60/GPU-hr
+2026-11-30 15:41:11     Oracle OCI             GB300  on-demand      $18.00/GPU-hr
+2026-11-30 15:41:11     Oracle OCI             GB200  on-demand      $16.00/GPU-hr
+2026-11-30 15:41:12     Oracle OCI             B300   on-demand      $15.00/GPU-hr
+2026-11-30 15:41:12     Oracle OCI             B200   on-demand      $14.00/GPU-hr
+2026-11-30 15:41:13     Nebius                 B300   on-demand      $9.50/GPU-hr
+2026-11-30 15:41:13     Nebius                 B200   on-demand      $8.50/GPU-hr
+2026-11-30 15:41:13     Lambda                 B200   on-demand      $7.79/GPU-hr
+2026-11-30 15:41:13     Lambda                 B200   reserved       $8.87/GPU-hr
+2026-11-30 15:41:14     Verda (ex-DataCrunch)  GB300  on-demand      $14.41/GPU-hr
+2026-11-30 15:41:14     Verda (ex-DataCrunch)  B300   on-demand      $12.53/GPU-hr
+2026-11-30 15:41:14     Verda (ex-DataCrunch)  B200   on-demand      $9.60/GPU-hr
+2026-11-30 15:41:14     Verda (ex-DataCrunch)  GB300  spot           $7.21/GPU-hr
+2026-11-30 15:41:14     Verda (ex-DataCrunch)  B300   spot           $6.26/GPU-hr
+2026-11-30 15:41:14     Verda (ex-DataCrunch)  B200   spot           $4.80/GPU-hr
+2026-11-30 15:41:14     Together AI            B200   on-demand      $9.29/GPU-hr
+2026-11-30 15:41:14     Together AI            B300   on-demand      $11.49/GPU-hr
+2026-11-30 15:41:14     Hyperbolic             B200   on-demand      $5.99/GPU-hr
+2026-11-30 15:41:15     Vultr                  B200   on-demand      $8.50/GPU-hr
+2026-11-30 15:41:15     AWS                    B300   spot           $8.84/GPU-hr
+2026-11-30 15:41:15     AWS                    B200   spot           $8.58/GPU-hr
+2026-11-30 15:41:18     Google Cloud           B200   spot           $5.45/GPU-hr
+2026-11-30 15:41:18     Microsoft Azure        GB200  spot           $27.04/GPU-hr
+2026-11-30 15:41:18     Silicon Data           B200   index          $7.21/GPU-hr (index as of 2026-11-29)
+2026-11-30 15:41:18     Silicon Data           H100   index          $3.08/GPU-hr (index as of 2026-11-29)
+2026-11-30 15:41:18     Silicon Data           H200   index          $3.56/GPU-hr (index as of 2026-11-29)
+2026-11-30 15:41:18     Ornn                   B200   index          $9.53/GPU-hr (index as of 2026-11-28)
+2026-11-30 15:41:18     Ornn                   H100   index          $3.13/GPU-hr (index as of 2026-11-28)
+2026-11-30 15:41:18     Ornn                   H200   index          $7.13/GPU-hr (index as of 2026-11-28)
+2026-11-30 15:41:19     GetDeploying           B300   index          $9.50/GPU-hr (index as of 2026-11-23)
+2026-11-30 15:41:19     GetDeploying           B300   index          $6.17/GPU-hr (index as of 2026-11-23)
+2026-11-30 15:41:20     GetDeploying           B200   index          $8.50/GPU-hr (index as of 2026-11-23)
+2026-11-30 15:42:22     price news: 100 headlines read, 42 new about tracked providers (11 kept, last 60 days)
+2026-11-30 15:42:22  rentals: 42 refreshed, 0 failed (old values kept), 3 manual rows; 0 price changes, 0 new pricing notices
+2026-11-30 15:42:22  == history
+2026-11-30 15:42:22     Silicon Data B200 (SDB200RT)          2026-11-29 = $7.21  (0 new daily values)
+2026-11-30 15:42:22     Silicon Data H200                     2026-11-29 = $3.56  (0 new daily values)
+2026-11-30 15:42:22     Silicon Data H100 neo-cloud (SDH100RT) 2026-11-29 = $3.08  (0 new daily values)
+2026-11-30 15:42:22     Silicon Data H100 hyperscaler         2026-11-29 = $7.06  (0 new daily values)
+2026-11-30 15:42:22     Ornn         Ornn B200                2026-11-28 = $9.53  (0 new daily values)
+2026-11-30 15:42:22     Ornn         Ornn H200                2026-11-28 = $7.13  (0 new daily values)
+2026-11-30 15:42:22     Ornn         Ornn H100 SXM            2026-11-28 = $3.13  (0 new daily values)
+2026-11-30 15:42:22     SD tokens    LLM Token Expenditure Index (SDLLMTK) 2026-11-28 = $0.59  (0 new daily values)
+2026-11-30 15:42:22     SD tokens    Open LLM Token Expenditure Index 2026-11-28 = $0.31  (0 new daily values)
+2026-11-30 15:42:22     SD tokens    Proprietary LLM Token Expenditure Index 2026-11-28 = $2.20  (0 new daily values)
+2026-11-30 15:42:22     GetDeploying GetDeploying B300 on-demand 2026-11-23 = $9.50  (0 new daily values)
+2026-11-30 15:42:22     GetDeploying GetDeploying B300 spot   2026-11-23 = $6.17  (0 new daily values)
+2026-11-30 15:42:22     GetDeploying GetDeploying B200 on-demand 2026-11-23 = $8.50  (0 new daily values)
+2026-11-30 15:42:22     GetDeploying GetDeploying B200 spot   2026-11-23 = $4.80  (0 new daily values)
+2026-11-30 15:42:22     GetDeploying GetDeploying GB200 on-demand 2026-11-23 = $10.50  (0 new daily values)
+2026-11-30 15:42:22  history: 15 index series refreshed (0 new values), 0 failed; 0 provider rate readings recorded
+2026-11-30 15:42:22  == deals
+2026-11-30 15:42:23     deals: EDGAR pass skipped (set assumptions.json -> deals.sec_user_agent to your name and email, as the SEC requires)
+2026-11-30 15:42:23  deals: 85 items scanned, 0 new candidates queued (140 awaiting review)
+2026-11-30 15:42:23  == build
+2026-11-30 15:42:23  roic history: roic_history.csv now holds 69 daily rows (2026-09-08 to 2026-11-30)
+2026-11-30 15:42:25  roic history restated on today's assumptions: 69 rows (59 re-run from snapshots) -> roic_history_restated.csv
+2026-11-30 15:42:25  build: dashboard.html  rent $5.06/GPU-hr (ROIC 25.5%, y1 61.4%)  serve/anthropic $6.63 (ROIC 39.3%)  serve/openai $5.74 (ROIC 31.6%)  serve/open-only $8.77 (ROIC 57.9%)  serve/open-peak $12.23 (ROIC 88.0%)  serve/aws $9.13 (ROIC 61.1%)  frontier 27% of tokens; 94% of open traffic unbenchmarked
+2026-11-30 15:42:25  == infographic
+2026-11-30 15:42:25     infographic.html written: capex $44.8B, ROIC rent 25.5% / lab 39.3% / open 57.9% / AWS 61.1% at default dials
+2026-11-30 15:42:25  done. all steps clean

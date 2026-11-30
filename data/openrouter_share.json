@@ -7726,8 +7726,8 @@
    "rows": 702,
    "tokens": {
     "closed": [
-     53457806827828,
-     1846770878287
+     53457839415326,
+     1846776768146
     ],
     "open": [
      193542208590658,
@@ -7739,9 +7739,9 @@
     ]
    },
    "closed_share_all": 0.2193,
-   "closed_share_out": 0.35626,
+   "closed_share_out": 0.35627,
    "unknown_share": 0.0,
-   "total_tokens": 252183720861729,
+   "total_tokens": 252183759339086,
    "top": {
     "closed": [
      [
@@ -7798,6 +7798,6 @@
    }
   }
  },
- "refreshed_at": "2026-11-30T15:19:57",
+ "refreshed_at": "2026-11-30T15:40:50",
  "backfill": "Built on 2026-10-13: weeks from OpenRouter's Top Models chart as read that day (53 weeks, 13 Oct 2025 to 12 Oct 2026); reads from the weekly rankings this project saved (4 Sep archive, top 76 models; daily snapshots from 28 Sep, top 250 models) classified with OpenRouter's catalog of 13 Oct 2026 and the registry, and the full ranking read on 13 Oct."
 }
