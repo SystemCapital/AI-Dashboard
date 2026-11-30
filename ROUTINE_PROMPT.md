@@ -35,6 +35,7 @@ Daily refresh of the "1 GW Blackwell: rent or serve" AI dashboard in the GitHub 
    - steps that failed or kept old data (this run's update.log lines containing "FAILED", "kept" or "failed:");
    - rental price changes, new pricing notices, lab list-price moves and new deal candidates reported in this run's log;
    - the latest complete week's OpenRouter token revenue from this run's "token revenue:" log line (week, revenue, tokens, $/M, and the chart estimate if it gives one);
+   - the latest Vercel AI Gateway and Ramp readings from this run's "vercel gateway:" and "ramp tokens:" log lines (lab spend shares; Ramp's blended price and change on the month);
    - the commit SHA pushed to main, or why nothing was pushed;
    - the artifact version published and the line ranges the subagents read, or why it was not republished.
 ```
