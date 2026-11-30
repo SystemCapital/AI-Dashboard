@@ -414,21 +414,27 @@ summary{cursor:pointer;font-size:13px;color:var(--ink2)}
 <section class="page" id="page_ramp" hidden>
 <div class="panel" style="margin-bottom:14px;padding:12px 18px">
   <div class="hrow">
-    <div><span class="small" style="font-weight:600">Chart</span> <span class="seg" id="segRpMetric"><button class="btn" data-v="spend">Share of token spend</button><button class="btn" data-v="vol">Share of token volume</button></span></div>
+    <div><span class="small" style="font-weight:600">Chart</span> <span class="seg" id="segRpMetric"><button class="btn" data-v="spend">Spend index</button><button class="btn" data-v="vol">Volume index</button><button class="btn" data-v="share">Share of spend</button><button class="btn" data-v="price">Price per M tokens</button></span>
+      <span class="small" style="font-weight:600;margin-left:12px">Segment by</span> <span class="seg" id="segRpBy"><button class="btn" data-v="lab">Lab</button><button class="btn" data-v="model">Model</button></span>
+      <span class="small" style="font-weight:600;margin-left:12px">Weeks</span> <span class="seg" id="segRpRange"><button class="btn" data-v="or">OpenRouter's weeks</button><button class="btn" data-v="all">Since Jan 2025</button></span></div>
     <div class="small" id="rpStatus"></div>
   </div>
   <div class="hint" id="rpHint" style="font-size:12px;color:var(--ink3);margin-top:6px"></div>
 </div>
 <div class="panel" style="margin-bottom:14px">
-  <h2>Ramp: businesses' token spend by provider, week by week <span class="small" style="font-weight:400">&mdash; Ramp AI Index token table; shares, blended prices and growth only; weeks aligned to the OpenRouter page</span></h2>
+  <h2>Ramp: businesses' token spend, week by week <span class="small" style="font-weight:400">&mdash; Ramp AI Index token data; spend and volume as Ramp's index (one scale across all weeks, no dollars); hover a bar</span></h2>
   <div class="kpis" id="rpKpis" style="grid-template-columns:repeat(4,1fr)"></div>
   <div id="rpChart" style="margin-top:10px"></div>
   <div class="legend" id="rpLegend"></div>
   <p class="note" id="rpNote"></p>
 </div>
 <div class="panel" style="margin-bottom:14px">
-  <h2>Every week on the OpenRouter page <span class="small" style="font-weight:400">&mdash; newest first; blank where Ramp published no reading this dashboard could recover</span></h2>
+  <h2>Weekly totals and shares <span class="small" style="font-weight:400">&mdash; newest first</span></h2>
   <div class="scroll"><table id="rpTable"></table></div>
+</div>
+<div class="panel" style="margin-bottom:14px">
+  <h2>Model by model <select id="rpWeek" class="btn" style="margin-left:8px"></select> <span class="small" style="font-weight:400" id="rpWeekSub"></span></h2>
+  <div class="scroll"><table id="rpModels"></table></div>
 </div>
 <div class="panel" style="margin-bottom:14px">
   <h2>Who gets the dollars: OpenRouter, Vercel and Ramp side by side <span class="small" style="font-weight:400">&mdash; each lab's share of spend in each source, by week</span></h2>
@@ -1386,7 +1392,7 @@ function renderRevModels(){
 const KEEP_REV = 60;
 // ============================================================================================ Vercel AI Gateway and Ramp (display only)
 const VG = {metric:'spend', by:'lab', range:'or', week:null};
-const RP = {metric:'spend'};
+const RP = {metric:'spend', by:'lab', range:'or', week:null};
 const XLAB = {'x-ai':'xAI', cursor:'Cursor', typesafe:'TypeSafe', reflection:'Reflection', zai:'Z.ai', spacexai:'xAI', alibaba:'Alibaba (Qwen)', qwen:'Qwen', 'meta-llama':'Meta', mistralai:'Mistral', anthropic:'Anthropic', openai:'OpenAI', google:'Google', deepseek:'DeepSeek', moonshotai:'Moonshot AI', 'z-ai':'Z.ai', stepfun:'StepFun', nvidia:'NVIDIA', minimax:'MiniMax', xiaomi:'Xiaomi', perplexity:'Perplexity', stealth:'Stealth (unnamed)'};
 const labName = k => XLAB[k] || revLab(k) || k;
 const vgKey = k => (((INPUTS.vercel_gateway||{}).lab_key)||{})[k] || k;
@@ -1400,15 +1406,17 @@ function labColour(k, i){ return LABC[k] || REVPAL[i % REVPAL.length]; }
 // a 100%-stacked weekly bar chart; slots without data are drawn as an empty, labelled slot
 function stackChart(id, slots, partsOf, opts){
   const Wd=980, H=opts.H||300, pl=46, pr=opts.pr||16, pt=14, pb=44, n=slots.length, gap=n>30?2:6, bw=(Wd-pl-pr-gap*(n-1))/n;
-  const X=i=> pl+i*(bw+gap), Y=v=> pt+(H-pt-pb)*(1-v/100);
+  const tots=opts.abs? slots.map(s=>{ const P=partsOf(s); return P? (P.total!=null?P.total:P.parts.reduce((a,p)=>a+p.v,0)) : 0; }) : [], ymax=opts.abs? Math.max(...tots,1e-9)*1.08 : 100;
+  const X=i=> pl+i*(bw+gap), Y=v=> pt+(H-pt-pb)*(1-v/ymax);
   let svg=`<svg viewBox="0 0 ${Wd} ${H}" width="100%" style="font-family:inherit">`;
-  for (let v=0; v<=100; v+=20) svg+=`<line x1="${pl}" y1="${Y(v)}" x2="${Wd-pr}" y2="${Y(v)}" stroke="${v===0?'#cfcfcb':'#eeede9'}"/><text x="${pl-6}" y="${Y(v)+3}" font-size="10" text-anchor="end" fill="#8a8985">${v}%</text>`;
+  const step=opts.abs? (()=>{ const raw=ymax/5, p=Math.pow(10,Math.floor(Math.log10(raw))); for (const m of [1,2,2.5,5,10]) if (m*p>=raw) return m*p; return 10*p; })() : 20;
+  for (let v=0; v<=ymax+1e-9; v+=step) svg+=`<line x1="${pl}" y1="${Y(v)}" x2="${Wd-pr}" y2="${Y(v)}" stroke="${v===0?'#cfcfcb':'#eeede9'}"/><text x="${pl-6}" y="${Y(v)+3}" font-size="10" text-anchor="end" fill="#8a8985">${opts.abs?(opts.label?opts.label(v):v):v+'%'}</text>`;
   const hits=[], every=Math.ceil(n/16);
   slots.forEach((s,i)=>{ const x=X(i), P=partsOf(s);
     if (!P){ svg+=`<rect x="${x}" y="${pt}" width="${bw}" height="${H-pt-pb}" fill="none" stroke="#e4e3df" stroke-dasharray="3 3"/>`+(n<=20?`<text x="${x+bw/2}" y="${Y(50)}" font-size="9.5" text-anchor="middle" fill="#b0afa9" transform="rotate(-90 ${x+bw/2} ${Y(50)})">no reading</text>`:'');
       const es=opts.emptySub && opts.emptySub(s); if (es && n<=20) svg+=`<text x="${x+bw/2}" y="${H-pb+27}" font-size="9" text-anchor="middle" fill="#8a8985">${esc(es)}</text>`; }
     else { let acc=0; const tot=P.parts.reduce((a,p)=>a+p.v,0)||1;
-      for (const p of P.parts){ if (p.v<=0) continue; const v=p.v/tot*100, y0=Y(acc), y1=Y(acc+v); svg+=`<rect x="${x}" y="${y1}" width="${bw}" height="${Math.max(0,y0-y1)}" fill="${p.c}" opacity="${P.partial?0.45:1}"/>`; acc+=v; }
+      for (const p of P.parts){ if (p.v<=0) continue; const v=opts.abs? p.v : p.v/tot*100, y0=Y(acc), y1=Y(acc+v); svg+=`<rect x="${x}" y="${y1}" width="${bw}" height="${Math.max(0,y0-y1)}" fill="${p.c}" opacity="${P.partial?0.45:1}"/>`; acc+=v; }
       hits.push(`<rect class="mhit" x="${x}" y="${pt}" width="${bw}" height="${H-pt-pb}" fill="transparent" data-tip="${esc(P.tip).replace(/"/g,'&quot;')}"/>`); }
     if (i%every===0) svg+=`<text x="${x+bw/2}" y="${H-pb+14}" font-size="10" text-anchor="middle" fill="#8a8985">${wkLabel(s)}</text>`;
     if (P && P.sub && n<=20) svg+=`<text x="${x+bw/2}" y="${H-pb+27}" font-size="9" text-anchor="middle" fill="#8a8985">${esc(P.sub)}</text>`;
@@ -1495,49 +1503,73 @@ function renderVgModels(){
 // the three sources' spend shares for the labs they share
 function renderCrossSource(sfx){
   const T=INPUTS.token_revenue, V=INPUTS.vercel_gateway, R=INPUTS.ramp_tokens, slots=orSlots();
-  const rp={}; for (const r of Object.values((R||{}).readings||{})) rp[addDays(r.week_ending,-6)]=r;
   const labs=['anthropic','openai','google','x-ai'];
   const vg=(s,k)=>{ const w=V&&V.weeks&&V.weeks[s]; if (!w) return null; let v=0; for (const [kk,x] of Object.entries(w.labs)) if (vgKey(kk)===k) v+=x[1]; return v; };
   const orS=(s,k)=>{ const w=T&&T.weeks&&T.weeks[s]; return w && w.labs[k] ? w.labs[k][1]/w.revenue*100 : (w?0:null); };
-  const rS=(s,k)=>{ const r=rp[s]; return r && r.spend_share && r.spend_share[k]!=null ? r.spend_share[k] : null; };
-  $('xsNote_'+sfx).innerHTML = `OpenRouter: each lab's share of the week's token revenue as computed on the OpenRouter page (dollars measured). Vercel: its share of the AI Gateway's text-model spend. Ramp: its share of businesses' API token spend (Ramp lists Anthropic, OpenAI, xAI, Google and Cursor only). The three see different customers: OpenRouter leans to developers and open-weight models, Vercel to startups building on its platform, Ramp to US businesses buying from the labs directly and through the clouds.`;
+  const rS=(s,k)=>{ const w=R && R.weeks && R.weeks[s]; return w && w.spend_total ? 100*(w.spend[k]||0)/w.spend_total : null; };
+  $('xsNote_'+sfx).innerHTML = `OpenRouter: each lab's share of the week's token revenue as computed on the OpenRouter page (dollars measured). Vercel: its share of the AI Gateway's text-model spend. Ramp: its share of businesses' API token spend (Ramp AI Spend Management; Ramp lags about two weeks). The three see different customers: OpenRouter leans to developers and open-weight models, Vercel to startups building on its platform, Ramp to US businesses buying from the labs directly and through the clouds.`;
   let t=`<tr><th class="t">Week of</th>${labs.map(k=>`<th colspan="3">${esc(labName(k))}</th>`).join('')}</tr><tr><th></th>${labs.map(()=>`<th class="small">OpenRouter</th><th class="small">Vercel</th><th class="small">Ramp</th>`).join('')}</tr>`;
   for (const s of [...slots].reverse()) t+=`<tr><td class="t">${esc(s)}</td>${labs.map(k=>`<td>${pctS(orS(s,k))}</td><td>${pctS(vg(s,k))}</td><td>${rS(s,k)==null?'<span class="small">—</span>':'<b>'+pctS(rS(s,k))+'</b>'}</td>`).join('')}</tr>`;
   $('xsTable_'+sfx).innerHTML=t;
 }
 function renderRamp(){
   const R=INPUTS.ramp_tokens;
-  if (!R || !R.readings){ $('rpChart').innerHTML='<div class="small" style="padding:20px 0">No Ramp data yet. Run <span class="mono">python update.py --only ramp</span>, then rebuild.</div>'; return; }
-  document.querySelectorAll('#segRpMetric .btn').forEach(el=> el.classList.toggle('on', el.dataset.v===RP.metric));
-  const byWk={}; for (const r of Object.values(R.readings)) byWk[addDays(r.week_ending,-6)]=r;
-  const slots=orSlots(), ws=Object.values(R.readings).sort((a,b)=>a.week_ending<b.week_ending?-1:1), last=ws[ws.length-1];
-  const full=ws.filter(r=>r.volume_share);
-  const lastFull=full[full.length-1];
-  $('rpStatus').innerHTML=`Ramp page read ${esc(R.read_on||'')} &middot; ${ws.length} weeks held &middot; latest: week ending ${esc(last.week_ending)}`;
-  $('rpHint').innerHTML=`Ramp's token table covers businesses using Ramp's AI Spend Management product: their API spend with the model providers, directly and through AWS, GCP, Azure and the routers. It shows only the latest week and the same week a month earlier, with shares, blended prices and the change in total spend and volume; <b>Ramp publishes no dollar totals</b>. Each daily run now stores both weeks, so the history fills in from here; earlier weeks come only from what Ramp itself published (archived copies of the page could not be read from this environment), and the rest are left blank rather than estimated.`;
-  const key = RP.metric==='vol' ? 'volume_share' : 'spend_share';
-  const labs=['anthropic','openai','x-ai','google','cursor','typesafe'];
-  stackChart('rpChart', slots, s=>{ const r=byWk[s]; if (!r || !r[key]) return null; const parts=labs.filter(k=>r[key][k]!=null).map((k,i)=>({k,l:labName(k),v:r[key][k],c:labColour(k,i+3)}));
-    const listed=parts.reduce((a,p)=>a+p.v,0); if (listed<99.95) parts.push({k:'rest',l:'not listed by Ramp',v:100-listed,c:'#cfcec8'});
-    const rows=parts.map(p=>`<span style="color:${p.c}">&#9632;</span> ${esc(p.l)}: <b>${pctS(p.v)}</b>`).join('<br>');
-    const pr=r.price_per_m||{};
-    return {parts, sub: pr.combined!=null? '$'+pr.combined.toFixed(2)+'/M' : '', tip:`<b>Week ending ${esc(r.week_ending)}</b> &middot; share of token ${RP.metric==='vol'?'volume':'spend'}<br><br>${rows}${pr.combined!=null?`<br><br>blended price $${pr.combined.toFixed(2)}/M (OpenAI $${(pr.openai||0).toFixed(2)}, Anthropic $${(pr.anthropic||0).toFixed(2)})`:''}${r.spend_change_pct!=null?`<br>total token spend ${r.spend_change_pct>=0?'+':''}${r.spend_change_pct}%, volume ${r.volume_change_pct>=0?'+':''}${r.volume_change_pct}% on the week ending ${esc(r.compared_with)}`:''}<br><span class="small">${esc(r.source||'')}</span>`}; }, {emptySub: s=>{ const a=(R.anchors||[]).find(a=>a.week_ending && addDays(a.week_ending,-6)===s); return a? '$'+a.price_per_m.toFixed(2)+'/M*' : ''; }});
-  $('rpLegend').innerHTML = labs.slice(0,5).map((k,i)=>`<span style="--c:${labColour(k,i+3)}">${esc(labName(k))}</span>`).join('')+`<span style="--c:#cfcec8">not listed by Ramp (an 11 Oct reading lists only Anthropic and OpenAI)</span><span class="small" style="--c:transparent">dashed slot = no reading recovered &middot; label under a bar = blended price per M tokens (* from Ramp's monthly letter)</span>`;
-  const g=ws.filter(r=>r.spend_change_pct!=null).pop(), pr=(lastFull||{}).price_per_m||{};
-  $('rpKpis').innerHTML = kpi(`Anthropic, week ending ${esc(last.week_ending)}`, pctS(last.spend_share.anthropic), `of businesses' token spend${last.volume_share?`; ${pctS(last.volume_share.anthropic)} of volume`:''}`)
-    + kpi('OpenAI', pctS(last.spend_share.openai), `of token spend${last.volume_share?`; ${pctS(last.volume_share.openai)} of volume`:''}`)
-    + kpi('Blended price', pr.combined!=null?'$'+pr.combined.toFixed(2)+'/M':'—', `OpenAI & Anthropic per M tokens (OpenAI $${(pr.openai||0).toFixed(2)}, Anthropic $${(pr.anthropic||0).toFixed(2)}); $0.68 in early Sep, $1.15 at the March peak`)
-    + kpi('Change on the month', g? `${g.spend_change_pct>=0?'+':''}${g.spend_change_pct}%` : '—', g? `total token spend, week ending ${esc(g.week_ending)} vs ${esc(g.compared_with)}; volume ${g.volume_change_pct>=0?'+':''}${g.volume_change_pct}%` : '');
-  $('rpNote').innerHTML = `Volume has grown about twice as fast as spend in each reading (+${(g||{}).volume_change_pct}% against +${(g||{}).spend_change_pct}% in the latest), the same price decline Ramp describes in its letters: the blended price per million tokens fell from $1.15 in March to $0.68 in early September and $${(pr.combined||0).toFixed(2)} by the week ending ${esc((lastFull||{}).week_ending||'')}. Ramp's growth figures compare single weeks a month apart and swing widely (its monthly figures for August to October show spend roughly flat), so they are better read as direction than as a trend. Ramp revises past weeks when a business connects a new provider; this dashboard keeps the latest reading of each week and counts revisions.`;
-  let t=`<tr><th class="t">Week of</th><th class="t">Week ending</th><th>Anthropic<br><span class="small">spend / volume</span></th><th>OpenAI<br><span class="small">spend / volume</span></th><th>xAI<br><span class="small">spend / volume</span></th><th>Google<br><span class="small">spend / volume</span></th><th>Blended $/M<br><span class="small">all / OpenAI / Anthropic</span></th><th>Spend on the month</th><th>Volume on the month</th><th class="t">Source</th></tr>`;
-  const sv=(r,k)=> `${pctS((r.spend_share||{})[k])} / ${pctS((r.volume_share||{})[k])}`;
-  const anc={}; for (const a of (R.anchors||[])) if (a.week_ending && a.price_per_m!=null) anc[addDays(a.week_ending,-6)]=a;
-  for (const s of [...slots].reverse()){ const r=byWk[s];
-    if (!r){ t+=`<tr><td class="t">${esc(s)}</td><td class="t">${esc(addDays(s,6))}</td><td colspan="8" class="small" style="color:var(--ink3);text-align:left">no reading recovered${anc[s]?` &middot; Ramp's letter gives a blended price of $${anc[s].price_per_m.toFixed(2)}/M for this week`:''}</td></tr>`; continue; }
-    const p=r.price_per_m||{};
-    t+=`<tr><td class="t">${esc(s)}</td><td class="t">${esc(r.week_ending)}</td><td><b>${sv(r,'anthropic')}</b></td><td><b>${sv(r,'openai')}</b></td><td>${sv(r,'x-ai')}</td><td>${sv(r,'google')}</td><td>${p.combined!=null?`$${p.combined.toFixed(2)} / $${(p.openai||0).toFixed(2)} / $${(p.anthropic||0).toFixed(2)}`:'—'}</td><td>${r.spend_change_pct!=null?(r.spend_change_pct>=0?'+':'')+r.spend_change_pct+'%':'—'}</td><td>${r.volume_change_pct!=null?(r.volume_change_pct>=0?'+':'')+r.volume_change_pct+'%':'—'}</td><td class="t small">${esc(r.source||'')}${r.revisions?` &middot; revised ${r.revisions}×`:''}</td></tr>`; }
+  if (!R || !R.weeks){ $('rpChart').innerHTML='<div class="small" style="padding:20px 0">No Ramp data yet. Run <span class="mono">python update.py --only ramp</span>, then rebuild.</div>'; return; }
+  for (const [id,key] of [['segRpMetric','metric'],['segRpBy','by'],['segRpRange','range']]) document.querySelectorAll('#'+id+' .btn').forEach(el=> el.classList.toggle('on', el.dataset.v===RP[key]));
+  const W=R.weeks, all=Object.keys(W).sort(), lastK=all[all.length-1], last=W[lastK], p1=W[all[all.length-2]], p4=W[all[all.length-5]];
+  const slots = RP.range==='or' ? orSlots() : all;
+  const chg=(a,b)=> (a!=null && b) ? a/b-1 : null, sgn=v=> v==null?'—':(v>=0?'+':'−')+fmt.pct(Math.abs(v),1);
+  const shr=(w,k,f)=> w && w[f+'_total'] ? 100*(w[f][k]||0)/w[f+'_total'] : null;
+  const pr=(w,s,i)=> w && w.price && w.price[s] ? w.price[s][i] : null;
+  $('rpStatus').innerHTML=`Ramp data read ${esc(R.read_on||'')} &middot; ${all.length} weeks, ${esc(W[all[0]].end)} to ${esc(last.end)} &middot; prices through ${esc(R.prices_through||'')}`;
+  $('rpHint').innerHTML=`From the two datasets behind the Tokenomics charts on Ramp's AI Index page: token spend and volume for every model, every week since January 2025, from businesses using Ramp's AI Spend Management (their API spend with the labs, directly and through AWS, GCP, Azure and the routers), and daily prices per million tokens. <b>Ramp publishes the spend and volume as an index, not dollars</b>: one scale across all weeks, so a week's height against another's is real growth, and each lab's slice is its real share. Ramp lags about two weeks, and revises past weeks when a business connects a new provider; the whole history is re-read every day.`;
+  $('rpKpis').innerHTML = kpi(`Spend, week ending ${esc(last.end)}`, fmt.num(last.spend_total,1), `Ramp's index; ${sgn(chg(last.spend_total,p1&&p1.spend_total))} on the week, ${sgn(chg(last.spend_total,p4&&p4.spend_total))} on four weeks earlier`)
+    + kpi('Anthropic', pctS(shr(last,'anthropic','spend')), `of token spend; ${pctS(shr(last,'anthropic','volume'))} of volume`)
+    + kpi('OpenAI', pctS(shr(last,'openai','spend')), `of token spend; ${pctS(shr(last,'openai','volume'))} of volume`)
+    + kpi('Blended price', pr(last,'blend',0)!=null?'$'+pr(last,'blend',0).toFixed(2)+'/M':'—', `OpenAI & Anthropic, all tokens (OpenAI $${(pr(last,'openai',0)||0).toFixed(2)}, Anthropic $${(pr(last,'anthropic',0)||0).toFixed(2)}); volume ${sgn(chg(last.volume_total,p4&&p4.volume_total))} on four weeks`);
+  const field = RP.metric==='vol' ? 'volume' : 'spend', mi = RP.metric==='vol' ? 4 : 3;
+  if (RP.metric==='price'){
+    const series=[['blend','OpenAI & Anthropic','#111'],['anthropic','Anthropic',LABC.anthropic],['openai','OpenAI',LABC.openai]].map(([k,l,c])=>({l,c,pts:slots.map(s=>pr(W[s],k,0))}));
+    lineChart2('rpChart', slots, series, v=>'$'+v.toFixed(2));
+    $('rpLegend').innerHTML='<span class="small" style="--c:transparent">price per million tokens, all tokens (input with cache hits, and output), on each week\'s last day</span>';
+  } else if (RP.by==='lab'){
+    const tot={}; slots.forEach(s=>{ const w=W[s]; if (w) for (const [k,v] of Object.entries(w[field])) tot[k]=(tot[k]||0)+v; });
+    const top=Object.entries(tot).sort((a,b)=>b[1]-a[1]).slice(0,6).map(e=>e[0]), colour={}; top.forEach((k,i)=> colour[k]=labColour(k,i+3));
+    stackChart('rpChart', slots, s=>{ const w=W[s]; if (!w) return null; const parts=top.map(k=>({k,l:labName(k),v:w[field][k]||0,c:colour[k]})); let o=0; for (const [k,v] of Object.entries(w[field])) if (!top.includes(k)) o+=v; parts.push({k:'other',l:'Other labs',v:o,c:'#cfcec8'});
+      const T=w[field+'_total'], rows=parts.filter(p=>p.v>0).sort((a,b)=>b.v-a.v).map(p=>`<span style="color:${p.c}">&#9632;</span> ${esc(p.l)}: <b>${fmt.num(p.v,1)}</b> (${fmt.pct(p.v/T,1)})`).join('<br>');
+      return {parts, total:T, tip:`<b>Week ending ${esc(w.end)}</b> &middot; ${field==='spend'?'token spend':'token volume'}, Ramp's index: <b>${fmt.num(T,1)}</b>${pr(w,'blend',0)!=null?` &middot; blended $${pr(w,'blend',0).toFixed(2)}/M`:''}<br><br>${rows}`}; }, {abs: RP.metric!=='share', label: v=>fmt.num(v,0)});
+    $('rpLegend').innerHTML = top.map(k=>`<span style="--c:${colour[k]}">${esc(labName(k))}</span>`).join('')+`<span style="--c:#cfcec8">other labs</span><span class="small" style="--c:transparent">dashed slot = a week Ramp has not published yet</span>`;
+  } else {
+    const tot={}; slots.forEach(s=>{ const w=W[s]; if (w) for (const m of w.models) tot[m[0]]=(tot[m[0]]||{l:m[1],v:0}), tot[m[0]].v+=m[mi]; });
+    const top=Object.entries(tot).sort((a,b)=>b[1].v-a[1].v).slice(0,10), mc={}; top.forEach(([k],i)=> mc[k]=REVPAL[i%REVPAL.length]); const keys=top.map(e=>e[0]);
+    stackChart('rpChart', slots, s=>{ const w=W[s]; if (!w) return null; const parts=top.map(([k,x])=>{ const m=w.models.find(r=>r[0]===k); return {k,l:x.l,v:m?m[mi]:0,c:mc[k]}; }); const T=w[field+'_total']; parts.push({k:'other',l:'Other models',v:Math.max(0,T-parts.reduce((a,p)=>a+p.v,0)),c:'#cfcec8'});
+      const rows=parts.filter(p=>p.v>0).sort((a,b)=>b.v-a.v).map(p=>`<span style="color:${p.c}">&#9632;</span> ${esc(p.l)}: <b>${fmt.num(p.v,1)}</b> (${fmt.pct(p.v/T,1)})`).join('<br>');
+      return {parts, total:T, tip:`<b>Week ending ${esc(w.end)}</b> &middot; ${field==='spend'?'token spend':'token volume'} by model, Ramp's index: <b>${fmt.num(T,1)}</b><br><br>${rows}`}; }, {abs: RP.metric!=='share', label: v=>fmt.num(v,0)});
+    $('rpLegend').innerHTML = top.map(([k,x])=>`<span style="--c:${mc[k]}">${esc(x.l)}</span>`).join('')+`<span style="--c:#cfcec8">other models</span>`;
+  }
+  const y0=W[all.find(k=>W[k].end>=addDays(last.end,-364))]||W[all[0]];
+  $('rpNote').innerHTML = `Over the 13 weeks to ${esc(last.end)}, Ramp's spend index moved ${sgn(chg(last.spend_total, (W[all[all.length-14]]||{}).spend_total))} and its volume index ${sgn(chg(last.volume_total, (W[all[all.length-14]]||{}).volume_total))}, while the blended price fell from $${(pr(W[all[all.length-14]],'blend',0)||0).toFixed(2)} to $${(pr(last,'blend',0)||0).toFixed(2)} per million tokens; on the year (week ending ${esc(y0.end)}) spend is ${sgn(chg(last.spend_total,y0.spend_total))}. That is the pattern Ramp describes in its letters: volume keeps rising while frontier price cuts hold spend roughly flat. Spend and volume are separate indices, so their levels cannot be divided into a price; Ramp's own prices are the third series. Its token data covers businesses on Ramp's AI Spend Management, not all of Ramp's AI spend.`;
+  let t=`<tr><th class="t">Week of</th><th class="t">Week ending</th><th>Spend index</th><th>On the week</th><th>On 4 weeks</th><th>Anthropic</th><th>OpenAI</th><th>xAI</th><th>Google</th><th>Volume index</th><th>Volume on 4 weeks</th><th>Blended $/M<br><span class="small">all / input / output</span></th></tr>`;
+  for (const s of [...slots].reverse()){ const w=W[s], i=all.indexOf(s);
+    if (!w){ t+=`<tr><td class="t">${esc(s)}</td><td class="t">${esc(addDays(s,6))}</td><td colspan="10" class="small" style="color:var(--ink3);text-align:left">not published by Ramp yet</td></tr>`; continue; }
+    const a=W[all[i-1]], b=W[all[i-4]], rv=(R.revisions||{})[s];
+    t+=`<tr><td class="t">${esc(s)}</td><td class="t">${esc(w.end)}${rv?` <span class="tag est">revised ${rv}×</span>`:''}</td><td><b>${fmt.num(w.spend_total,1)}</b></td><td>${sgn(chg(w.spend_total,a&&a.spend_total))}</td><td>${sgn(chg(w.spend_total,b&&b.spend_total))}</td><td>${pctS(shr(w,'anthropic','spend'))}</td><td>${pctS(shr(w,'openai','spend'))}</td><td>${pctS(shr(w,'x-ai','spend'))}</td><td>${pctS(shr(w,'google','spend'))}</td><td>${fmt.num(w.volume_total,1)}</td><td>${sgn(chg(w.volume_total,b&&b.volume_total))}</td><td>${pr(w,'blend',0)!=null?`$${pr(w,'blend',0).toFixed(2)} / $${(pr(w,'blend',1)||0).toFixed(2)} / $${(pr(w,'blend',2)||0).toFixed(2)}`:'—'}</td></tr>`; }
   $('rpTable').innerHTML=t;
+  if (!RP.week || !W[RP.week]) RP.week=lastK;
+  $('rpWeek').innerHTML=[...all].reverse().slice(0,30).map(s=>`<option value="${esc(s)}" ${s===RP.week?'selected':''}>Week ending ${esc(W[s].end)}</option>`).join('');
+  renderRpModels();
   $('rpAnchors').innerHTML = `<tr><th class="t">Letter</th><th class="t">What Ramp reported</th><th class="t">Source</th></tr>` + (R.anchors||[]).map(x=>`<tr><td class="t">${esc(x.date)}</td><td class="t small">${esc(x.fact)}</td><td class="t small"><a href="${esc(x.url)}" target="_blank">${esc(x.url.replace('https://',''))}</a></td></tr>`).join('');
+}
+function renderRpModels(){
+  const w=INPUTS.ramp_tokens.weeks[RP.week]; if (!w) return;
+  $('rpWeekSub').innerHTML=`&mdash; spend ${fmt.num(w.spend_total,1)}, volume ${fmt.num(w.volume_total,1)} (Ramp's index); spend share &divide; volume share shows which models cost more per token than the mix`;
+  let t=`<tr><th class="t">Model</th><th class="t">Lab</th><th>Spend index</th><th>Share of spend</th><th>Volume index</th><th>Share of volume</th><th>Price vs the mix</th></tr>`;
+  const rows=w.models.map(m=>({l:m[1],mk:m[2],s:m[3],v:m[4]}));
+  for (const [mk,o] of Object.entries(w.other_models||{})) rows.push({l:`Other ${labName(mk)} models (${o[2]})`,mk,s:o[0],v:o[1]});
+  rows.sort((a,b)=>b.s-a.s);
+  for (const r of rows){ const ss=r.s/w.spend_total, vs=r.v/w.volume_total;
+    t+=`<tr><td class="t">${esc(r.l)}</td><td class="t">${esc(labName(r.mk))}</td><td>${fmt.num(r.s,2)}</td><td><b>${fmt.pct(ss,1)}</b></td><td>${fmt.num(r.v,2)}</td><td>${fmt.pct(vs,1)}</td><td>${vs>0.0005?(ss/vs).toFixed(2)+'×':'—'}</td></tr>`; }
+  $('rpModels').innerHTML=t;
 }
 
 
@@ -2040,6 +2072,9 @@ document.querySelectorAll('#segVgBy .btn').forEach(el=> el.addEventListener('cli
 document.querySelectorAll('#segVgRange .btn').forEach(el=> el.addEventListener('click', ()=>{ VG.range=el.dataset.v; renderVercel(); }));
 $('vgWeek').addEventListener('change', e=>{ VG.week=e.target.value; renderVgModels(); });
 document.querySelectorAll('#segRpMetric .btn').forEach(el=> el.addEventListener('click', ()=>{ RP.metric=el.dataset.v; renderRamp(); }));
+document.querySelectorAll('#segRpBy .btn').forEach(el=> el.addEventListener('click', ()=>{ RP.by=el.dataset.v; renderRamp(); }));
+document.querySelectorAll('#segRpRange .btn').forEach(el=> el.addEventListener('click', ()=>{ RP.range=el.dataset.v; renderRamp(); }));
+$('rpWeek').addEventListener('change', e=>{ RP.week=e.target.value; renderRpModels(); });
 renderHeader(); renderControls(); renderMethod(); renderAnchors(); renderAll(); selfCheck(); renderRevenue();
 for (const [fn,name] of [[renderVercel,'vercel'],[renderRamp,'ramp'],[()=>{renderCrossSource('vercel'); renderCrossSource('ramp');},'cross-source']]) { try { fn(); } catch (e) { console.error(name+' page failed', e); } }
 showPage(PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'compare');

@@ -1,9 +1,10 @@
 """
 Offline check of the Ramp and Vercel readers (engine/collect_ramp_tokens.py, engine/collect_vercel_gateway.py):
     python engine/tests/test_spend_sources.py
-Ramp: the 'Tokenomics' table as served on 2026-11-30 (both weeks, shares, prices, the growth sentence), and a later
-read of a week replacing the earlier one with the revision counted. Vercel: daily shares averaged into Monday weeks,
-a model missing from one metric's list kept as unpublished rather than zero. No network; nothing in data/ is touched.
+Ramp: model rows of the tokenVolumes dataset summed into weekly maker indices (maker names mapped to the dashboard's
+lab keys), models beyond the kept list summed by maker, and the week priced at its last day from tokenPrices. Vercel:
+daily shares averaged into Monday weeks, a model missing from one metric's list kept as unpublished rather than zero.
+No network; nothing in data/ is touched.
 """
 import sys
 from pathlib import Path
@@ -14,17 +15,20 @@ from engine import collect_ramp_tokens as R, collect_vercel_gateway as V
 
 
 def main():
-    cur, prev = R.parse((HERE / "samples" / "ramp_tokenomics_2026-11-30.html").read_text(encoding="utf-8"))
-    assert (cur["week_ending"], cur["compared_with"], prev["week_ending"]) == ("2026-11-15", "2026-10-18", "2026-10-18"), cur
-    assert cur["spend_share"] == {"anthropic": 58.7, "openai": 37.2, "x-ai": 2.4, "google": 1.4, "cursor": 0.1}, cur["spend_share"]
-    assert prev["volume_share"]["openai"] == 39.6 and cur["volume_share"]["typesafe"] == 0.2
-    assert cur["price_per_m"] == {"combined": 0.45, "openai": 0.38, "anthropic": 0.5} and prev["price_per_m"]["combined"] == 0.51
-    assert (cur["spend_change_pct"], cur["volume_change_pct"]) == (12.0, 27.2)
-    H = {}
-    R.merge(H, cur, "2026-11-30", "latest")
-    R.merge(H, dict(prev, week_ending="2026-11-15", spend_share={"anthropic": 58.0}), "2026-12-14", "comparison column")
-    w = H["readings"]["2026-11-15"]
-    assert w["revisions"] == 1 and w["first_read"] == "2026-11-30" and w["spend_change_pct"] == 12.0, w     # the week's own growth sentence kept
+    row = lambda wk, end, metric, key, mk, v: {"period_grain": "weekly", "period_start": wk, "period_end": end, "metric_key": metric,
+                                              "dimension_type": "model", "series_key": key, "series_label": key.upper(), "model_maker": mk, "metric_value": v}
+    vol = [row("2026-11-09", "2026-11-15", "token_spend", "opus", "anthropic", 60.0), row("2026-11-09", "2026-11-15", "token_spend", "sol", "openai", 30.0),
+           row("2026-11-09", "2026-11-15", "token_spend", "grok", "xai", 10.0), row("2026-11-09", "2026-11-15", "token_volume", "opus", "anthropic", 20.0),
+           row("2026-11-09", "2026-11-15", "token_volume", "sol", "openai", 80.0)]
+    pr = [{"usage_date": "2026-11-15", "token_type": t, "series_key": "blend", "price_per_million": v} for t, v in (("all_tokens", 0.45), ("uncached_input", 1.06), ("output", 7.2))]
+    pr += [{"usage_date": "2026-11-14", "token_type": "all_tokens", "series_key": "blend", "price_per_million": 9.9}]
+    w = R.weekly(vol, pr)["2026-11-09"]
+    assert w["end"] == "2026-11-15" and w["spend"] == {"anthropic": 60.0, "openai": 30.0, "x-ai": 10.0} and w["spend_total"] == 100.0, w
+    assert w["volume"] == {"openai": 80.0, "anthropic": 20.0} and w["price"]["blend"] == [0.45, 1.06, 7.2], w
+    assert [m[0] for m in w["models"]] == ["opus", "sol", "grok"] and w["models"][1][4] == 80.0
+    many = vol + [row("2026-11-09", "2026-11-15", "token_spend", "m%02d" % k, "google", 0.01 * (k + 1)) for k in range(40)]
+    w = R.weekly(many, pr)["2026-11-09"]            # the 30 largest by spend and the 10 largest by volume are kept; the rest summed per maker
+    assert len(w["models"]) == R.KEEP_MODELS and w["other_models"]["google"][2] == 13, (len(w["models"]), w["other_models"])
 
     rows = [{"date": "2026-11-23", "name": "a", "metric": "spend", "share_percent": 60}, {"date": "2026-11-24", "name": "a", "metric": "spend", "share_percent": 40},
             {"date": "2026-11-23", "name": "a", "metric": "tokens", "share_percent": 10}, {"date": "2026-11-24", "name": "a", "metric": "tokens", "share_percent": 20},
@@ -33,7 +37,7 @@ def main():
     assert labs["days"] == 2 and labs["partial"] and labs["shares"]["a"] == [15.0, 50.0, 0.0] and labs["shares"]["b"][0] == 0.0, labs
     models = V.weekly(rows, "2026-12-01", absent=None)["2026-11-23"]["shares"]
     assert models["b"] == [None, 50.0, None], models
-    print("spend sources OK: Ramp table (week ending 2026-11-15, $0.45/M, +12.0% spend), revisions, Vercel weekly shares")
+    print("spend sources OK: Ramp weekly maker indices, kept models, week-end prices; Vercel weekly shares")
 
 
 if __name__ == "__main__":

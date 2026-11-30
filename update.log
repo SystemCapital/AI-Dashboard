@@ -8053,3 +8053,23 @@
 2026-11-30 13:57:22  == infographic
 2026-11-30 13:57:22     infographic.html written: capex $44.8B, ROIC rent 25.5% / lab 40.1% / open 58.0% / AWS 61.6% at default dials
 2026-11-30 13:57:22  done. all steps clean
+2026-11-30 14:40:39  run: --only ramp
+2026-11-30 14:40:39  == ramp
+2026-11-30 14:40:40     ramp tokens: 97 weeks (2025-01-12 to 2026-11-15); week ending 2026-11-15 spend Anthropic 58.7%, OpenAI 37.2%; spend +12.0%, volume +27.2% on four weeks earlier; blended $0.45/M
+2026-11-30 14:40:40  done. all steps clean
+2026-11-30 14:41:52  run: --only build
+2026-11-30 14:41:52  == build
+2026-11-30 14:41:52  roic history: roic_history.csv now holds 69 daily rows (2026-09-08 to 2026-11-30)
+2026-11-30 14:41:54  roic history restated on today's assumptions: 69 rows (59 re-run from snapshots) -> roic_history_restated.csv
+2026-11-30 14:41:54  build: dashboard.html  rent $5.06/GPU-hr (ROIC 25.5%, y1 61.4%)  serve/anthropic $6.71 (ROIC 40.1%)  serve/openai $5.74 (ROIC 31.6%)  serve/open-only $8.77 (ROIC 58.0%)  serve/open-peak $12.26 (ROIC 88.3%)  serve/aws $9.19 (ROIC 61.6%)  frontier 27% of tokens; 94% of open traffic unbenchmarked
+2026-11-30 14:41:54  done. all steps clean
+2026-11-30 14:42:56  run: --only ramp
+2026-11-30 14:42:56  == ramp
+2026-11-30 14:42:57     ramp tokens: 97 weeks (2025-01-12 to 2026-11-15); week ending 2026-11-15 spend Anthropic 58.7%, OpenAI 37.2%; spend +12.0%, volume +27.2% on four weeks earlier; blended $0.45/M; 0 weeks revised by Ramp since the last read
+2026-11-30 14:42:57  done. all steps clean
+2026-11-30 14:42:57  run: --only build
+2026-11-30 14:42:57  == build
+2026-11-30 14:42:57  roic history: roic_history.csv now holds 69 daily rows (2026-09-08 to 2026-11-30)
+2026-11-30 14:42:59  roic history restated on today's assumptions: 69 rows (59 re-run from snapshots) -> roic_history_restated.csv
+2026-11-30 14:42:59  build: dashboard.html  rent $5.06/GPU-hr (ROIC 25.5%, y1 61.4%)  serve/anthropic $6.71 (ROIC 40.1%)  serve/openai $5.74 (ROIC 31.6%)  serve/open-only $8.77 (ROIC 58.0%)  serve/open-peak $12.26 (ROIC 88.3%)  serve/aws $9.19 (ROIC 61.6%)  frontier 27% of tokens; 94% of open traffic unbenchmarked
+2026-11-30 14:42:59  done. all steps clean
