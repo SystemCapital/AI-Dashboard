@@ -2622,9 +2622,47 @@
    "first_seen": "2026-12-01",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Hut 8 $7.2B AI Data Center Lease: 200 MW In-House Build",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkV5enhFaEVERXhjcU12TE5aZldEdXBhZWZIckhIUjNTSlJRTWJvRmNvLTBLa1NxYjVoVmxNNFJwc0hmeVJSQ0pkUUo3TWZmS2dHN3FtcjhpTGdoVjBUNEFoNy03QU5OQ25NV1lUWE9BOTREbUluQXhlYzNFT2hzY2VVM1BFU1ctTXF6b3VXNlhEemJ1aml3?oc=5",
+   "source": "explainx.ai",
+   "published": "2026-12-01",
+   "channel": "news",
+   "value_usd_b": 7.2,
+   "term_years": null,
+   "gpus": null,
+   "mw": 200.0,
+   "chip": null,
+   "parties": [
+    "Hut 8"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-02",
+   "status": "new",
+   "matched_contract": "Hut 8 - Fluidstack (Google backstop; River Bend, Louisiana)"
+  },
+  {
+   "title": "Hut 8 to Build 200 MW AI Data Center In-House Under 18-Year Lease",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGE2U1FJS0V0SXZheUZwS25BaVJjZzVOSTJ6cHQzc0NZVjlYcllJN3lXY1ZyQUM3cWQ1Nzh4MjRfb1o1NkY3S2xSSXNRWEJhd0xJX21mc2ZWQmJxeW5mYXRtRW83Tzc2WklTcE1WSkVoZmVDWG5WTXpkbG1xczI4cGp2V1hzNjdYN0lZMm1hdzM?oc=5",
+   "source": "Unite.AI",
+   "published": "2026-12-01",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": 18,
+   "gpus": null,
+   "mw": 200.0,
+   "chip": null,
+   "parties": [
+    "Hut 8"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-02",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-01",
+ "scanned_on": "2026-12-02",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
