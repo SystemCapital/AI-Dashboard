@@ -9,6 +9,10 @@ Steps, in order (a failing step never stops the run; the page shows what is stal
                   a classified read of every model in the weekly ranking -> data/openrouter_share.json  (network)
   2b. tokrev      what OpenRouter's traffic paid for tokens, week by week: every model's daily tokens (31-day window)
                   times its effective price, older weeks from the weekly charts -> data/token_revenue.json  (network)
+  2c. vercel      Vercel AI Gateway's daily shares of spend, tokens and requests by lab and model (open data,
+                  shares only), averaged by week -> data/vercel_gateway.json                    (network)
+  2d. ramp        Ramp AI Index's weekly token table (spend and volume shares by provider, blended price per
+                  M tokens, change on the month); each week kept as read -> data/ramp_tokens.json  (network)
   3. labprices    Anthropic and OpenAI list prices, applied on every change: OpenAI's from its own API pricing page
                   (Standard tier), Anthropic's from OpenRouter's Anthropic endpoint rows (step 1)        (network)
   4. inferencex   published Blackwell throughput curves from SemiAnalysis InferenceX's API  (network)
@@ -28,7 +32,7 @@ Steps, in order (a failing step never stops the run; the page shows what is stal
 
 Flags:
   --offline            skip the fetches; rebuild from what is on disk
-  --only STEP          run one step (openrouter | orshare | tokrev | labprices | inferencex | rentals | history | deals | build | infographic)
+  --only STEP          run one step (openrouter | orshare | tokrev | vercel | ramp | labprices | inferencex | rentals | history | deals | build | infographic)
   --status             how old is each input? changes nothing
   --schedule [--at HH:MM]   run daily via Task Scheduler (Windows) or cron (macOS/Linux), e.g. --schedule --at 11:00; --unschedule to stop
   --scheduled          what the scheduled task passes: a full run with no "Press Enter" prompt
@@ -85,6 +89,18 @@ def do_orshare():
 def do_tokrev():
     """What OpenRouter's traffic paid for tokens, week by week (engine/collect_token_revenue.py -> data/token_revenue.json)."""
     from engine import collect_token_revenue as c
+    c.refresh(ROOT, log=log)
+
+
+def do_vercel():
+    """Vercel AI Gateway's daily spend / token / request shares by lab and model (engine/collect_vercel_gateway.py -> data/vercel_gateway.json)."""
+    from engine import collect_vercel_gateway as c
+    c.refresh(ROOT, log=log)
+
+
+def do_ramp():
+    """Ramp AI Index's weekly token table: spend and volume shares, blended prices (engine/collect_ramp_tokens.py -> data/ramp_tokens.json)."""
+    from engine import collect_ramp_tokens as c
     c.refresh(ROOT, log=log)
 
 
@@ -322,7 +338,7 @@ def main(argv):
         return schedule(at, remove="--unschedule" in argv)
     only = argv[argv.index("--only") + 1] if "--only" in argv else None
     offline = "--offline" in argv
-    steps = [("openrouter", do_openrouter, True), ("orshare", do_orshare, True), ("tokrev", do_tokrev, True), ("labprices", do_labprices, True), ("inferencex", do_inferencex, True), ("rentals", do_rentals, True), ("history", do_history, True), ("deals", do_deals, True), ("build", do_build, False), ("infographic", do_infographic, False)]
+    steps = [("openrouter", do_openrouter, True), ("orshare", do_orshare, True), ("tokrev", do_tokrev, True), ("vercel", do_vercel, True), ("ramp", do_ramp, True), ("labprices", do_labprices, True), ("inferencex", do_inferencex, True), ("rentals", do_rentals, True), ("history", do_history, True), ("deals", do_deals, True), ("build", do_build, False), ("infographic", do_infographic, False)]
     results = {}
     log("run: %s" % (" ".join(argv) or "full"))
     for name, fn, needs_net in steps:
