@@ -2679,9 +2679,45 @@
    "first_seen": "2026-12-03",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity \u2013 report",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNDdPNkRoNUhLVzdyc2xaaXlHTFJURkRsZ0RKNkhjdXVrOUwwX21VTGNNZHBlNEV1SDluX1VMODlYUXNqUm9rX01JcXZUamZEQ1BZVVJmUlFieWkxZ0p6aEhSekkwNnBkZEY0OWdJVUhRem5NWGsxMTlJZEFEaW5LeEZ0NU9lWDBxUVBxY2JsTTJmTkowQ1B0MmNHeU45bEVjWE1EZnJSQms1YTJ2Njl1NEN3SF9EOWJZTHBpWEdfWXZKRklmZUZKVHhrSGRTRG02c01nOFdHaF9LWkE?oc=5",
+   "source": "Data Center Dynamics",
+   "published": "2026-12-03",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": null,
+   "gpus": null,
+   "mw": 375.0,
+   "chip": "TPU",
+   "parties": [
+    "Meta"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-04",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "MEEZA Signs $122 Million Data Centre Lease With Global Hyperscaler",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWhybl82cV9zbEhPUDdNaWJZNjc5dHlRNTZER3lhUC1RNlY5dmxxZGJ2WGtZTmFoS2hOQjhWb2lXcFVmcGp2T01IeTZLc21tUS1fRjU0cTRUWWlDenVSNlp1bzg5Z0F1ZDRTR3dqUGhRaTlZTTY1MGhXOUtvaldwNm12U0owWXVPVlFqc2lZd0VXUnFXTjZZTk1LTE1GZW1xLW9CY1ZtLVFuS3FIQ3k5bWxPbGZYY2tUVWJV?oc=5",
+   "source": "SaudiGulf Projects",
+   "published": "2026-12-03",
+   "channel": "news",
+   "value_usd_b": 0.122,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-04",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-03",
+ "scanned_on": "2026-12-04",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
