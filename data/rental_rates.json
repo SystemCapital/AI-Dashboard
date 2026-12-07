@@ -34,7 +34,7 @@
    "price_hr": 55.08,
    "per_gpu_hr": 13.77,
    "url": "https://www.coreweave.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Inference single-GPU column also $10.50. Reserved capacity 'up to 60% off'.",
    "refresh": {
     "kind": "html",
@@ -55,7 +55,7 @@
    "price_hr": null,
    "per_gpu_hr": null,
    "url": "https://www.coreweave.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "CoreWeave publishes no GB300 price ('Contact sales'); the row is read every day so a published price shows up the day it appears.",
    "refresh": {
     "kind": "html",
@@ -77,7 +77,7 @@
    "price_hr": 115.04,
    "per_gpu_hr": 14.38,
    "url": "https://www.coreweave.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Spot $34.11 = $4.26/GPU-hr.",
    "refresh": {
     "kind": "html",
@@ -98,7 +98,7 @@
    "price_hr": 64.56,
    "per_gpu_hr": 8.07,
    "url": "https://www.coreweave.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Context only.",
    "refresh": {
     "kind": "html",
@@ -119,7 +119,7 @@
    "price_hr": 43.2,
    "per_gpu_hr": 5.4,
    "url": "https://www.coreweave.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Interruptible spot capacity; on-demand B300 is 'contact sales'.",
    "refresh": {
     "kind": "html",
@@ -141,7 +141,7 @@
    "price_hr": 40.08,
    "per_gpu_hr": 5.01,
    "url": "https://www.coreweave.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Interruptible spot capacity.",
    "refresh": {
     "kind": "html",
@@ -163,7 +163,7 @@
    "price_hr": 761.904,
    "per_gpu_hr": 10.582,
    "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Capacity Blocks only (no on-demand). US East (Dallas) Local Zone. Unchanged by AWS's 1 Jul and 7 Oct repricings.",
    "refresh": {
     "kind": "html",
@@ -182,7 +182,7 @@
    "price_hr": 113.666,
    "per_gpu_hr": 14.2082,
    "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "US regions (first row of AWS's table). Repriced to $12.355 on 1 Jul 2026 and to $14.208 on 7 Oct 2026 (AWS's own notice on the page). On-demand via price API: $113.93 = $14.24/GPU-hr (unchanged).",
    "refresh": {
     "kind": "html",
@@ -206,7 +206,7 @@
    "price_hr": 129.168,
    "per_gpu_hr": 16.146,
    "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "US regions (first row of AWS's table). Repriced to $14.04 on 1 Jul 2026 and to $16.146 on 7 Oct 2026 (AWS's own notice on the page); AWS says the next update is scheduled for January 2027.",
    "refresh": {
     "kind": "html",
@@ -230,7 +230,7 @@
    "price_hr": 108.16,
    "per_gpu_hr": 27.04,
    "url": "https://prices.azure.com/api/retail/prices?$filter=armSkuName%20eq%20%27Standard_ND128isr_NDR_GB200_v6%27%20and%20priceType%20eq%20%27Consumption%27",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Azure Retail Prices API, East US, Linux consumption. Hyperscaler list price, well above neocloud rates.",
    "refresh": {
     "kind": "azure",
@@ -250,7 +250,7 @@
    "price_hr": 84.8,
    "per_gpu_hr": 10.6,
    "url": "https://prices.azure.com/api/retail/prices?$filter=armSkuName%20eq%20%27Standard_ND96isr_H200_v5%27",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Context only.",
    "refresh": {
     "kind": "azure",
@@ -270,7 +270,7 @@
    "price_hr": 72.0,
    "per_gpu_hr": 18.0,
    "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?partNumber=B112140&currencyCode=USD",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Oracle public price-list API, metric 'GPU Per Hour'. The oracle.com HTML price list shows blank cells.",
    "refresh": {
     "kind": "oracle",
@@ -288,7 +288,7 @@
    "price_hr": 64.0,
    "per_gpu_hr": 16.0,
    "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?partNumber=B110979&currencyCode=USD",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "",
    "refresh": {
     "kind": "oracle",
@@ -306,7 +306,7 @@
    "price_hr": 120.0,
    "per_gpu_hr": 15.0,
    "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?partNumber=B112237&currencyCode=USD",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "",
    "refresh": {
     "kind": "oracle",
@@ -324,7 +324,7 @@
    "price_hr": 112.0,
    "per_gpu_hr": 14.0,
    "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?partNumber=B110978&currencyCode=USD",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "",
    "refresh": {
     "kind": "oracle",
@@ -342,7 +342,7 @@
    "price_hr": 9.5,
    "per_gpu_hr": 9.5,
    "url": "https://nebius.com/prices",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Nebius's table carries an 'On-demand, GPU-hour' column and, from 2026-09-23, a 'GPU-hour (Effective October 1, 2026)' column. The collector takes the dated column once its date has passed (before that it records it as announced). $7.85 until 30 Sep 2026, $9.50 from 1 Oct 2026; readings of 1-12 Oct taken from the old column were corrected on 12 Oct. GB200/GB300 NVL72: contact us. From 2026-10-21 the table puts a 'Preemptible, GPU-hour' column quoting only a floor ('from $0.99') before the on-demand column and the dated column is gone; the row skips 'from' figures (skip_floor).",
    "refresh": {
     "kind": "html",
@@ -366,7 +366,7 @@
    "price_hr": 8.5,
    "per_gpu_hr": 8.5,
    "url": "https://nebius.com/prices",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Nebius's table carries an 'On-demand, GPU-hour' column and, from 2026-09-23, a 'GPU-hour (Effective October 1, 2026)' column. The collector takes the dated column once its date has passed (before that it records it as announced). $7.15 until 30 Sep 2026, $8.50 from 1 Oct 2026; readings of 1-12 Oct taken from the old column were corrected on 12 Oct. GB200/GB300 NVL72: contact us. From 2026-10-21 the table puts a 'Preemptible, GPU-hour' column quoting only a floor ('from $0.99') before the on-demand column and the dated column is gone; the row skips 'from' figures (skip_floor).",
    "refresh": {
     "kind": "html",
@@ -424,7 +424,7 @@
    "price_hr": 7.79,
    "per_gpu_hr": 7.79,
    "url": "https://lambda.ai/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "1-Click Cluster reserved: $9.86 (16 GPUs) to $8.87 (256+).",
    "refresh": {
     "kind": "html",
@@ -444,7 +444,7 @@
    "price_hr": 8.87,
    "per_gpu_hr": 8.87,
    "url": "https://lambda.ai/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "16 GPUs $9.86, 64 GPUs $9.36, 256+ GPUs $8.87; 1 year+: talk to sales. First read 2026-10-12.",
    "refresh": {
     "kind": "html",
@@ -461,10 +461,10 @@
    "tier": "on-demand",
    "instance": "GB300 SXM6 288GB 1x",
    "gpus": 1,
-   "price_hr": 15.77,
-   "per_gpu_hr": 15.77,
+   "price_hr": 15.93,
+   "per_gpu_hr": 15.93,
    "url": "https://verda.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Single-GPU instance, not an NVL72 rack. Spot $4.31.",
    "refresh": {
     "kind": "html",
@@ -475,7 +475,7 @@
    },
    "hyperscaler": false,
    "pricing": "dynamic",
-   "logged_value": 14.41
+   "logged_value": 15.93
   },
   {
    "vendor": "Verda (ex-DataCrunch)",
@@ -483,10 +483,10 @@
    "tier": "on-demand",
    "instance": "B300 SXM6 1x",
    "gpus": 1,
-   "price_hr": 13.71,
-   "per_gpu_hr": 13.71,
+   "price_hr": 13.85,
+   "per_gpu_hr": 13.85,
    "url": "https://verda.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Spot $3.75.",
    "refresh": {
     "kind": "html",
@@ -497,7 +497,7 @@
    },
    "hyperscaler": false,
    "pricing": "dynamic",
-   "logged_value": 12.53
+   "logged_value": 13.85
   },
   {
    "vendor": "Verda (ex-DataCrunch)",
@@ -508,7 +508,7 @@
    "price_hr": 10.44,
    "per_gpu_hr": 10.44,
    "url": "https://verda.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Spot $3.06.",
    "refresh": {
     "kind": "html",
@@ -527,10 +527,10 @@
    "tier": "spot",
    "instance": "GB300 SXM6 288GB 1x spot",
    "gpus": 1,
-   "price_hr": 7.883,
-   "per_gpu_hr": 7.883,
+   "price_hr": 7.964,
+   "per_gpu_hr": 7.964,
    "url": "https://verda.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Spot price of the single-GPU instance (not an NVL72 rack).",
    "refresh": {
     "kind": "html",
@@ -541,7 +541,7 @@
    },
    "hyperscaler": false,
    "pricing": "dynamic",
-   "logged_value": 7.205
+   "logged_value": 7.964
   },
   {
    "vendor": "Verda (ex-DataCrunch)",
@@ -549,10 +549,10 @@
    "tier": "spot",
    "instance": "B300 SXM6 1x spot",
    "gpus": 1,
-   "price_hr": 6.855,
-   "per_gpu_hr": 6.855,
+   "price_hr": 6.925,
+   "per_gpu_hr": 6.925,
    "url": "https://verda.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Spot price.",
    "refresh": {
     "kind": "html",
@@ -563,7 +563,7 @@
    },
    "hyperscaler": false,
    "pricing": "dynamic",
-   "logged_value": 6.265
+   "logged_value": 6.925
   },
   {
    "vendor": "Verda (ex-DataCrunch)",
@@ -574,7 +574,7 @@
    "price_hr": 5.22,
    "per_gpu_hr": 5.22,
    "url": "https://verda.com/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Spot price.",
    "refresh": {
     "kind": "html",
@@ -596,7 +596,7 @@
    "price_hr": 9.29,
    "per_gpu_hr": 9.29,
    "url": "https://www.together.ai/gpu-clusters",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Reserved from $6.79. GB200/GB300 NVL72: contact us.",
    "refresh": {
     "kind": "html",
@@ -618,7 +618,7 @@
    "price_hr": 11.49,
    "per_gpu_hr": 11.49,
    "url": "https://www.together.ai/gpu-clusters",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Reserved: contact us. First read 2026-10-12 (the row was added that day).",
    "refresh": {
     "kind": "html",
@@ -640,7 +640,7 @@
    "price_hr": 5.99,
    "per_gpu_hr": 5.99,
    "url": "https://www.hyperbolic.ai/marketplace",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Marketplace 'starting from' rate; the vendor refreshes it weekly from its suppliers' best rates.",
    "refresh": {
     "kind": "html",
@@ -661,7 +661,7 @@
    "price_hr": 68.0,
    "per_gpu_hr": 8.5,
    "url": "https://www.vultr.com/pricing/",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "From Vultr's public plan API (api.vultr.com/v2/plans-metal), hourly price of the 8-GPU bare-metal plan. First read 2026-10-12.",
    "refresh": {
     "kind": "vultr",
@@ -693,10 +693,10 @@
    "tier": "spot",
    "instance": "p6-b300.48xlarge EC2 Spot, us-east-1 (Linux)",
    "gpus": 8,
-   "price_hr": 56.0289,
-   "per_gpu_hr": 7.0036,
+   "price_hr": 54.2089,
+   "per_gpu_hr": 6.7761,
    "url": "https://aws.amazon.com/ec2/spot/pricing/",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "AWS's published EC2 Spot price (public feed behind the Spot pricing page); interruptible capacity. Hyperscaler spot row in the near-term median.",
    "refresh": {
     "kind": "aws_spot",
@@ -706,7 +706,7 @@
    },
    "hyperscaler": true,
    "pricing": "dynamic",
-   "logged_value": 7.6452
+   "logged_value": 6.7761
   },
   {
    "vendor": "AWS",
@@ -714,10 +714,10 @@
    "tier": "spot",
    "instance": "p6-b200.48xlarge EC2 Spot, us-east-1 (Linux)",
    "gpus": 8,
-   "price_hr": 75.7239,
-   "per_gpu_hr": 9.4655,
+   "price_hr": 75.7108,
+   "per_gpu_hr": 9.4639,
    "url": "https://aws.amazon.com/ec2/spot/pricing/",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "AWS's published EC2 Spot price; interruptible capacity. B200, so a market-history series only (the near-term median is GB300/B300).",
    "refresh": {
     "kind": "aws_spot",
@@ -738,7 +738,7 @@
    "price_hr": 43.5968,
    "per_gpu_hr": 5.4496,
    "url": "https://cloud.google.com/spot-vms/pricing",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Google's published Spot VM price for the A4 (8x B200) machine type, the page's default region; Spot prices change at most once a day. No A4X (GB200) or B300 Spot price is published. B200, so a market-history series only.",
    "refresh": {
     "kind": "html",
@@ -759,7 +759,7 @@
    "price_hr": 108.16,
    "per_gpu_hr": 27.04,
    "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Azure Retail Prices API, Spot meter. On 2026-09-14 the spot price equalled pay-as-you-go in every region (no discount: the SKU is capacity-constrained). GB200, so a reference row only.",
    "refresh": {
     "kind": "azure",
@@ -781,7 +781,7 @@
    "price_hr": 7.65,
    "per_gpu_hr": 7.65,
    "url": "https://www.silicondata.com/products/silicon-index/b200",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Daily index of observed B200 rental rates (Bloomberg ticker SDB200RT), weighted across ~80% of the rental market; no GB200/GB300/B300 index exists. Shown as the market reference line on the page.",
    "refresh": {
     "kind": "silicon",
@@ -789,7 +789,7 @@
     "tab": "neo-cloud"
    },
    "hyperscaler": false,
-   "as_of": "2026-12-06",
+   "as_of": "2026-12-07",
    "pricing": "index"
   },
   {
@@ -798,10 +798,10 @@
    "tier": "index",
    "instance": "SDH100RT H100 Rental Price Index",
    "gpus": 1,
-   "price_hr": 3.19,
-   "per_gpu_hr": 3.19,
+   "price_hr": 3.18,
+   "per_gpu_hr": 3.18,
    "url": "https://www.silicondata.com/products/silicon-index/h100",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Context only.",
    "refresh": {
     "kind": "silicon",
@@ -809,7 +809,7 @@
     "tab": "neo-cloud"
    },
    "hyperscaler": false,
-   "as_of": "2026-12-06",
+   "as_of": "2026-12-07",
    "pricing": "index"
   },
   {
@@ -818,11 +818,11 @@
    "tier": "index",
    "instance": "H200 Rental Price Index (no Bloomberg ticker yet)",
    "gpus": 1,
-   "price_hr": 3.75,
-   "per_gpu_hr": 3.75,
+   "price_hr": 3.66,
+   "per_gpu_hr": 3.66,
    "url": "https://www.silicondata.com/products/silicon-index/h200",
-   "read_on": "2026-12-07",
-   "as_of": "2026-12-06",
+   "read_on": "2026-12-08",
+   "as_of": "2026-12-07",
    "note": "Context only (Hopper).",
    "refresh": {
     "kind": "silicon",
@@ -838,11 +838,11 @@
    "tier": "index",
    "instance": "Ornn Compute Price Index (OCPI) B200",
    "gpus": 1,
-   "price_hr": 8.63,
-   "per_gpu_hr": 8.63,
+   "price_hr": 8.6,
+   "per_gpu_hr": 8.6,
    "url": "https://data.ornn.com/preview",
-   "read_on": "2026-12-07",
-   "as_of": "2026-12-05",
+   "read_on": "2026-12-08",
+   "as_of": "2026-12-06",
    "note": "Blackwell reference (transacted rates, volume-weighted, Bloomberg-listed); no GB200/GB300/B300 index exists.",
    "refresh": {
     "kind": "ornn",
@@ -857,11 +857,11 @@
    "tier": "index",
    "instance": "Ornn Compute Price Index (OCPI) H100 SXM",
    "gpus": 1,
-   "price_hr": 2.84,
-   "per_gpu_hr": 2.84,
+   "price_hr": 2.85,
+   "per_gpu_hr": 2.85,
    "url": "https://data.ornn.com/preview",
-   "read_on": "2026-12-07",
-   "as_of": "2026-12-05",
+   "read_on": "2026-12-08",
+   "as_of": "2026-12-06",
    "note": "Context only (Hopper).",
    "refresh": {
     "kind": "ornn",
@@ -876,11 +876,11 @@
    "tier": "index",
    "instance": "Ornn Compute Price Index (OCPI) H200",
    "gpus": 1,
-   "price_hr": 5.97,
-   "per_gpu_hr": 5.97,
+   "price_hr": 5.92,
+   "per_gpu_hr": 5.92,
    "url": "https://data.ornn.com/preview",
-   "read_on": "2026-12-07",
-   "as_of": "2026-12-05",
+   "read_on": "2026-12-08",
+   "as_of": "2026-12-06",
    "note": "Context only (Hopper).",
    "refresh": {
     "kind": "ornn",
@@ -895,10 +895,10 @@
    "tier": "index",
    "instance": "B300 on-demand, median across providers (weekly)",
    "gpus": 1,
-   "price_hr": 9.95,
-   "per_gpu_hr": 9.95,
+   "price_hr": 9.5,
+   "per_gpu_hr": 9.5,
    "url": "https://getdeploying.com/gpus/nvidia-b300",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Aggregator reference (CC-BY-4.0, GetDeploying): each provider's median price, then the median across providers, by week. Not a provider rate, so in no basis.",
    "refresh": {
     "kind": "getdeploying",
@@ -907,7 +907,7 @@
    },
    "hyperscaler": false,
    "pricing": "index",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-07",
    "providers": 23
   },
   {
@@ -916,10 +916,10 @@
    "tier": "index",
    "instance": "B300 spot, median across providers (weekly)",
    "gpus": 1,
-   "price_hr": 6.4725,
-   "per_gpu_hr": 6.4725,
+   "price_hr": 6.2625,
+   "per_gpu_hr": 6.2625,
    "url": "https://getdeploying.com/gpus/nvidia-b300",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Aggregator reference (CC-BY-4.0, GetDeploying): each provider's median price, then the median across providers, by week. Not a provider rate, so in no basis.",
    "refresh": {
     "kind": "getdeploying",
@@ -928,7 +928,7 @@
    },
    "hyperscaler": false,
    "pricing": "index",
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-07",
    "providers": 8
   },
   {
@@ -937,10 +937,10 @@
    "tier": "index",
    "instance": "B200 on-demand, median across providers (weekly)",
    "gpus": 1,
-   "price_hr": 8.3316,
-   "per_gpu_hr": 8.3316,
+   "price_hr": 8.5,
+   "per_gpu_hr": 8.5,
    "url": "https://getdeploying.com/gpus/nvidia-b200",
-   "read_on": "2026-12-07",
+   "read_on": "2026-12-08",
    "note": "Aggregator reference (CC-BY-4.0, GetDeploying): each provider's median price, then the median across providers, by week. Not a provider rate, so in no basis.",
    "refresh": {
     "kind": "getdeploying",
@@ -949,8 +949,8 @@
    },
    "hyperscaler": false,
    "pricing": "index",
-   "as_of": "2026-11-30",
-   "providers": 30
+   "as_of": "2026-12-07",
+   "providers": 29
   }
  ],
  "contracts": [
@@ -3439,7 +3439,7 @@
    "read_on": "2026-09-09"
   }
  ],
- "refreshed_at": "2026-12-07T08:55:37",
+ "refreshed_at": "2026-12-08T08:55:46",
  "price_actions": [
   {
    "date": "2026-01-04",
@@ -4628,6 +4628,86 @@
    "pricing": "dynamic",
    "url": "https://aws.amazon.com/ec2/spot/pricing/",
    "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "key": "verda_ex_datacrunch_gb300_on_demand",
+   "vendor": "Verda (ex-DataCrunch)",
+   "chip": "GB300",
+   "tier": "on-demand",
+   "instance": "GB300 SXM6 288GB 1x",
+   "old": 14.41,
+   "new": 15.93,
+   "pct": 0.1055,
+   "prev_read": "2026-12-07",
+   "kind": "observed",
+   "pricing": "dynamic",
+   "url": "https://verda.com/pricing",
+   "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "key": "verda_ex_datacrunch_b300_on_demand",
+   "vendor": "Verda (ex-DataCrunch)",
+   "chip": "B300",
+   "tier": "on-demand",
+   "instance": "B300 SXM6 1x",
+   "old": 12.53,
+   "new": 13.85,
+   "pct": 0.1053,
+   "prev_read": "2026-12-07",
+   "kind": "observed",
+   "pricing": "dynamic",
+   "url": "https://verda.com/pricing",
+   "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "key": "verda_ex_datacrunch_gb300_spot",
+   "vendor": "Verda (ex-DataCrunch)",
+   "chip": "GB300",
+   "tier": "spot",
+   "instance": "GB300 SXM6 288GB 1x spot",
+   "old": 7.205,
+   "new": 7.964,
+   "pct": 0.1053,
+   "prev_read": "2026-12-07",
+   "kind": "observed",
+   "pricing": "dynamic",
+   "url": "https://verda.com/pricing",
+   "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "key": "verda_ex_datacrunch_b300_spot",
+   "vendor": "Verda (ex-DataCrunch)",
+   "chip": "B300",
+   "tier": "spot",
+   "instance": "B300 SXM6 1x spot",
+   "old": 6.265,
+   "new": 6.925,
+   "pct": 0.1053,
+   "prev_read": "2026-12-07",
+   "kind": "observed",
+   "pricing": "dynamic",
+   "url": "https://verda.com/pricing",
+   "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "key": "aws_b300_spot",
+   "vendor": "AWS",
+   "chip": "B300",
+   "tier": "spot",
+   "instance": "p6-b300.48xlarge EC2 Spot, us-east-1 (Linux)",
+   "old": 7.6452,
+   "new": 6.7761,
+   "pct": -0.1137,
+   "prev_read": "2026-12-07",
+   "kind": "observed",
+   "pricing": "dynamic",
+   "url": "https://aws.amazon.com/ec2/spot/pricing/",
+   "note": ""
   }
  ],
  "notices": [
@@ -4658,55 +4738,10 @@
    "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
    "text": "The current prices are scheduled to be updated next in January, 2027",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   }
  ],
  "price_news": [
-  {
-   "title": "CoreWeave Can Raise Prices Twice in Three Months. Can It Afford to Keep Building?",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV0p3Yk5rOWZQMkFMeXRZSWw4V3o4ZmVWNG5GVFgzWExld2pVenVXTnpVZURTTDZoS2ZLODR4cUNCXzJ3blJndjhzbkdmaUlkTnRiZmxMSzA5a29UVzdqc1F4NnJoUEtac3MxbUtFSnNuS3hyRWFCN3Jma2dxUHA1ZHF2TVY1TzdtaWV6Q3UyRW5tRXJ1dnZhdmY3c0xCYmRkMnRHWjk3aS1ib0Zv?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-10-08",
-   "providers": [
-    "CoreWeave"
-   ],
-   "first_seen": "2026-10-12",
-   "status": "unverified"
-  },
-  {
-   "title": "Amazon Stocks Drop as AWS Raises Reserved GPU Prices",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSl9uRFV6ZDNuUGNLWlVpc0VFV3UtNjhoQnVENm5mTW11U05GMk1UWVVsN3dLUlh3YXZyTTYwZGRlZlA5ZEVnM2NJVUNpYURQa2l5enRUT2FXYm01ZG1wZ1hWOUotMlVEeHRsb2k3NFBvMlcxRTUtLWJFbkpsaks0T1BVOHFwSzY0VUJpVFJSU19GQVVuekE?oc=5",
-   "source": "GuruFocus",
-   "published": "2026-10-08",
-   "providers": [
-    "AWS",
-    "Amazon"
-   ],
-   "first_seen": "2026-10-13",
-   "status": "unverified"
-  },
-  {
-   "title": "CoreWeave Can Raise Prices Twice in Three Months. Can It Afford to Keep Building?",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVi1zTkdaZXp2UVh0SVU5YWpKVlFQWVFUM2YzOXBQUjNmZjRlZHJkWWpUSUQ3YWVMY2lLZmtZMjJucHF1VDZYVW55dm5icGtmemZOLUVSWDZrRnM1OFdORHM3bWRwb3ZzV3Y4X2VaVzA0UFNXWDR3Mkp4elN1cHZlaDBIOWZpN0lkRVZz?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-10-08",
-   "providers": [
-    "CoreWeave"
-   ],
-   "first_seen": "2026-10-14",
-   "status": "unverified"
-  },
-  {
-   "title": "CoreWeave Can Raise Prices Twice in Three Months. Can It Afford to Keep Building?",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDhWa1oyMDlQTWxWRzEwcVlKN1dGSnVzeC1FVGxrZ2RHZHhrU0FKRXVDSnlvWnVHZ2dvR09vYlVNcE5XeGdOalRlMzNqaXJ5a296QmNrc2hRSUoySlUwWEQwS04yOWg5X0xCSy1SSWs0RXFNUnhaeDlLWVhyQmlJYWFwS0RMNVpSWTJ3UUtUa1lkcW1EZ3MyaHZDeTFCTkxxN21jSllodFZheGVBeVdHR1JfLW1PcjJFdEE0WVAzekTSAcgBQVVfeXFMTmZOV2hRX1R2SnY5UGU0Rk5ld080V2VpYmtkN0JZWTVQMkZNZUNKSkRMOHFtMDZ0RkI4YUNQZ3NyQWlqcXJHbTd6QVZ1R29adVduMFh2LWx6eXJCOWdQd3hLVnNvQlQzaU56VTRmTFVxWnNidTM0dlpMSlF3UnY3Mklac25DdlNNSVQ0bnc2UVFQQzR0ZWJLMXNNMllYZDRhYWxsNjVUa1NZSlhmQTVXWGZsSlUwNVRTb1I4TVFXYTJLN3ltYUhsWXo?oc=5",
-   "source": "Insider Monkey",
-   "published": "2026-10-08",
-   "providers": [
-    "CoreWeave"
-   ],
-   "first_seen": "2026-10-15",
-   "status": "unverified"
-  },
   {
    "title": "Nebius raises GPU prices as Nebius stock trades at EUR 167.32",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaENFM1czSzREb2hPZ2FTSlpiNHQ0Rzc4NkotWEdCR1VuTG5IWEExVGhtWVVOTEhRT0NxRFU3UHpuTWlaUDlSUEhVUXdhdDFhTDR3M1ZrazEzM2Z0N184RDNGMGFJTDg4d2VVTndJZ1Ftdnp3dXdLaENmV25oR0ZDRWhVamtlYmZIQ3lhVElRUktxYnF4ZVhfbnBFVm5EZ1dsNUZ2dEFpbThlME12c2R3T1Z2MTBCdktybElkanBOb0o0Zw?oc=5",
@@ -4738,18 +4773,6 @@
     "CoreWeave"
    ],
    "first_seen": "2026-10-22",
-   "status": "unverified"
-  },
-  {
-   "title": "Amazon Stocks Drop as AWS Raises Reserved GPU Prices",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFdjZUNaLVYtT3JUSFU4OE5UZmdBdEVjM05xamVnZ0NDcDh6U2dKekpqbHdmSTRWeEtpWWR0czhTaW93LWZPV0xqSzZYaGItQ3Y1ZWFiVjZLNkdhZUJfd25wR2hlU2N2bm5ZdGw2WjdQaERJTGJOT1lzYVZwMVdiV2hEaEdYYTJvRTVzdmJCRFNKX1pWNVhKVDdR?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-10-08",
-   "providers": [
-    "AWS",
-    "Amazon"
-   ],
-   "first_seen": "2026-10-28",
    "status": "unverified"
   },
   {
