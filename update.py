@@ -7,12 +7,13 @@ Steps, in order (a failing step never stops the run; the page shows what is stal
                   speed / cache-hit / activity stats                                     (network)
   2. orshare      OpenRouter's closed- vs open-weight share of tokens: the weekly Top Models chart (53 weeks) and
                   a classified read of every model in the weekly ranking -> data/openrouter_share.json  (network)
-  2b. tokrev      what OpenRouter's traffic paid for tokens, week by week: every model's daily tokens (31-day window)
-                  times its effective price, older weeks from the weekly charts -> data/token_revenue.json  (network)
+  2b. tokrev      what OpenRouter's traffic paid for tokens, week by week: every model's weekly tokens (the saved
+                  weekly rankings, else the 31-day per-model activity) times its effective price; weeks before
+                  21 Sep 2026 estimated from the weekly charts -> data/token_revenue.json        (network)
   2c. vercel      Vercel AI Gateway's daily shares of spend, tokens and requests by lab and model (open data,
                   shares only), averaged by week -> data/vercel_gateway.json                    (network)
-  2d. ramp        Ramp AI Index's weekly token table (spend and volume shares by provider, blended price per
-                  M tokens, change on the month); each week kept as read -> data/ramp_tokens.json  (network)
+  2d. ramp        Ramp AI Index's token datasets: weekly spend and volume per model since Jan 2025 (an index,
+                  no dollars) and daily prices per M tokens; whole history re-read -> data/ramp_tokens.json  (network)
   3. labprices    Anthropic and OpenAI list prices, applied on every change: OpenAI's from its own API pricing page
                   (Standard tier), Anthropic's from OpenRouter's Anthropic endpoint rows (step 1)        (network)
   4. inferencex   published Blackwell throughput curves from SemiAnalysis InferenceX's API  (network)
