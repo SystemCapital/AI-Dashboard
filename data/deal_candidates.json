@@ -1,164 +1,6 @@
 {
  "candidates": [
   {
-   "title": "Crusoe signs $13 billion AI cloud deal with market maker Jane Street: Bloomberg",
-   "link": "https://news.google.com/rss/articles/A02?oc=5",
-   "source": "blockspace.media",
-   "published": "2026-09-04",
-   "channel": "news",
-   "value_usd_b": 13.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Crusoe",
-    "Jane Street"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-09",
-   "status": "new",
-   "matched_contract": "Crusoe - Jane Street"
-  },
-  {
-   "title": "Anthropic\u2019s $35B Deal Puts Nvidia at the Center of Everything",
-   "link": "https://news.google.com/rss/articles/A03?oc=5",
-   "source": "Gadget Review",
-   "published": "2026-09-02",
-   "channel": "news",
-   "value_usd_b": 35.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Anthropic",
-    "Nvidia"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-09",
-   "status": "new",
-   "matched_contract": "Microsoft Azure / NVIDIA - Anthropic"
-  },
-  {
-   "title": "After CoreWeave, Another Public Company Signed a 32 Billion US Dollar Contract With Neo Cloud in Just Six Months.",
-   "link": "https://news.google.com/rss/articles/A09?oc=5",
-   "source": "Moomoo",
-   "published": "2026-09-02",
-   "channel": "news",
-   "value_usd_b": 32.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "CoreWeave"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-09",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Nscale, Figure ink US$3.5 billion AI compute deal with NVIDIA GPUs",
-   "link": "https://news.google.com/rss/articles/A11?oc=5",
-   "source": "ET Datacenters",
-   "published": "2026-09-08",
-   "channel": "news",
-   "value_usd_b": 3.5,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Nscale",
-    "NVIDIA",
-    "Figure"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-09",
-   "status": "new",
-   "matched_contract": "Nscale - Figure (Barstow, Texas)"
-  },
-  {
-   "title": "Firmus Signs OpenAI as Anchor for 900MW AI Compute Capacity",
-   "link": "https://news.google.com/rss/articles/A17?oc=5",
-   "source": "ET Datacenters",
-   "published": "2026-09-09",
-   "channel": "news",
-   "value_usd_b": null,
-   "term_years": null,
-   "gpus": null,
-   "mw": 900.0,
-   "chip": null,
-   "parties": [
-    "Firmus",
-    "OpenAI"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-09",
-   "status": "new",
-   "matched_contract": "Firmus - OpenAI (Malaysia)"
-  },
-  {
-   "title": "Nscale Commits Up to $6 Billion in GPU Deal as It Becomes Figure\u2019s Preferred AI Cloud Partner",
-   "link": "https://news.google.com/rss/articles/A20?oc=5",
-   "source": "TipRanks",
-   "published": "2026-09-03",
-   "channel": "news",
-   "value_usd_b": 6.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Nscale",
-    "Figure"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-09",
-   "status": "new",
-   "matched_contract": "Nscale - Figure (Barstow, Texas)"
-  },
-  {
-   "title": "SharonAI Holdings Inc.: Sharon AI Selects Rafay Systems to Support AI Infrastructure Orchestration Platform at Scale",
-   "link": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226041450/ex99-1.htm",
-   "source": "SEC EDGAR 8-K",
-   "published": "2026-09-04",
-   "channel": "edgar",
-   "value_usd_b": null,
-   "term_years": 5,
-   "gpus": 150000,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Sharon AI"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-09",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Corvex, Inc.: Corvex Announces Significant Data Center Expansion; Increasing Current Capacity 5x with Contracted Path to 13x",
-   "link": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026096776/ea030434301ex99-1.htm",
-   "source": "SEC EDGAR 8-K item 1.01 (material definitive agreement)",
-   "published": "2026-09-02",
-   "channel": "edgar",
-   "value_usd_b": 0.033,
-   "term_years": null,
-   "gpus": 3000,
-   "mw": 1.5,
-   "chip": null,
-   "parties": [
-    "Corvex"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-09",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
    "title": "Anthropic is the $13.7 billion GPU customer in Trump-linked RUM Group's deal: report",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLaXFzdDdRQVhZdVNTR3RJUWpTblhXZ3o3QlNLeFR5M2JjY0JURnk5dW9BNWZTS0JuSjdmSGxjQ0ttVG04Z29WOEU3NDJkTmZyUmZwT05qaVhtZjV3M3FtN0JTTlZqNm5KZk1BTjVFMjcwWFZUT3dJWTUwaVk?oc=5",
    "source": "techi.com",
@@ -2734,9 +2576,66 @@
    "first_seen": "2026-12-06",
    "status": "new",
    "matched_contract": "SpaceX/xAI - Anthropic (Colossus 1, Memphis)"
+  },
+  {
+   "title": "Neocloud Projects \u201cHave Slipped.\u201d Microsoft Has a $17.4 Billion Nebius Contract Riding on Them",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYm5PMkFmaXFGd0JjQnNnN3NuTHl5cEd1YXhVcmJCeUFFVnVGSWQ4V0hpRGZsLXBWeEFQc3FTUE9VcHBCMVg5VjRPNFNHdXVJVHFBdnVxdzY4eFprM3JXUDVtV05kd0doZjM1U2FyNkx1TDRmZjBjV3Uwc19JMVBJa3c4YWJicktvSF9wNWxFendsdExvbGpmWllkV0tPbHY5VWh1Q0c2M0JmUnh5VnRuUTlXX1YwX2M?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-08",
+   "channel": "news",
+   "value_usd_b": 17.4,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "Nebius",
+    "Microsoft"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-09",
+   "status": "new",
+   "matched_contract": "Nebius - Microsoft"
+  },
+  {
+   "title": "What Pulled Applied Digital (NASDAQ:APLD) Down 9% as a Neocloud Spending Downgrade Puts Its USD 11 Billion CoreWeave Lease Under the Microscope?",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOc2J6N1FhOFpTZDJObnZpMHVfUjNRYUtBS0hINHJpQlhqd0hEQS1hTmRNX1BsWmEyWFNWdnp6NWlaTkZHdENtbGFMTmRKbE13MWxMeGJ6XzBwcDdScHh5R1FSVjMyUFFVdHA5U3ZVdThBTGYwQnRaYVU1OUtkaXY1NG12SXdtRmtxWThIM3FGOGJTcF9lb19VbTJHcXFFa1JUaXRSbDF5VjgzTVlxOUtpQjR6dnhqVmJzdmk5ZGp4dERjTUg5VDBzNXNIdnZRWUI5S3RTMDIyTmhncnY0alB2WUJqU011RlFYWTltcWVUd21rVUEzSElvUzExQ1cyQjVISWRjNA?oc=5",
+   "source": "kalkine.ca",
+   "published": "2026-12-08",
+   "channel": "news",
+   "value_usd_b": 11.0,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "CoreWeave",
+    "Applied Digital"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-09",
+   "status": "new",
+   "matched_contract": "Applied Digital - CoreWeave (Polaris Forge 1)"
+  },
+  {
+   "title": "Keppel secures kt cloud as tenant for 60 MW South Korea data center",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaGxySHdJbV9CcW9IUU1SczBRdTRibElXSlhCYXljQVJGWF9BTWQzUUt0RllXNklHYWd3dXgxNmlJY3pvdU5UcWhQaThQbW5JLW5MWXE2c3NxMXJKM0Z0WW9pV0J5M2dPSGRDTkoxWjFvZ3JvYU5VeVNXNGFsMlF1b3Q2bVh1c2dySG8yVm9ndzdVWWtlaXZSaHUxcnc0aFJxWFJDNWtmZmFQOFdQcFFkRE5fd044NUhsODE3X25ZR3RoeHowMWdoclVWZlRkcU14dk1WYzBJc0lXMVpGOWE5REdXNNIB6AFBVV95cUxPZkpSeTJUSlY0anJ4UVZ5VUhYYUdxQkl6YkxsNzZ6aWpxRjh1Q1FEQjZ6SWw5V1plMWtDUUJrUVBBUGljRU5iSmlOdk5JUEYwdTNFMjl6WFZzVWhwblczVEZoUm5odEN5NFZrWmxORm14SWR6eDc3aHI3dG96dkN1VFF6c3N5ZEcwOFgyVlhmWjRtTWxza0FpVHZiRFNtSEJCNkMyTzkyMW9kOFZZZHJYbHlGanp2UVo4WWFyUGgyR0VvNk9MTzVBc05aVXl3QWlIZFlpSndlanFyT0ZwTDg0Vy1jMTVzY0Ji?oc=5",
+   "source": "ET Datacenters",
+   "published": "2026-12-02",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": null,
+   "gpus": null,
+   "mw": 60.0,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-09",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-08",
+ "scanned_on": "2026-12-09",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
