@@ -2633,9 +2633,28 @@
    "first_seen": "2026-12-09",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Key facts: Share Unlock; $51.3B GPU Lease; Kyber Galaxy Debuts",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDl4dmpTRXR2V1ViVElhYWkxdm9BcUhYb0FaUWRDUm5EMXVfYWVNWmI2TUxZemRGdkttb3BNTHQ1ZTltRFVuT3BxREZqd3pXRmxId0RYNEFWUk9BUGdNNWFYdVhMNl9IQ3ZHYU9LOW50cERpXzZ5M3NXTjV4aS1iWjBiQ1Y4M0hLbW11SXNDWTV3bWNmUmZMcGMyV0tZdkF0QzhmTklldG9xWUttV3FFVE4yUndQdTR1QnhTUA?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-07",
+   "channel": "news",
+   "value_usd_b": 51.3,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "Galaxy"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-10",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-09",
+ "scanned_on": "2026-12-10",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
