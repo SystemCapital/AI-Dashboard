@@ -2669,9 +2669,51 @@
    "first_seen": "2026-12-11",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Soluna and Applied Digital Complete Dorothy 3 Joint Venture as ChronoScale Signs $1.053 Billion AI Data Centre Lease",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMC1YcjhhcWtLRExlQjhXYlc3RTFTaGJRWkNqblp2TUQ4b1RjQUhhQ1gwdGFhcmdzb3owczVXT0wtdUYtVUlXbTBoNFZLQjJDSk9Uai1PR1Z5MFNjTGs3T3JJMHluM3V4RGlwT3lxNWFOYVR4ckpFRDVzQ1FuRkVuM3BodTZRMnhIeFdoQldMS05qMGZlbnBtbHR3cG4wSHNmOHpvc0Vn?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-11",
+   "channel": "news",
+   "value_usd_b": 1.053,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "Applied Digital",
+    "ChronoScale",
+    "Soluna"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-12",
+   "status": "new",
+   "matched_contract": "ChronoScale (ex-Applied Digital Cloud) - Microsoft"
+  },
+  {
+   "title": "Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSTJJczBkeXFWN015TVdUTDZQeFNvcHNRV3o5U25fYmFHZERqbE9kaGNlNFU4OHhFVE1KRjdIek5oeG96MUFobkpNcVRJb3VGcGlFRDcweFB5NXNPRkY2SzFtd1BDQlZnUS16Sk1mYk10Q1JBODE5am1SZjNCV2NwVUxYZEhjZzVMZWJPWnd6bXVIV1dZal93RG1JQ1M4RTBRVi1jN1hPcEJYbjA3OGZrdGFZUlZPWFlwOUpPQTdFVFFKRVdvMUk1bVNhNWFZTUVCODZYSGhzYXVMWFA1dmQwb2J4aVZWa284dllKSlktckxjM1BJTE56My1zNXRFdDRv?oc=5",
+   "source": "PR Newswire",
+   "published": "2026-12-11",
+   "channel": "news",
+   "value_usd_b": 1.0,
+   "term_years": null,
+   "gpus": null,
+   "mw": 52.0,
+   "chip": null,
+   "parties": [
+    "Applied Digital",
+    "ChronoScale",
+    "Soluna"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-12",
+   "status": "new",
+   "matched_contract": "ChronoScale (ex-Applied Digital Cloud) - Microsoft"
   }
  ],
- "scanned_on": "2026-12-11",
+ "scanned_on": "2026-12-12",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
