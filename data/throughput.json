@@ -24,7 +24,7 @@
  ],
  "source": "SemiAnalysis InferenceX public API, https://inferencex.semianalysis.com/api/v1/benchmarks?model=<name>",
  "license": "Apache-2.0 (per the dataset metadata on every compare page)",
- "read_on": "2026-12-15",
+ "read_on": "2026-12-16",
  "columns": [
   "model",
   "hw",
@@ -5133,15 +5133,20 @@
    "Qwen3.8-Flash-Next",
    "B200",
    "agentx",
-   23,
+   32,
    "2026-12-14",
    "fp4+fp8",
    "dynamo-sglang+sglang",
    [
     [
-     35.9,
-     1388.3,
-     128171.9
+     31.4,
+     1447.9,
+     135685.5
+    ],
+    [
+     38.2,
+     1426.5,
+     132450.8
     ],
     [
      49.8,
@@ -5159,9 +5164,19 @@
      118944.3
     ],
     [
+     130.4,
+     793.3,
+     91870.8
+    ],
+    [
      172.4,
      739.7,
      83852.8
+    ],
+    [
+     194.2,
+     458.3,
+     45200.3
     ],
     [
      250.6,
@@ -5169,9 +5184,19 @@
      40537.4
     ],
     [
+     251.9,
+     320.4,
+     31502.0
+    ],
+    [
      298.5,
      206.4,
      20537.2
+    ],
+    [
+     327.9,
+     104.3,
+     8540.3
     ],
     [
      334.4,

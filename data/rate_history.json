@@ -20,7 +20,7 @@
  "silicon_index": {
   "source": "https://www.silicondata.com/products/silicon-index (index cards, 30 daily values each; until 2026-10-19 https://portal.silicondata.com/gpu-index-chart?standalone=true&gpu={gpu}&mainTab={tab})",
   "landing": "https://www.silicondata.com/products/silicon-index",
-  "read_on": "2026-12-15",
+  "read_on": "2026-12-16",
   "series": {
    "b200": {
     "label": "B200 (SDB200RT)",
@@ -132,10 +132,11 @@
      "2026-12-11": 7.68,
      "2026-12-12": 7.68,
      "2026-12-13": 7.5,
-     "2026-12-14": 7.55
+     "2026-12-14": 7.55,
+     "2026-12-15": 7.55
     },
-    "as_of": "2026-12-14",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-15",
+    "read_on": "2026-12-16",
     "url": "https://www.silicondata.com/products/silicon-index",
     "stated": [
      [
@@ -292,10 +293,11 @@
      "2026-12-11": 3.72,
      "2026-12-12": 3.67,
      "2026-12-13": 3.72,
-     "2026-12-14": 3.76
+     "2026-12-14": 3.76,
+     "2026-12-15": 3.75
     },
-    "as_of": "2026-12-14",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-15",
+    "read_on": "2026-12-16",
     "url": "https://www.silicondata.com/products/silicon-index",
     "stated": [
      [
@@ -462,10 +464,11 @@
      "2026-12-11": 3.18,
      "2026-12-12": 3.17,
      "2026-12-13": 3.19,
-     "2026-12-14": 3.2
+     "2026-12-14": 3.2,
+     "2026-12-15": 3.2
     },
-    "as_of": "2026-12-14",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-15",
+    "read_on": "2026-12-16",
     "url": "https://www.silicondata.com/products/silicon-index",
     "stated": [
      [
@@ -632,10 +635,11 @@
      "2026-12-11": 7.08,
      "2026-12-12": 7.08,
      "2026-12-13": 7.09,
-     "2026-12-14": 7.06
+     "2026-12-14": 7.06,
+     "2026-12-15": 7.14
     },
-    "as_of": "2026-12-14",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-15",
+    "read_on": "2026-12-16",
     "url": "https://www.silicondata.com/products/silicon-index",
     "stated": [
      [
@@ -668,7 +672,7 @@
   "source": "https://api.ornnai.com/api/gpu/{gpu}/index-history (public, keyless, trailing three months); latest values at https://api.ornnai.com/api/daily-index/all",
   "landing": "https://data.ornn.com/preview",
   "note": "Ornn Compute Price Index (OCPI): a volume-weighted, winsorized average of transacted GPU rental prices across the market (actual transactions, not list prices), one global region, settled once daily by 20:00 UTC and listed on Bloomberg. The date is the settlement day. B200 is the only Blackwell index; H100 SXM and H200 are the Hopper indices. Seeded on 2026-09-08 with the API's full public window (from 2026-06-08).",
-  "read_on": "2026-12-15",
+  "read_on": "2026-12-16",
   "series": {
    "b200": {
     "label": "Ornn B200",
@@ -865,10 +869,11 @@
      "2026-12-10": 8.56,
      "2026-12-11": 8.56,
      "2026-12-12": 8.57,
-     "2026-12-13": 8.53
+     "2026-12-13": 8.53,
+     "2026-12-14": 8.5
     },
-    "as_of": "2026-12-13",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-14",
+    "read_on": "2026-12-16",
     "url": "https://api.ornnai.com/api/gpu/B200/index-history"
    },
    "h200": {
@@ -1066,10 +1071,11 @@
      "2026-12-10": 6.55,
      "2026-12-11": 5.97,
      "2026-12-12": 5.61,
-     "2026-12-13": 5.73
+     "2026-12-13": 5.73,
+     "2026-12-14": 5.65
     },
-    "as_of": "2026-12-13",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-14",
+    "read_on": "2026-12-16",
     "url": "https://api.ornnai.com/api/gpu/H200/index-history"
    },
    "h100": {
@@ -1267,10 +1273,11 @@
      "2026-12-10": 2.93,
      "2026-12-11": 2.8,
      "2026-12-12": 3.02,
-     "2026-12-13": 2.85
+     "2026-12-13": 2.85,
+     "2026-12-14": 2.71
     },
-    "as_of": "2026-12-13",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-14",
+    "read_on": "2026-12-16",
     "url": "https://api.ornnai.com/api/gpu/H100%20SXM/index-history"
    }
   }
@@ -1280,7 +1287,7 @@
   "landing": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
   "note": "Silicon Data LLM Token Expenditure Index family: the usage-weighted price of one million tokens across a defined LLM universe, blending active provider pricing with real consumption volume observed across multi-provider routing gateways and inference networks, normalised for input/output mix and context window, published daily. Broad market (Bloomberg SDLLMTK), open-weight models (200+ tracked) and proprietary models (120+ tracked). Units: USD per million tokens, input and output blended at the observed mix. Seeded 2026-09-09 from the public chart pages (seven daily values each); each run merges the new dates in.",
   "unit": "USD per million tokens (input + output, blended at observed mix)",
-  "read_on": "2026-12-15",
+  "read_on": "2026-12-16",
   "series": {
    "llm": {
     "label": "LLM Token Expenditure Index (SDLLMTK)",
@@ -1390,10 +1397,11 @@
      "2026-12-10": 0.8489,
      "2026-12-11": 0.8701,
      "2026-12-12": 0.8881,
-     "2026-12-13": 0.9039
+     "2026-12-13": 0.9039,
+     "2026-12-14": 0.9191
     },
-    "as_of": "2026-12-13",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-14",
+    "read_on": "2026-12-16",
     "url": "https://www.silicondata.com/products/silicon-index"
    },
    "open": {
@@ -1504,10 +1512,11 @@
      "2026-12-10": 0.3888,
      "2026-12-11": 0.3987,
      "2026-12-12": 0.4063,
-     "2026-12-13": 0.4182
+     "2026-12-13": 0.4182,
+     "2026-12-14": 0.4242
     },
-    "as_of": "2026-12-13",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-14",
+    "read_on": "2026-12-16",
     "url": "https://www.silicondata.com/products/silicon-index"
    },
    "proprietary": {
@@ -1618,15 +1627,16 @@
      "2026-12-10": 2.6515,
      "2026-12-11": 2.6693,
      "2026-12-12": 2.6737,
-     "2026-12-13": 2.608
+     "2026-12-13": 2.608,
+     "2026-12-14": 2.5975
     },
-    "as_of": "2026-12-13",
-    "read_on": "2026-12-15",
+    "as_of": "2026-12-14",
+    "read_on": "2026-12-16",
     "url": "https://www.silicondata.com/products/silicon-index"
    }
   }
  },
- "refreshed_at": "2026-12-15T08:55:38",
+ "refreshed_at": "2026-12-16T08:55:39",
  "quotes": {
   "note": "One series per published rental quote in data/rental_rates.json (vendor, chip, tier), $/GPU-hour: 'values' = what the vendor showed on the day it was read; 'stated' = dated price changes documented by the vendor's own announcement or several reports; 'announced' = published future prices; 'corrections' = readings the collector got wrong (values hold the corrected figure); 'ended' = the vendor stopped publishing the rate. Backfilled on 2026-10-12 from the project's own records: the archived data files of 3, 4 and 8 Sep 2026, the spot readings in this file, every refresh in update.log from 17 Sep and the daily snapshots in data/snapshots/. Every run of update.py appends the day's readings.",
   "series": {
@@ -1710,7 +1720,8 @@
      "2026-12-12": 14.2082,
      "2026-12-13": 14.2082,
      "2026-12-14": 14.2082,
-     "2026-12-15": 14.2082
+     "2026-12-15": 14.2082,
+     "2026-12-16": 14.2082
     },
     "instance": "p6-b200.48xlarge",
     "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
@@ -1811,7 +1822,8 @@
      "2026-12-12": 9.1744,
      "2026-12-13": 9.0847,
      "2026-12-14": 9.1019,
-     "2026-12-15": 9.0929
+     "2026-12-15": 9.0929,
+     "2026-12-16": 9.0023
     },
     "instance": "p6-b200.48xlarge EC2 Spot, us-east-1 (Linux)",
     "url": "https://aws.amazon.com/ec2/spot/pricing/",
@@ -1899,7 +1911,8 @@
      "2026-12-12": 16.146,
      "2026-12-13": 16.146,
      "2026-12-14": 16.146,
-     "2026-12-15": 16.146
+     "2026-12-15": 16.146,
+     "2026-12-16": 16.146
     },
     "instance": "p6-b300.48xlarge",
     "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
@@ -2000,7 +2013,8 @@
      "2026-12-12": 7.0386,
      "2026-12-13": 7.1154,
      "2026-12-14": 7.1536,
-     "2026-12-15": 7.1851
+     "2026-12-15": 7.1851,
+     "2026-12-16": 7.2468
     },
     "instance": "p6-b300.48xlarge EC2 Spot, us-east-1 (Linux)",
     "url": "https://aws.amazon.com/ec2/spot/pricing/",
@@ -2088,7 +2102,8 @@
      "2026-12-12": 10.582,
      "2026-12-13": 10.582,
      "2026-12-14": 10.582,
-     "2026-12-15": 10.582
+     "2026-12-15": 10.582,
+     "2026-12-16": 10.582
     },
     "instance": "u-p6e-gb200x72 UltraServer",
     "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/",
@@ -2176,7 +2191,8 @@
      "2026-12-12": 14.38,
      "2026-12-13": 14.38,
      "2026-12-14": 14.38,
-     "2026-12-15": 14.38
+     "2026-12-15": 14.38,
+     "2026-12-16": 14.38
     },
     "instance": "HGX B200, North America",
     "url": "https://www.coreweave.com/pricing",
@@ -2264,7 +2280,8 @@
      "2026-12-12": 5.01,
      "2026-12-13": 5.01,
      "2026-12-14": 5.01,
-     "2026-12-15": 5.01
+     "2026-12-15": 5.01,
+     "2026-12-16": 5.01
     },
     "instance": "HGX B200 spot, North America",
     "url": "https://www.coreweave.com/pricing",
@@ -2352,7 +2369,8 @@
      "2026-12-12": 5.4,
      "2026-12-13": 5.4,
      "2026-12-14": 5.4,
-     "2026-12-15": 5.4
+     "2026-12-15": 5.4,
+     "2026-12-16": 5.4
     },
     "instance": "HGX B300 spot, North America",
     "url": "https://www.coreweave.com/pricing",
@@ -2440,7 +2458,8 @@
      "2026-12-12": 13.77,
      "2026-12-13": 13.77,
      "2026-12-14": 13.77,
-     "2026-12-15": 13.77
+     "2026-12-15": 13.77,
+     "2026-12-16": 13.77
     },
     "instance": "GB200 NVL72 (4-GPU slice), North America",
     "url": "https://www.coreweave.com/pricing",
@@ -2528,7 +2547,8 @@
      "2026-12-12": 8.07,
      "2026-12-13": 8.07,
      "2026-12-14": 8.07,
-     "2026-12-15": 8.07
+     "2026-12-15": 8.07,
+     "2026-12-16": 8.07
     },
     "instance": "HGX H100, North America",
     "url": "https://www.coreweave.com/pricing",
@@ -2615,7 +2635,8 @@
      "2026-12-12": 5.4496,
      "2026-12-13": 5.4496,
      "2026-12-14": 5.4496,
-     "2026-12-15": 5.4496
+     "2026-12-15": 5.4496,
+     "2026-12-16": 5.4496
     },
     "instance": "a4-highgpu-8g Spot VM, us-central1 (Iowa)",
     "url": "https://cloud.google.com/spot-vms/pricing",
@@ -2692,7 +2713,8 @@
      "2026-12-12": 5.99,
      "2026-12-13": 5.99,
      "2026-12-14": 5.99,
-     "2026-12-15": 5.99
+     "2026-12-15": 5.99,
+     "2026-12-16": 5.99
     },
     "instance": "B200 marketplace, lowest listed rate (per GPU)",
     "url": "https://www.hyperbolic.ai/marketplace",
@@ -2780,7 +2802,8 @@
      "2026-12-12": 7.79,
      "2026-12-13": 7.79,
      "2026-12-14": 7.79,
-     "2026-12-15": 7.79
+     "2026-12-15": 7.79,
+     "2026-12-16": 7.79
     },
     "instance": "B200 SXM6 (per GPU)",
     "url": "https://lambda.ai/pricing",
@@ -2867,7 +2890,8 @@
      "2026-12-12": 27.04,
      "2026-12-13": 27.04,
      "2026-12-14": 27.04,
-     "2026-12-15": 27.04
+     "2026-12-15": 27.04,
+     "2026-12-16": 27.04
     },
     "instance": "Standard_ND128isr_NDR_GB200_v6",
     "url": "https://prices.azure.com/api/retail/prices?$filter=armSkuName%20eq%20%27Standard_ND128isr_NDR_GB200_v6%27%20and%20priceType%20eq%20%27Consumption%27",
@@ -2954,7 +2978,8 @@
      "2026-12-12": 27.04,
      "2026-12-13": 27.04,
      "2026-12-14": 27.04,
-     "2026-12-15": 27.04
+     "2026-12-15": 27.04,
+     "2026-12-16": 27.04
     },
     "instance": "Standard_ND128isr_NDR_GB200_v6 Spot, eastus",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
@@ -3041,7 +3066,8 @@
      "2026-12-12": 10.6,
      "2026-12-13": 10.6,
      "2026-12-14": 10.6,
-     "2026-12-15": 10.6
+     "2026-12-15": 10.6,
+     "2026-12-16": 10.6
     },
     "instance": "Standard_ND96isr_H200_v5",
     "url": "https://prices.azure.com/api/retail/prices?$filter=armSkuName%20eq%20%27Standard_ND96isr_H200_v5%27",
@@ -3124,7 +3150,8 @@
      "2026-12-12": 8.5,
      "2026-12-13": 8.5,
      "2026-12-14": 8.5,
-     "2026-12-15": 8.5
+     "2026-12-15": 8.5,
+     "2026-12-16": 8.5
     },
     "instance": "HGX B200 (per GPU)",
     "url": "https://nebius.com/prices",
@@ -3253,7 +3280,8 @@
      "2026-12-12": 9.5,
      "2026-12-13": 9.5,
      "2026-12-14": 9.5,
-     "2026-12-15": 9.5
+     "2026-12-15": 9.5,
+     "2026-12-16": 9.5
     },
     "instance": "HGX B300 (per GPU)",
     "url": "https://nebius.com/prices",
@@ -3386,7 +3414,8 @@
      "2026-12-12": 14.0,
      "2026-12-13": 14.0,
      "2026-12-14": 14.0,
-     "2026-12-15": 14.0
+     "2026-12-15": 14.0,
+     "2026-12-16": 14.0
     },
     "instance": "BM.GPU.B200.8 (SKU B110978)",
     "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?partNumber=B110978&currencyCode=USD",
@@ -3473,7 +3502,8 @@
      "2026-12-12": 15.0,
      "2026-12-13": 15.0,
      "2026-12-14": 15.0,
-     "2026-12-15": 15.0
+     "2026-12-15": 15.0,
+     "2026-12-16": 15.0
     },
     "instance": "BM.GPU.B300.8 (SKU B112237)",
     "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?partNumber=B112237&currencyCode=USD",
@@ -3560,7 +3590,8 @@
      "2026-12-12": 16.0,
      "2026-12-13": 16.0,
      "2026-12-14": 16.0,
-     "2026-12-15": 16.0
+     "2026-12-15": 16.0,
+     "2026-12-16": 16.0
     },
     "instance": "BM.GPU.GB200.4 (SKU B110979)",
     "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?partNumber=B110979&currencyCode=USD",
@@ -3647,7 +3678,8 @@
      "2026-12-12": 18.0,
      "2026-12-13": 18.0,
      "2026-12-14": 18.0,
-     "2026-12-15": 18.0
+     "2026-12-15": 18.0,
+     "2026-12-16": 18.0
     },
     "instance": "BM.GPU.GB300.4 (SKU B112140)",
     "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?partNumber=B112140&currencyCode=USD",
@@ -3725,7 +3757,8 @@
      "2026-12-12": 9.29,
      "2026-12-13": 9.29,
      "2026-12-14": 9.29,
-     "2026-12-15": 9.29
+     "2026-12-15": 9.29,
+     "2026-12-16": 9.29
     },
     "instance": "HGX B200 cluster, on-demand (per GPU)",
     "url": "https://www.together.ai/gpu-clusters",
@@ -3813,7 +3846,8 @@
      "2026-12-12": 10.44,
      "2026-12-13": 10.44,
      "2026-12-14": 10.44,
-     "2026-12-15": 10.44
+     "2026-12-15": 10.44,
+     "2026-12-16": 10.44
     },
     "instance": "B200 SXM6 1x",
     "url": "https://verda.com/pricing",
@@ -3901,7 +3935,8 @@
      "2026-12-12": 5.22,
      "2026-12-13": 5.22,
      "2026-12-14": 5.22,
-     "2026-12-15": 5.22
+     "2026-12-15": 5.22,
+     "2026-12-16": 5.22
     },
     "instance": "B200 SXM6 1x spot",
     "url": "https://verda.com/pricing",
@@ -3989,7 +4024,8 @@
      "2026-12-12": 13.85,
      "2026-12-13": 13.85,
      "2026-12-14": 13.85,
-     "2026-12-15": 13.85
+     "2026-12-15": 13.85,
+     "2026-12-16": 13.85
     },
     "instance": "B300 SXM6 1x",
     "url": "https://verda.com/pricing",
@@ -4077,7 +4113,8 @@
      "2026-12-12": 6.925,
      "2026-12-13": 6.925,
      "2026-12-14": 6.925,
-     "2026-12-15": 6.925
+     "2026-12-15": 6.925,
+     "2026-12-16": 6.925
     },
     "instance": "B300 SXM6 1x spot",
     "url": "https://verda.com/pricing",
@@ -4165,7 +4202,8 @@
      "2026-12-12": 15.93,
      "2026-12-13": 15.93,
      "2026-12-14": 15.93,
-     "2026-12-15": 15.93
+     "2026-12-15": 15.93,
+     "2026-12-16": 15.93
     },
     "instance": "GB300 SXM6 288GB 1x",
     "url": "https://verda.com/pricing",
@@ -4253,7 +4291,8 @@
      "2026-12-12": 7.964,
      "2026-12-13": 7.964,
      "2026-12-14": 7.964,
-     "2026-12-15": 7.964
+     "2026-12-15": 7.964,
+     "2026-12-16": 7.964
     },
     "instance": "GB300 SXM6 288GB 1x spot",
     "url": "https://verda.com/pricing",
@@ -4345,7 +4384,8 @@
      "2026-12-12": 8.87,
      "2026-12-13": 8.87,
      "2026-12-14": 8.87,
-     "2026-12-15": 8.87
+     "2026-12-15": 8.87,
+     "2026-12-16": 8.87
     },
     "instance": "1-Click Cluster, 256+ GPUs, 2 weeks to 1 year (per GPU)",
     "url": "https://lambda.ai/pricing",
@@ -4422,7 +4462,8 @@
      "2026-12-12": 11.49,
      "2026-12-13": 11.49,
      "2026-12-14": 11.49,
-     "2026-12-15": 11.49
+     "2026-12-15": 11.49,
+     "2026-12-16": 11.49
     },
     "instance": "HGX B300 cluster, on-demand (per GPU)",
     "url": "https://www.together.ai/gpu-clusters",
@@ -4499,7 +4540,8 @@
      "2026-12-12": 8.49,
      "2026-12-13": 8.49,
      "2026-12-14": 8.49,
-     "2026-12-15": 8.49
+     "2026-12-15": 8.49,
+     "2026-12-16": 8.49
     },
     "instance": "Bare Metal 8x B200 (vbm-256c-3072gb-8-b200-gpu)",
     "url": "https://www.vultr.com/pricing/",
@@ -4579,7 +4621,7 @@
      "2026-11-23": 9.5,
      "2026-11-30": 9.95,
      "2026-12-07": 9.5,
-     "2026-12-14": 9.9
+     "2026-12-14": 9.8
     },
     "providers": {
      "2025-11-10": 1,
@@ -4639,10 +4681,10 @@
      "2026-11-23": 18,
      "2026-11-30": 23,
      "2026-12-07": 23,
-     "2026-12-14": 25
+     "2026-12-14": 26
     },
     "as_of": "2026-12-14",
-    "read_on": "2026-12-15"
+    "read_on": "2026-12-16"
    },
    "b300_spot": {
     "gpu": "nvidia-b300",
@@ -4686,7 +4728,7 @@
      "2026-11-23": 6.17,
      "2026-11-30": 6.4725,
      "2026-12-07": 6.6724,
-     "2026-12-14": 6.8422
+     "2026-12-14": 6.6198
     },
     "providers": {
      "2026-04-20": 1,
@@ -4726,7 +4768,7 @@
      "2026-12-14": 8
     },
     "as_of": "2026-12-14",
-    "read_on": "2026-12-15"
+    "read_on": "2026-12-16"
    },
    "b200_on_demand": {
     "gpu": "nvidia-b200",
@@ -4798,7 +4840,7 @@
      "2026-11-23": 8.5,
      "2026-11-30": 8.3316,
      "2026-12-07": 8.5,
-     "2026-12-14": 8.37
+     "2026-12-14": 8.435
     },
     "providers": {
      "2025-10-06": 10,
@@ -4863,10 +4905,10 @@
      "2026-11-23": 25,
      "2026-11-30": 30,
      "2026-12-07": 29,
-     "2026-12-14": 31
+     "2026-12-14": 32
     },
     "as_of": "2026-12-14",
-    "read_on": "2026-12-15"
+    "read_on": "2026-12-16"
    },
    "b200_spot": {
     "gpu": "nvidia-b200",
@@ -4928,7 +4970,7 @@
      "2026-11-23": 4.8015,
      "2026-11-30": 5.195,
      "2026-12-07": 5.2292,
-     "2026-12-14": 5.115
+     "2026-12-14": 5.0625
     },
     "providers": {
      "2025-12-15": 1,
@@ -4986,7 +5028,7 @@
      "2026-12-14": 8
     },
     "as_of": "2026-12-14",
-    "read_on": "2026-12-15"
+    "read_on": "2026-12-16"
    },
    "gb200_on_demand": {
     "gpu": "nvidia-gb200",
@@ -5126,9 +5168,9 @@
      "2026-12-14": 5
     },
     "as_of": "2026-12-14",
-    "read_on": "2026-12-15"
+    "read_on": "2026-12-16"
    }
   },
-  "read_on": "2026-12-15"
+  "read_on": "2026-12-16"
  }
 }
