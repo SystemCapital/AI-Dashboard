@@ -1,264 +1,6 @@
 {
  "candidates": [
   {
-   "title": "Anthropic is the $13.7 billion GPU customer in Trump-linked RUM Group's deal: report",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLaXFzdDdRQVhZdVNTR3RJUWpTblhXZ3o3QlNLeFR5M2JjY0JURnk5dW9BNWZTS0JuSjdmSGxjQ0ttVG04Z29WOEU3NDJkTmZyUmZwT05qaVhtZjV3M3FtN0JTTlZqNm5KZk1BTjVFMjcwWFZUT3dJWTUwaVk?oc=5",
-   "source": "techi.com",
-   "published": "2026-09-14",
-   "channel": "news",
-   "value_usd_b": 13.7,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Anthropic"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "RUM Group Jumps As $13.7B GPU Deal Reshapes AI Story",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wQmpGZlUzT3Z2WlpoUU81akVJRHFpa1BsNHgwY2MzRUVXYTk2TXh6bGticlBGQ01wV2pBa18zRTBKdEx5Q1ExUVFETVViYmJTemNYWUZJbWRPYUd3ZFNtNS1uMXRLdGFBQVl0N29aUXlvQ0U?oc=5",
-   "source": "StocksToTrade",
-   "published": "2026-09-14",
-   "channel": "news",
-   "value_usd_b": 13.7,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Bitdeer signs 10-year deal for 65.1MW AI data center in Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04bDM4aDhoTGFIQzRHTUdMcC1GRXVtaW9TdmdWYjBUWHJUY1J4d0R2aTh2SXU5ZUZOdE1ZYTgwTVR6bGpoSkhway03a2QzOG5pUHBSeUpmWmRPYmxaMVRDZWhQONIBY0FVX3lxTE04bDM4aDhoTGFIQzRHTUdMcC1GRXVtaW9TdmdWYjBUWHJUY1J4d0R2aTh2SXU5ZUZOdE1ZYTgwTVR6bGpoSkhway03a2QzOG5pUHBSeUpmWmRPYmxaMVRDZWhQOA?oc=5",
-   "source": "Bitget",
-   "published": "2026-09-14",
-   "channel": "news",
-   "value_usd_b": null,
-   "term_years": 10,
-   "gpus": null,
-   "mw": 65.1,
-   "chip": null,
-   "parties": [
-    "Bitdeer"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Bitdeer AI Secures 65.1MW A202 Facility at Its Existing Johor, Malaysia Campus; Estimated Active AI Cloud Pipeline Surpasses $7 Billion",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPX0d5c2hwMGtONDJkakkxejVRaFJyN2lFanB5UVRvN3A5VnFOWTRJcXlSaDhWSnQ2ZkZFaF95OWtxVndwWjJDTlRDNU95ajNCWUpaRHlleklrNFhHS1IyZ3hTTFB6VS1sODZkclktVEg5R2RhaTA2ekFoS0Q0MzlkVXJVdXpxd2JlckxNWUw4MEVVQ0pxd1NwR3B6ZFJnZ2FOS0I1WGl0NXFPVU44Tl8yT0daenpPTEpoVE9JY3BEWHVsOUN5VTRlcGhaODg4R1BISGhUTk9pcTlZV1kwRDR5UzRXU1hycGhFczdnbWIwY0NHVVoyak91T2ZIWWlOdVF0MEp5SUVQcmszNDJBay1hLVZGWm44Z1I1LXI1bzhZR2VWSDNDcDZ5WEhjeEcwQdIBswJBVV95cUxPTXN3S285TFJhTGpPR0tXd2Z1ZF9VX3MwNVplQ2VXSFVZRGN3c2hiVkFCOFdjYUtKck9VaDF6NlJTR2lWR050S29VdkQ4OWNrRjF6QzZTN3BiZ3d3YlE4azJZT3FKXzQxcGQwZ3l3Z1Q1SnFSS0ZPYkZTLUxHaE0yY3l6ZVRaWG5fYlpuZHBuODVlekhNaTRoMEFBd3pMczRtZ1RXeWMzcHBubUp3YTk0SG1Lc0xqTEphQmVwSjBNVkplNk8zbFpVTGN0Si1peTd4eHR5b0lYWGk1ZFFvSnNzM3ZucGFMbENnM1Bwb2UwVFR3SzZaaFF4ZTN1VmdWZ2xNWF83NFgyRzBsbDB3LWJSbXhoZGRVVVozSmsyV1R1NEE4OENObDFCTS1EQ3pmSTRJdkdR?oc=5",
-   "source": "The Manila Times",
-   "published": "2026-09-14",
-   "channel": "news",
-   "value_usd_b": 7.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": 65.1,
-   "chip": null,
-   "parties": [
-    "Bitdeer"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "SpaceX signs $1 billion/month AI compute deal with secret customer",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGxnNDBQZU5zOTBrMVlyT0xaODMyTHJNUGxVc2VvaFdkdFVxcnpPYXVDdExVZF9ubTVQQkhhbzNKUnNtNlVRV0VQZVJwVnhpXzBTRnVIdWptMjB5TGJEblhMT1k4dmR3ZlR2LXNpU1NVRUlrTzdOMVg2SE9nWmhFdDVMZEZfM3ZZcDB3bWxVcjhFeUg4clczdg?oc=5",
-   "source": "neowin.net",
-   "published": "2026-09-11",
-   "channel": "news",
-   "value_usd_b": 1.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "SpaceX"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "SpaceX Lands $13.3B/Year AI Compute Deal Starting December 2026",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMDJDbE1BSFRYSG54VVZUYUJVRk9PemU3Y0tvSG9lZnA3V0YtaXEzVHMzc0JCaEZXdlBiR1pkMlY4dnJEN3ZHUWxZdE5ac3RBZnlhbGFFTFMzQTdNMndxc1RyWTVoc05jUlNCN2VmcFZ1d3NKcjZ3b1VtcGN3a0FzQ3ZBUTdVc0taa2hUU1AyYmZ6ZTY5WjlYWGViZy01QQ?oc=5",
-   "source": "BASENOR - Tesla Accessories",
-   "published": "2026-09-10",
-   "channel": "news",
-   "value_usd_b": 13.3,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "SpaceX"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "SpaceX Signs New $1.11 Billion Monthly AI Compute Deal, Bolstering Confidence in $100 Billion Annualized Revenue Target",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rcHBhYldwc194cmVWRlBsWDRxYzhnajF4dEg3T3RwWUpnRzd1bFl5TWQtZ1AzQTlqbXVtbWVCVV8yYTB4MTJqRy03ZXB2bE02VEVWRlB1OXZEMmQ4MlBKMWxtRHF5Y205TmdSNk4tc1RzS2Y3NVE?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-09-11",
-   "channel": "news",
-   "value_usd_b": 1.11,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "SpaceX"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "SpaceX Inks Another AI Hosting Deal as CFO Targets $100 Billion ARR by Year-End",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aUkZBbXc4M0d1MDNVUDYtaXRlaEVMR1B2R3dUUDJRSkh3aFQ2ZGllc0N1akhncEoydDdkNFhuWUloQ0VSc3ZNNC1MQnBoNURhMXhUSFcwQXFxaEtVcE1SLWR0bjhiMHpsVUk1M0taSjN2MS01N2c?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-09-10",
-   "channel": "news",
-   "value_usd_b": 100.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "SpaceX"
-   ],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "SpaceX Lands $1.1 Billion Monthly AI Compute Deal While Racing to Fix Its Data Centers",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdXMtcDc5UEgxeWJyTmlGS1RFWlhJTDJaTVJEWmF1T0JXR2NvdGc5S0Z0MG9sTDkwYXFfN24tQ29xRzlQTFR0TlBaVllqdjdnWTFEZlIyY2dxS1QxeE5XY2sxQnJDMEgxcU1XT0tkRjI2SUcyZ3NVV1o2cHVId3k5aUY3WTV3aTQ4LTlXZnZrN3lXa3JzQ3hxeUhKMHplQXJFZFVNRmt5ejNKYzhrN1pVRU5oN1I5dTFRWkh4eVJCX0RpaktGYlU5WkJES04yNVpwRldMYlhfcE1DSUd3?oc=5",
-   "source": "ad-hoc-news.de",
-   "published": "2026-09-11",
-   "channel": "news",
-   "value_usd_b": 1.1,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "SpaceX"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Bitdeer signs $6B AI cloud deal in Malaysia, ta...",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbllFNHM3bm9VejFKRHdud2dGN01qbXJGdjdnRmlVeFJOdElzaVNnTFlsM05tN3FFZjRmT0VhQktPWlBIRjBMeXU0TWp3S2JCaVhkcG9fcDU2OFJtVFZPTkRDQTg1cEJyM05jT3ZScGNuLV92UzROVVBRX1EwUnpZUWtZbl9LT3gzZldnRg?oc=5",
-   "source": "Pluang",
-   "published": "2026-09-14",
-   "channel": "news",
-   "value_usd_b": 6.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Bitdeer"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Bitdeer Technologies signs 10-year AI cloud deal in Malaysia with $1.1B annual revenue as Bitcoin miner pivots toward AI",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Z3BoNU9ldUFkZGhZR2hZbWhmaTYyZE90Q0dTSk5Tb1A5T1J3dXlBNWEtYlNXbVNwZkFVdXNCSkNYaVBUVV85TGU5Y0Z6N091WnhGN2NjenZwcU1CY1VISzIxU2pnc2VKOWxNeVRB?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-09-14",
-   "channel": "news",
-   "value_usd_b": 1.1,
-   "term_years": 10,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Bitdeer"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "About $4.7 billion is tied to a 16-year Norway AI data center lease",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUJJMThkUG1ORk1OOXRTZXRwNnNaMXlEMXE5T2pWRk5haW5KMG9fV3ZlUGR0RDFWRmEzSGpZeTYyR2g1U2dQOGtwam9CSXQtdVpvbGxlOXdZNjRRV2YxZW9ETEMwcjV1aEU1ZDNTY05YX29oUGx6enVGUzRrX292QWdzR3hRWWNkM1Q2eU5nNWpBc1AxWW81QjQyUHRyTDlQTGlMWHhBT0RveUR0RHpj?oc=5",
-   "source": "Stock Titan",
-   "published": "2026-09-16",
-   "channel": "news",
-   "value_usd_b": 4.7,
-   "term_years": 16,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "SoftBank Gave Trump\u2019s Library $50 Million. Two Months Later, Trump Announced Its Data Center Lease.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY2pLWlJpenVTbVNSVWlHaVVPWkZWYXdlQ0FIYU9tMWRLSjhpTHFEcUpuTXMxb1dtcm1KcGJReGVCSERPclplZGpTel96Ni1QTGVVLVEtS1ZXUGtoc0JyRWIxOXdFcVdqYmFleVo0MVA4MXdqMkhGS2NfN2hNaU5kU0dKemNOX3lYZmNTNEVkS1VZV2dBa0VpZVdHcTgtY0xOMXc3cUF2Tml1akJNbmtXNTYwVmF3S0FhUnhUeDlueXU?oc=5",
-   "source": "Gadget Review",
-   "published": "2026-09-15",
-   "channel": "news",
-   "value_usd_b": 0.05,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "MEEZA\u2019s 8 MW Lease Is Worth More Than 4.6 Times Half-Year Revenue\u2014but Timing Matters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDdlZnJoUnFra0pTQkJOYTYwdE84ZlhjVEVNY1h5MnRBdkpBaFI5Qjh2SVlHUTI3MTNQQ3pTdXJWNGk0QURZMWJqd3hjbEJRZ21Ibm4zczBKNmNuaGlieGo1bjRIMGFWRGtrNGRYejB1YXBmaEVBQnYwZnBiVkpfWENvdVQ1Wl91djNTeElRYTBqY1g2cy1PcUE2Ynpxam9oUURjcU55aw?oc=5",
-   "source": "TechStock\u00b2",
-   "published": "2026-09-13",
-   "channel": "news",
-   "value_usd_b": null,
-   "term_years": null,
-   "gpus": null,
-   "mw": 8.0,
-   "chip": null,
-   "parties": [],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-09-17",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
    "title": "A planned $192 million deal would deploy 1,024 NVIDIA AI chips",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHUzbjBmX1BSR0QzNVZveElJOU1VOU1BQ0RjZE9kT3J6OUx5ODFVaUpRaGVrdzUxbmc3RTBxeXcyVFlmRFJrSmtsZlhscGZRWUhBZlU3eXlMWTd4M1hyYXZGV0Y5cDMxbjRMNkV2VHFCVllsdUc3YXFBNUFJN3BUWGJtM1ItdjdyUG0wc1JjQmRQUGszZzlyQVpqMlpaY2ExcTRDNXNoVGJmR1Z4dkQtbUY0Z1NTTDdpWHd2amp3?oc=5",
    "source": "Stock Titan",
@@ -2953,9 +2695,64 @@
    "first_seen": "2026-12-16",
    "status": "new",
    "matched_contract": "Akamai - Anthropic"
+  },
+  {
+   "title": "Cloudflare Soars 6% on $8.6 Billion AI Compute Deal That CFO Calls \u201cSignificantly Accretive\u201d",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaG9vZmNnT1UzOVJoLWxWSkZHTXpvSnFWcmFIU2ZQdXpVVXBhNlVraUt3Qm9WdVR6NU5QeHlJSHhYNFZfeHBjaHotY25Cc2FvcmVtU1JmWHFXRVd3WFNBelFGaFBiTTRHYkFuYjBNeWxjeFB0UzJKNDVUcmo3aTlyRUh4cmJjaUpBakpVeE1HRXh0aFQ1RHV4Y0VoRzlMVjBBRWRvWURLOF9zc3NwekFfWFJDVXo?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-15",
+   "channel": "news",
+   "value_usd_b": 8.6,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-17",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "TeraWulf Fires Up Massive AI Data Center, Eyes $700 Million in Annual Lease Revenue",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXhLNS1POTFLUkpYWVlwdWp3bllaWm1YMW1xbHVxc05nX2ZEMklGLW9lOUM4dGt4X1I5U0lyLW1tRVdKazRRUjZGcVFOd3N4cDlpbzIwY2RTNDMzbzFGTC1GRUNXYWpKWUMzdVZiN040SHdUekVCX2lsbWh6bl9XUmszZ2E4UHk4c2xjeWhrRUxlQ1pncnpvN0lJTmhDYUNYS0VtSmpkakZmY3YwbEJMVThJZENKbUZhd0hZOF9ubWdQVjdlajA1NmNUWjVFYmM?oc=5",
+   "source": "Benzinga",
+   "published": "2026-12-16",
+   "channel": "news",
+   "value_usd_b": 0.7,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "TeraWulf"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-17",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "TeraWulf delivers a 168 MW AI data center at Lake Mariner, raising its average annual run-rate lease revenue to about $500 million",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNF9vUno5dzhkakhaUjd1Q2J1OFJkT2p3eFBibVdlbUZLM1dyY1Nwd3NuSjJYTjdXb0I2OG5uVzNpN05oTGhHNUJTU2c1azlvVG9sb0UxWEx6Tm1SQmZzWmFRN1o4eExCdUhHMEJFYnN6OG5pX0lkREQ1c21RRUFQX1VvSjZQSDNGN3dLd0pDMG5lRkhUWTJjc1IwOXYxaXhqVkJReWdzQm5ZSGFxNU52NEI2emxsWEtRV1paUFEzUlZZdUsxTFhMYmRnR2I5WERaU05pdVlQRHZqa2xxYXpYdThlWlRmcTA?oc=5",
+   "source": "marketscreener.com",
+   "published": "2026-12-16",
+   "channel": "news",
+   "value_usd_b": 0.5,
+   "term_years": null,
+   "gpus": null,
+   "mw": 168.0,
+   "chip": null,
+   "parties": [
+    "TeraWulf"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-17",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-16",
+ "scanned_on": "2026-12-17",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
