@@ -1,65 +1,6 @@
 {
  "candidates": [
   {
-   "title": "A planned $192 million deal would deploy 1,024 NVIDIA AI chips",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHUzbjBmX1BSR0QzNVZveElJOU1VOU1BQ0RjZE9kT3J6OUx5ODFVaUpRaGVrdzUxbmc3RTBxeXcyVFlmRFJrSmtsZlhscGZRWUhBZlU3eXlMWTd4M1hyYXZGV0Y5cDMxbjRMNkV2VHFCVllsdUc3YXFBNUFJN3BUWGJtM1ItdjdyUG0wc1JjQmRQUGszZzlyQVpqMlpaY2ExcTRDNXNoVGJmR1Z4dkQtbUY0Z1NTTDdpWHd2amp3?oc=5",
-   "source": "Stock Titan",
-   "published": "2026-09-15",
-   "channel": "news",
-   "value_usd_b": 0.192,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "NVIDIA"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-18",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Blue Owl leads $2.4 billion Iren debt deal for Nvidia chip purchases",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ0s0X3RVZkFnSUYyMVY2S3l3OUJxNHlaNE0wWW1rajdKMU9vdGlFN2FLV1FCVjBURGg0dVJIZWdlRWhuc0VqV1lPYXlHaExwTDJzSmREeENkUl9yR01zcmhxOUIxUzU5OFZnU0JWQWNPWVNoU0NKLU0wUmlQNDBtTFctTW5jX2JXLXJLdkMzbG8zaEJnUzN4NG5jVGN3elR0Mkhoeml2cldZckREQzRwN1hCTDVVRWF3aDBNS3VnYnI?oc=5",
-   "source": "scanx.trade",
-   "published": "2026-09-16",
-   "channel": "news",
-   "value_usd_b": 2.4,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Iren",
-    "Blue Owl",
-    "Nvidia"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-18",
-   "status": "new",
-   "matched_contract": "IREN - Microsoft, NVIDIA, Perplexity, Figure AI, Together AI, Fluidstack, Fireworks, Fal, Hume + one unnamed (July-2026 batch)"
-  },
-  {
-   "title": "Hut 8 Jumps 33% on $9.8B AI Data Center Lease in Texas",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1MxS3pTeDhVMmFpWjhSWGV2TVVDejhVSTB4RFdvV2tlNkVqTzhvbXZvbFBPRm1yc0tiUVluNTF6UEZUNF92aDM0STNOZTNGUURXZUY1WlZ2YjRsWjB6TzRxbmg4UDBZek9Bc0tiTllvWmFVdUYyemRYR0pEQmdYZUIwUVg0c0ZWc0FYaGFzRVBNNEFnUnh2QkdzamRpWDg2Skg1U2k5N2w0dw?oc=5",
-   "source": "CoinMarketCap",
-   "published": "2026-09-17",
-   "channel": "news",
-   "value_usd_b": 9.8,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Hut 8"
-   ],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-09-18",
-   "status": "new",
-   "matched_contract": "Hut 8 - unnamed hyperscaler (Beacon Point phase I)"
-  },
-  {
    "title": "Hyperscale Data Invests More Than $70 Million In Michigan AI Data Center As Potential Contract Revenue Exceeds $3 Billion",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV0l2Vm85MDQwOVBjZEhsU3lnMlFLQW4yNjBwM2p3RDFxNVlpcWYyYWhqNk5qY2NSTFZYNWUzb3pIWHFvZ2lIN1VTRDVwX050ZzY0WFZTcVNlOGJ2X3MzMGt1S0JVek45akdZczV6dS00WHdhZzU2aUpmUkhjUG5xME5pVkVPVU9KckVOWk1Vbl9zamh5V2V3bjByV0lMdjJ6UFlzU0dzUjZEekpzT0hVOUE2bnZFX0g4Q29jb0h5c0JzVFBFX0NCNWZtWGZOempkcnhYVFhB0gHbAUFVX3lxTE55Ui1DbXZTLVBPYmtjUV9uN0xWaGl6RU9rcDJMVGF2eWZjSFl2RWRHR3RrX3hjMjFpMmRBd0ZoSmJRVTh1TmtEbVdXY28tX3dHVzYzTElIU0U2ODFFQkd0eUViemUtTUU1S3NTQVFnUXdZN3pnZGF6Q2h1YjdZZWJvME1wbXMzQU5CTFVDRzJRT2ZYTERmTlc3VXJpX0pEYTQwdXVVTWYwb1JKbmJRbER4ejBhdTJMeXdRWjh1NWtNd251YnlNZlBVaVdjZ0hhb2tDWG95WVZnV3hnOA?oc=5",
    "source": "Pulse 2.0",
@@ -2752,7 +2693,7 @@
    "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-17",
+ "scanned_on": "2026-12-18",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
