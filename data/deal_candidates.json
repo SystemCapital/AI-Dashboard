@@ -2691,9 +2691,26 @@
    "first_seen": "2026-12-17",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSjNWVXA3UzFxV1Z4VkdXenMxUHhneXAzX25ua1JjekZvVkhobU1zak1mVW1Hamdxc0Q3cTYwWGl4YXpTMlE0ajRsQTRlVnpxWXRJVWd2SFBQRC1MMUM3RFNyU0laNFNJZVc2MXB2Y3REYy1OaFdScElFcS1nVm9EOXk2b1ZLeGc3UlFMdUxDNDJ1UXhO?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-18",
+   "channel": "news",
+   "value_usd_b": 0.172,
+   "term_years": 5,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-19",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-18",
+ "scanned_on": "2026-12-19",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
