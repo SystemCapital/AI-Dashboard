@@ -2708,9 +2708,26 @@
    "first_seen": "2026-12-19",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Cloudflare Stocks Rise 3.6% After $8.6 Billion AI Compute Deal Lifts Outlook",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVpPOHVHZUVpU25OWmtkZHU1M2dxVGlreGM0Wng5VTJZVnhzNDlMeHFUSEVRcFhuNVEtZm5hY1MtVS1LQ00yM013cHh0SXotcEdveEFUaFNkNFdjbGtBcnd0OXQzaC1xYUZMejI4LTdNZUhpRWRRaDg2T3FSTXJHZHZfMFN3OG1lTkN4Zm1JOG1MTTJOdmc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-15",
+   "channel": "news",
+   "value_usd_b": 8.6,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-20",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-19",
+ "scanned_on": "2026-12-20",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
