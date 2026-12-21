@@ -1,62 +1,6 @@
 {
  "candidates": [
   {
-   "title": "Hyperscale Data Invests More Than $70 Million In Michigan AI Data Center As Potential Contract Revenue Exceeds $3 Billion",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV0l2Vm85MDQwOVBjZEhsU3lnMlFLQW4yNjBwM2p3RDFxNVlpcWYyYWhqNk5qY2NSTFZYNWUzb3pIWHFvZ2lIN1VTRDVwX050ZzY0WFZTcVNlOGJ2X3MzMGt1S0JVek45akdZczV6dS00WHdhZzU2aUpmUkhjUG5xME5pVkVPVU9KckVOWk1Vbl9zamh5V2V3bjByV0lMdjJ6UFlzU0dzUjZEekpzT0hVOUE2bnZFX0g4Q29jb0h5c0JzVFBFX0NCNWZtWGZOempkcnhYVFhB0gHbAUFVX3lxTE55Ui1DbXZTLVBPYmtjUV9uN0xWaGl6RU9rcDJMVGF2eWZjSFl2RWRHR3RrX3hjMjFpMmRBd0ZoSmJRVTh1TmtEbVdXY28tX3dHVzYzTElIU0U2ODFFQkd0eUViemUtTUU1S3NTQVFnUXdZN3pnZGF6Q2h1YjdZZWJvME1wbXMzQU5CTFVDRzJRT2ZYTERmTlc3VXJpX0pEYTQwdXVVTWYwb1JKbmJRbER4ejBhdTJMeXdRWjh1NWtNd251YnlNZlBVaVdjZ0hhb2tDWG95WVZnV3hnOA?oc=5",
-   "source": "Pulse 2.0",
-   "published": "2026-09-18",
-   "channel": "news",
-   "value_usd_b": 0.07,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-22",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Elon Musk Warns SpaceX Could Pull Back Anthropic\u2019s $45B AI Compute Deal If Capacity Gets \u2018Super Tight\u2019",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmdlSmFXcWdkbXRmTW52SmJzZEQyX2hjUVE0UWtXdWw3cW9URzc4X3JKQzR6SWxKQUdEd1k1cFZtVTNCc1pkaU9taXlBckJDZlRaTXZSbVh6MHBtWHR5RDREYTVFTF9JSS0zMmtVZFM3MzNadnNyb1ljM3o3Rm9GYW52YXp6eVVTTE5VV0hEVTdMODZ3SHZoVVFUejhrQ3JScldhcElvZUdJZVdFMXNEcmp6Q0IwN01fNE9JMmRzSXhhb1AwMnc?oc=5",
-   "source": "Stocktwits",
-   "published": "2026-09-19",
-   "channel": "news",
-   "value_usd_b": 45.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Anthropic",
-    "SpaceX"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-22",
-   "status": "new",
-   "matched_contract": "SpaceX/xAI - Anthropic (Colossus 1, Memphis)"
-  },
-  {
-   "title": "Anthropic $32B Australia Data Centre Deal Explained [2026]",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY0VNeGgxV0VGdDg2UTNvMlc5NVhWN25IRVhwamdvLUNfcURER2N3V3dSMXhUZmZXQTBmV09pbFByVE1GM2ZxYjlMY3pvaW9qMnFSQzFWOGpQV3ZXUmdmQmNQUmNfYi01XzA3aUhzRUNZelJaejFXeUdZRllpcWN2ckMybjdPUQ?oc=5",
-   "source": "tech-insider.org",
-   "published": "2026-09-18",
-   "channel": "news",
-   "value_usd_b": 32.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Anthropic"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-22",
-   "status": "new",
-   "matched_contract": "Lambda - Anthropic (Beacon Point, Texas)"
-  },
-  {
    "title": "CoreWeave\u2019s $21B Meta deal drives AI cloud infrastructure growth, but debt looms",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yNjNyRURHZkxsLVptZVF3bDVGdWZsOWRxM2t3UTlUSHJTa1JpbEFvTEZ6YTZjaFp5QXdGOE1vQl8tYWRTMlN0X1d0enhVWEx6YVVFOTdURndiTlJEYkE4cnRTd9IBY0FVX3lxTE8yNjNyRURHZkxsLVptZVF3bDVGdWZsOWRxM2t3UTlUSHJTa1JpbEFvTEZ6YTZjaFp5QXdGOE1vQl8tYWRTMlN0X1d0enhVWEx6YVVFOTdURndiTlJEYkE4cnRTdw?oc=5",
    "source": "Bitget",
@@ -2725,9 +2669,47 @@
    "first_seen": "2026-12-20",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Anthropic signs 15-year lease for 55 MW Sydney data centre in AUD 3 billion deal",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRG1CT3dRWG5rWHRHcDBpUFUxVHlIV3VJSUQ5OFBMSlpIU3c4QkRyZXl3UU5zZHlLdmtIRHBBWkNjeW5vNDdfcnV1MGxweTZhRU1RUDVLdlZpSkJaZUx4NG9CX2FGa0oyR3pDNEkxc2wwZ0VtclJRY1JwSXlJOHB3SC02ODZiV2drRGVGS1N6RGNIRnRGeFcyTXJKX1htREdHeU9mc3Z5dDl6dmlxLWxGT1RiUWl2UFl6VEJOZ01fX1RlakZVX1FESlpKNTQ?oc=5",
+   "source": "PropNewsTime",
+   "published": "2026-12-16",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": 15,
+   "gpus": null,
+   "mw": 55.0,
+   "chip": null,
+   "parties": [
+    "Anthropic"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-22",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "Anthropic signs 15-year lease for another Australian data center in A$3 billion deal",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUFI4WnJSbjNCeWp5TDFweG43akZVZi1XVmhSZGNocUtQVk93LXhqa3Z6MlVKZExDOXBTM1lqeXNWTEhtVVV2NFFvOUYwRDdLYV9EUVI3R1pTWlY5bEpLR2cyOEplS2dfN0tfVHpsX3BmTnJZMmRhemFaRmlQSXJBenJtQktUS291cTNHTFpnV0xvVUxSYi1JdWhhWFZJcVlMT0c2YmwwSVNlMFlFamFrbEFMMnRqME4yT2VMb3VVa3I1RWdqRkhIMDh2dHc3d2JkUEN5c21qbw?oc=5",
+   "source": "The Standard (HK)",
+   "published": "2026-12-15",
+   "channel": "news",
+   "value_usd_b": 3.0,
+   "term_years": 15,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "Anthropic"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-22",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-21",
+ "scanned_on": "2026-12-22",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",

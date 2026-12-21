@@ -24,7 +24,7 @@
  ],
  "source": "SemiAnalysis InferenceX public API, https://inferencex.semianalysis.com/api/v1/benchmarks?model=<name>",
  "license": "Apache-2.0 (per the dataset metadata on every compare page)",
- "read_on": "2026-12-21",
+ "read_on": "2026-12-22",
  "columns": [
   "model",
   "hw",
@@ -2067,7 +2067,7 @@
    "B200",
    "agentx",
    21,
-   "2026-12-19",
+   "2026-12-21",
    "fp4+fp8",
    "dynamo-sglang+sglang",
    [
@@ -2092,9 +2092,9 @@
      12943.4
     ],
     [
-     261.1,
-     63.4,
-     8084.3
+     258.4,
+     63.6,
+     8119.2
     ],
     [
      325.7,
