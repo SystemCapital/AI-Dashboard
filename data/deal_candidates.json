@@ -1,62 +1,6 @@
 {
  "candidates": [
   {
-   "title": "CoreWeave\u2019s $21B Meta deal drives AI cloud infrastructure growth, but debt looms",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yNjNyRURHZkxsLVptZVF3bDVGdWZsOWRxM2t3UTlUSHJTa1JpbEFvTEZ6YTZjaFp5QXdGOE1vQl8tYWRTMlN0X1d0enhVWEx6YVVFOTdURndiTlJEYkE4cnRTd9IBY0FVX3lxTE8yNjNyRURHZkxsLVptZVF3bDVGdWZsOWRxM2t3UTlUSHJTa1JpbEFvTEZ6YTZjaFp5QXdGOE1vQl8tYWRTMlN0X1d0enhVWEx6YVVFOTdURndiTlJEYkE4cnRTdw?oc=5",
-   "source": "Bitget",
-   "published": "2026-09-21",
-   "channel": "news",
-   "value_usd_b": 21.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "CoreWeave",
-    "Meta"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-23",
-   "status": "new",
-   "matched_contract": "CoreWeave - Meta (expansion, Apr 2026)"
-  },
-  {
-   "title": "A $4.7B AI data center deal leaves Bitdeer (BTDR) holding fewer bitcoins\u2014how many remain?",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVk5YNnFEc29aNHhsdXlYWVVBV2RzTFdsQXVHVVRTQjdaUEJleXNBZkdFemZEOTJFRnBBVmhOSVdEaWgxQVEwZ09OTXEzT1ZrdUd6VHZ4Z1JzbGJiS1JfbC0taVRlUTlpdUYyZ3FwbHBDRVVQS0J6MTJwWDVWSW5VQXlTc0tVZlNYMVVIbmduUlRWTHQ0VlBZaHc4XzM3ei1hR2pQZjcxcWtYd2pzLWRhSUQ4RVB6NV9QS0lua2ZGNA?oc=5",
-   "source": "Stock Titan",
-   "published": "2026-09-16",
-   "channel": "news",
-   "value_usd_b": 4.7,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Bitdeer"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-23",
-   "status": "new",
-   "matched_contract": "Bitdeer - Volta (Tydal, Norway; end-user reported Anthropic)"
-  },
-  {
-   "title": "A data center lease tied to $6.5 billion in expected revenue gets more time to close",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGFRRUg4X1BwTDhhTWh6dDBwaV81dG5QUEo4dXBLQU55dUpCYjlqR3Z6ai1PZWNFWXlEdzlHa1MzTk5IS2RnOWFIS1JoMXhsWWYxczk1TERzcHl4eXRkbVVuR3FNdTUwOVdHRUNuR01tQ2VjdHVySnoySm1iVXo1RlUxcGxnc0ZfMnB5TV9VMTNyVkx3VWhfMzZkbjdBT3lxdjJUS1MzNkpXNUVPRFY2Mjh4azdpS1ZEY0dR?oc=5",
-   "source": "Stock Titan",
-   "published": "2026-09-22",
-   "channel": "news",
-   "value_usd_b": 6.5,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-09-23",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
    "title": "HIVE BUZZ HPC signs $350 million five-year AI cloud services agreement",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTy1SSDdDUlFWZjlsa1dTS3FqUThyd2VuMFV5cURIOXhZTFV3QTY1cExTRXJfYW5NZS10VDViX3o5NG5HRFAtM1RpWTExdkFCLWhQaHRkMlFIZzB1a29sQjZHeHZLdi00bTNjSGJGeWNad0xKQzJjTEFic29zUm0yejZCNEt0YTd0bnk1bXpkc3phYkNOblBsbm1CZ0F3T1F6Vm5fZHl3b3ZJTGR5NEdqZ0w5c0tPbDQ0NDNLZXN1UnFKQ2l5?oc=5",
    "source": "scanx.trade",
@@ -2707,9 +2651,66 @@
    "first_seen": "2026-12-22",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Nebius signs $778m GPU deal with State of Israel",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTEplbEJwQW1sZldpcDY1NmZDX2RQckxwcWNQbUl5TXVSRUFCcTdLdFhXa21rNTlLT29RUDhXLUZibWROQ3dfWEJDNm9SWVVBTWdBSjJPdXVNYVdEbW9neDZfamVFLVJjTkt2Wi1zQUxWTHB3elYyQ3I5c3l2dW1YSkhiNzBfQkp3NzBHckRpQ29WZ056dlE?oc=5",
+   "source": "Data Center Dynamics",
+   "published": "2026-12-22",
+   "channel": "news",
+   "value_usd_b": 0.778,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "Nebius"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-23",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "Israel Signs $780 Million AI Compute Deal With Nebius",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iN3BWYnBjNnJxTG5GbEExNV9MNTI1aUF0bmVpRUlIaHhOZmNUaXppbU5YWXZwWHVWb2JMVmNxOHd2Z1Z0N0VrbEVzRjRJX3YwUVlibXQyUnp6SVBBZkstX2tESl9oTHJKS0IwSHZiemRsNVJyXzFIMzU1Zw?oc=5",
+   "source": "TechnoSports Media Group",
+   "published": "2026-12-22",
+   "channel": "news",
+   "value_usd_b": 0.78,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "Nebius"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-23",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "CleanSpark secures ERCOT base-load status for 585 MW in Texas, sells $372 million in bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53ZFpYWGVsNXduWi1PQUpWT3Rna0l0cjItS0p3aENCQmRNRnpRcW5oOWNGd3ZLTmJXaWRLZWF4YjAyc2ZhRHJRcl9MQTAwOWFjNWtfSDlVM0ZPQzI5bTZkVXB1LXNnOVI0ZnlodGVrU2thMDNnczBjQnZR?oc=5",
+   "source": "Blockspace Media",
+   "published": "2026-12-17",
+   "channel": "news",
+   "value_usd_b": 0.372,
+   "term_years": null,
+   "gpus": null,
+   "mw": 585.0,
+   "chip": null,
+   "parties": [
+    "CleanSpark"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-23",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-22",
+ "scanned_on": "2026-12-23",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
