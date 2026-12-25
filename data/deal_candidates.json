@@ -2914,9 +2914,26 @@
    "first_seen": "2026-12-25",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "New Era Data Center Lease Covers 180 MW of IT Capacity in Texas",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NdTcxOW5qb1BuSk5oRzdIQlg4TUVZdjV4VzBUc1VTRkpkWUo4TWg1QzVvR2ZHYXdrOVFYSm1ZUVM1MVkxODQ1ZkF1VWpwQjBFLVdLLVFSMnhvbHBTcVcyUFdKRmdlbTEySGdWaGpNT2c0endBS2NQVUYwMk4?oc=5",
+   "source": "Microgrid Media",
+   "published": "2026-12-25",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": null,
+   "gpus": null,
+   "mw": 180.0,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-26",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-25",
+ "scanned_on": "2026-12-26",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
