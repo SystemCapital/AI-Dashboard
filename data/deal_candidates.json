@@ -1,140 +1,6 @@
 {
  "candidates": [
   {
-   "title": "HIVE BUZZ HPC signs $350 million five-year AI cloud services agreement",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTy1SSDdDUlFWZjlsa1dTS3FqUThyd2VuMFV5cURIOXhZTFV3QTY1cExTRXJfYW5NZS10VDViX3o5NG5HRFAtM1RpWTExdkFCLWhQaHRkMlFIZzB1a29sQjZHeHZLdi00bTNjSGJGeWNad0xKQzJjTEFic29zUm0yejZCNEt0YTd0bnk1bXpkc3phYkNOblBsbm1CZ0F3T1F6Vm5fZHl3b3ZJTGR5NEdqZ0w5c0tPbDQ0NDNLZXN1UnFKQ2l5?oc=5",
-   "source": "scanx.trade",
-   "published": "2026-09-25",
-   "channel": "news",
-   "value_usd_b": 0.35,
-   "term_years": 5,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "HIVE",
-    "BUZZ HPC"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-28",
-   "status": "new",
-   "matched_contract": "HIVE Digital (BUZZ HPC) - investment-grade enterprise"
-  },
-  {
-   "title": "AI Earnings: OpenAI Signs $12B Compute Deal With CoreWeave as AI Capex Soars",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2J5eWVwSUR4QVdCWHpiUFNreTZzQ2NBQzZtLUZRRmN6Vk1KVzItSmhtRHR2Q21XdXFZOFVKNGRlNnhmVnJNMDBlaFR4S29MMW9FX2RTMGRqSjBEVGhNZmJ0VThPeTIyVFpHQ21HaWdRM0JJRnkyWlBkQlB6cEFiYlJIMG45YW95T3hUUDNCRGNuZ1hFUE8wUHJqRFhyM1VnbVA2Vw?oc=5",
-   "source": "Coinpaper",
-   "published": "2026-09-24",
-   "channel": "news",
-   "value_usd_b": 12.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "CoreWeave",
-    "OpenAI"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-28",
-   "status": "new",
-   "matched_contract": "CoreWeave - OpenAI"
-  },
-  {
-   "title": "Akamai & Anthropic Sign $11.6B AI Cloud Infrastructure Agreement",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWlKQ0FYMFR5YnltQzZJd05ERjM0M1RTMDBRcU1LeXRXSE9xbUplUFNtUWJ3QXc4Q0RuVm9OSHpKR1l5eUNIRmpHdTUzRnJ5X1MzY1NNNVJMSWN1TDhqNDhRZGExdG9qX21FSEs4bTFKeUl3WXBTWmozR1dqTlNEbXBsc1E?oc=5",
-   "source": "ExecutiveBiz",
-   "published": "2026-09-25",
-   "channel": "news",
-   "value_usd_b": 11.6,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Akamai",
-    "Anthropic"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-28",
-   "status": "new",
-   "matched_contract": "Akamai - Anthropic"
-  },
-  {
-   "title": "Anthropic discusses up to 1 GW Stream data center lease: The Information",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqUEIwT054enFTY2tocUtzNDdNUDhmQWVyT3B2SnlpRzZwaUlEQUhyaGI0ZUtNZERGVndkUzBFMEVWY2dockZIU0pjbWlkTFBpeHpibHBiUW5OdndTWUU5Z2Y3NGsyczJCMVNnVXdJbUhsUjBkTkEw?oc=5",
-   "source": "Blockspace Media",
-   "published": "2026-09-23",
-   "channel": "news",
-   "value_usd_b": null,
-   "term_years": null,
-   "gpus": null,
-   "mw": 1000.0,
-   "chip": null,
-   "parties": [
-    "Anthropic"
-   ],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-09-28",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Anthropic is negotiating to lease up to 1 gigawatt of computing power, with an investment of at least $40 billion.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONW5YVGhfenVoMWZ2WGtBSEswQlA0ck5iUFdsWVVTUnNPMm1qU0hzc1NtXzhTQmlkZUIzM3NDNW9iZEZuaWU2SXZGd1l2by1rZ0lUVW1aMF9oeEhZYk5JdkNnTmpTU0hOZUNUaWVmV0Jlbi1kV0Z5UDZ5dE9haTJUMTB3V1Q5cHp0Vm90eUNOQU5JMEJKVnk5NTdpdXk?oc=5",
-   "source": "\u5bcc\u9014\u725b\u725b",
-   "published": "2026-09-24",
-   "channel": "news",
-   "value_usd_b": 40.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": 1000.0,
-   "chip": null,
-   "parties": [
-    "Anthropic"
-   ],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-09-28",
-   "status": "new",
-   "matched_contract": "Nscale - Anthropic (Monarch campus, West Virginia)"
-  },
-  {
-   "title": "Cipher Digital (CIFR) Extends Barber Lake Deal to $9 Billion and 300 MW",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFVMUlhTQ25zNzhPaWRlWUhraUFBNTJQSlBvRlBseFI5QXJSZkFnYUpiUDhwUjY5QlZlVVdwNTFaRXd1RkFveFpNbXNiM05MaHlxenFpelY2cldXYWlzQWJSSW5UY004dzdaMmZyMzFFREI5NE9yOGNhZ1FiZW9JeS1adXRmRVZ3VFFlVk92alNwd1BNaUkxVHVyWmxKT1E?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-09-28",
-   "channel": "news",
-   "value_usd_b": 9.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": 300.0,
-   "chip": null,
-   "parties": [
-    "Cipher"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-28",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "New Era Energy signs 207 MW Vistra PPA for Odessa site",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzeVdIZUJLRG9TUGsyTGZySzgwbGE1VVNxenc3T0gyQmNzZlRWMlh6eWJtWWozcFhoSXIyWFhxdWNRR0ZRWGFEOUNkbVZUSjlIVFl2YVh4R3NFMVZ6NjZMYjRCRFkxS25Eb29lU0NTQ1dfcGdkS0JLdXNFZ3U?oc=5",
-   "source": "Mugglehead Investment Magazine",
-   "published": "2026-09-22",
-   "channel": "news",
-   "value_usd_b": null,
-   "term_years": null,
-   "gpus": null,
-   "mw": 207.0,
-   "chip": null,
-   "parties": [],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-09-28",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
    "title": "Nebius Group signs $27B AI capacity deal with Meta Platforms",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wbkh0d2xxelFUdFJoZkY4UUtwV21kNzg2cVNHUTRTUHZRejZjdlByUTh2cm1pVElEMFIzNHY1eVVucnU5QkNVREswMXFuQWtsaHRzRnNQWUx2Rk4tQzNVS1dvTHV0R2w5b1J4NA?oc=5",
    "source": "Crypto Briefing",
@@ -2965,9 +2831,26 @@
    "first_seen": "2026-12-27",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Cloudflare signs $8.6B CPU compute deal for AI",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVG1rV3dURDRPR2pYamg1VTZtcHBmUUhQRXAxYkJGZFFzRjFESHN4dGUtRkNfQmJoNktMWVFvQ2M3LUZNazlGcHBMb1pwR2RCbkN4WU5tTElNc2lwWEhxZ29CdDRhTlBTTU1Kak9yNkZHYU0xNzlwUTBzYnRaNXNHZw?oc=5",
+   "source": "OpenTools",
+   "published": "2026-12-27",
+   "channel": "news",
+   "value_usd_b": 8.6,
+   "term_years": null,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-28",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-27",
+ "scanned_on": "2026-12-28",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
