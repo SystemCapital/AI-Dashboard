@@ -1,100 +1,6 @@
 {
  "candidates": [
   {
-   "title": "Nebius Group signs $27B AI capacity deal with Meta Platforms",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wbkh0d2xxelFUdFJoZkY4UUtwV21kNzg2cVNHUTRTUHZRejZjdlByUTh2cm1pVElEMFIzNHY1eVVucnU5QkNVREswMXFuQWtsaHRzRnNQWUx2Rk4tQzNVS1dvTHV0R2w5b1J4NA?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-09-30",
-   "channel": "news",
-   "value_usd_b": 27.0,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Nebius",
-    "Meta"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-10-01",
-   "status": "new",
-   "matched_contract": "Nebius - Meta (first agreement)"
-  },
-  {
-   "title": "A Malaysia AI data center has over $1.7 billion in expected revenue under contract over five years.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTUxYYm9DS2J2eHkzU0M5bzJ2YXBVOHpGcVI1MWtaZ2ZHSzlUY3NseGV2b2lndmN6WXp4cEdfRHVMc3BoQW9RYmRucG1uaFhtU3NOd1loMzdLVUNlNjNNbnBwVWEwUi00QjAwUEJNR1ZSVm9ybFBWeEc0UV9CMmVLN1hobVVkTTZWa3JDTUJtRi00bEViNFdReFN5RzhMU1ZJajdsdHRBeDg0SzIxVUJwMUNkaw?oc=5",
-   "source": "Stock Titan",
-   "published": "2026-09-29",
-   "channel": "news",
-   "value_usd_b": 1.7,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-10-01",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Bitdeer AI Secures $1.7 Billion in Off-Take Agreements for Malaysia Data Center",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkJ6VGhZVGl5WW1yekR1VDBsdTZMeXFYbWswdUFVZ3pJem1EUHZzTFZob1JYckRaQ3NEa0R1UmtSZFBEY09PQkxodGpWM2JZbVFvenBsTTh6WmZfVlJPRUpXZjN3QjZMalFhbHhNdFZSSnFReHNOSXZ4WmFtczJmMlY5Z1hCQlBZbF9tMWRn?oc=5",
-   "source": "TheEnergyMag",
-   "published": "2026-09-29",
-   "channel": "news",
-   "value_usd_b": 1.7,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Bitdeer"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-10-01",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "AIB Signs 12-Year Deal to Supply Nebius With 50 MW of AI Capacity",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VNWpPZkRRbXhkOXNnQ1ZmeEhLMENoWERRYk9iNGU2N0RSeGxqay1GTVV3Y3F3c2FSc3doVFNMQVhBbC1palVRdGVQQ2kzeXAxdGdiX3FVblp4Z1hMa0l5Zm1VNGJMdWp1bmozS054bU9ZZWhY?oc=5",
-   "source": "TheEnergyMag",
-   "published": "2026-09-30",
-   "channel": "news",
-   "value_usd_b": null,
-   "term_years": 12,
-   "gpus": null,
-   "mw": 50.0,
-   "chip": null,
-   "parties": [
-    "Nebius"
-   ],
-   "kind_guess": "gpu-rental",
-   "first_seen": "2026-10-01",
-   "status": "new",
-   "matched_contract": null
-  },
-  {
-   "title": "Cipher Digital extends Texas data center lease to 20 years, adding $5.2 billion in revenue",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSzdyaXhPUUtpQTVQaDZDWjZvazVhQk9qT2lOQnZQUWJNWkpEWUhFZHg0M3dPMTdNVUstdlhLRzBfb080eWJVSnVTOGZ3Wms0cnZMMFlPb05YZmVMX3NBQkVkQjV6cUwybG84QzFyQ1dESVJqYVJpT3p1alhCcFE3Z25MdzdZTUtEZkI2ZlFyUHBHM3NvelZjd015alJ2Zw?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-09-25",
-   "channel": "news",
-   "value_usd_b": 5.2,
-   "term_years": null,
-   "gpus": null,
-   "mw": null,
-   "chip": null,
-   "parties": [
-    "Cipher"
-   ],
-   "kind_guess": "dc-lease",
-   "first_seen": "2026-10-01",
-   "status": "new",
-   "matched_contract": "Cipher Mining - AWS (Black Pearl)"
-  },
-  {
    "title": "Bitdeer AI Secures Over 70% Off-Take Commitments for 21.7MW A201 Malaysia AI Cloud Facility Ahead of Q1 2027 Energization",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRjV4ZUU0bUJKazBYYUw1Y0tyOWZaZWpjY3M3TXljcjZqUEh6TEoyMWRTRzVLR2FJd2NHN0hBWnF5VHpHODloZHI5SFhUZ3o0NzNhWXZTQmdTekNRb1Z3SU12bE5QQjNfZDRnWWNtQjF2cktWNEtuNjZBU1BzQ1VyaUhIQmpXQlZMM2lGY052YXBrSzlaRGh1ODBuX09RQVNMMkJiU1A3c0ZRajdqaGNZTy12Nl9PS2R3Z29sRENFcllJMWczVEtUY0ZpUEFtYTE3U19JenYzUGJtNVVwTjUwRGFyaHZteGJJVWZPMA?oc=5",
    "source": "Quiver Quantitative",
@@ -2935,9 +2841,100 @@
    "first_seen": "2026-12-30",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Sharon AI Signs US$920 Million GPU Contract for 10.6 MW Over 4.75 Years",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLWlPMUpPNE9xeDFxWmxpYThra3R3NDFpU1o0aWgxQWk1b2NzM2Z2UmJwclJ0Y2lSTEtXdlN3eDF0Q25CblVCMTlnQzdUamZjM3FFMktvMTBySkJrZmtqeVJsamtDTXBoSVIwaVRYRjFYaWt3SlVUQXkwUkdJVEh0dS1nVTNMaG42VUR5TFNtYnc3NGpkdEdvNVA0LVJIV0JsWi10ZDlFaW9DZW96WG9uS2FSVG5RNDBEU2FsV1RJR3Y3ZVhTYTRrRmFkNkU?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-30",
+   "channel": "news",
+   "value_usd_b": 0.92,
+   "term_years": null,
+   "gpus": null,
+   "mw": 10.6,
+   "chip": null,
+   "parties": [
+    "Sharon AI"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-31",
+   "status": "new",
+   "matched_contract": "Sharon AI - unnamed global technology company (APAC)"
+  },
+  {
+   "title": "Duos Edge AI and Axe Compute (Nasdaq: AGPU) signed a five-year colocation order worth approximately $127 million, replacing earlier expansion terms",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CeEFjMkhnVUtNZ1BMR21xQ0l6Z2xuOFREZTNPaEoxUC1Td3V5eG9FcmQzZ2lIeTBacEZn?oc=5",
+   "source": "Howl.Link",
+   "published": "2026-12-30",
+   "channel": "news",
+   "value_usd_b": 0.127,
+   "term_years": 5,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [
+    "Axe Compute"
+   ],
+   "kind_guess": "dc-lease",
+   "first_seen": "2026-12-31",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "NRG Energy Finalizes 1.2 GW Long-Term Power Purchase Agreement with Global AI Cloud Leader in Texas",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3c1ekFWY1lvWGJmUHE0RkN4T25QbnV6b04wVW5Gb2lESmxubmY0Qk5BZG9iVjliOVlrRG9xcTVqVl9iV2ZhWXFvNkJfVjJJaEl6Nk4zeWp5MktHN1BDcXYwRzBWam05TlBERXJYc05lUDR2cEwtMTk3YU9tYXk1Q0VCZ0VGRy1zNUc2cW5YVjFfdEtDcVNUekdYc2QtbVhJbVVIVUsyVWhKN2lkWnZ4a1o2UEdEeVU5bDlLa0dJemtZZDlPRkNweDdITWkwWXJVWXI1dlc2MzBIRk51UVE?oc=5",
+   "source": "Kalkine Media",
+   "published": "2026-12-30",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": null,
+   "gpus": null,
+   "mw": 1200.0,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-31",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "Anthropic signed 1.3 GW of data center leases in two months, Needham estimates",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XX0Q1VFREdFBwYUNvTTNpN0lRZFEwT0VjVG9XRmdhQ18xeEVxRGhRSmJoanlLTllMOVdDVnZHNE9SSnRqTTg0Z05YT1FrRXJDdkNSc0NjNDFrck1ab1plS0RheXM2VnVfM1NRLXYzeGFNWHE2OG5XU1l3?oc=5",
+   "source": "Blockspace Media",
+   "published": "2026-12-28",
+   "channel": "news",
+   "value_usd_b": null,
+   "term_years": null,
+   "gpus": null,
+   "mw": 1300.0,
+   "chip": null,
+   "parties": [
+    "Anthropic"
+   ],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-31",
+   "status": "new",
+   "matched_contract": null
+  },
+  {
+   "title": "NRG Energy Backs $3.2 Billion Texas Gas Plant With 15-Year AI Data Center Power Deal",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NcG8tSnN4U1ZSaldCczJoNm5pNk10Q2plZ3Y0TjVxNDgyRlRRQlZaVUJmUzZpYWR5c1B4S09RVHNPTktHVF81THdUb3JocHhSb2pBS09TamZIalhqRHhUczlqTmg0Wkt1LXZheGRuWXdYbFROelE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-30",
+   "channel": "news",
+   "value_usd_b": 3.2,
+   "term_years": 15,
+   "gpus": null,
+   "mw": null,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2026-12-31",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2026-12-30",
+ "scanned_on": "2026-12-31",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
