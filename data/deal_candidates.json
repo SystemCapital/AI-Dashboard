@@ -3003,9 +3003,26 @@
    "first_seen": "2027-01-01",
    "status": "new",
    "matched_contract": null
+  },
+  {
+   "title": "Digi Power X Receives $21.4 Million Customer Deposit for $171.6 Million, 1.6 MW AI Compute Contract",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fZ2xXWUUwSzltNXY3bk1RMldUYzVtZGtOUEFpQkdDMVF3OWhZNVQyUlJNSWxUREpGdTA2MGo5bUdoY3pmdUlrZlZiekJfcGdPNEg2by04OWtuYzV1UWUxRzhGSkFPUWFRVWV0RGpMM1NfYkNoRDI2emd4cGp6QQ?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-29",
+   "channel": "news",
+   "value_usd_b": 0.021,
+   "term_years": null,
+   "gpus": null,
+   "mw": 1.6,
+   "chip": null,
+   "parties": [],
+   "kind_guess": "gpu-rental",
+   "first_seen": "2027-01-02",
+   "status": "new",
+   "matched_contract": null
   }
  ],
- "scanned_on": "2027-01-01",
+ "scanned_on": "2027-01-02",
  "queries": [
   "\"GPU\" (agreement OR contract OR deal OR lease) billion (\"multi-year\" OR \"five-year\" OR \"six-year\" OR \"10-year\" OR \"15-year\") when:7d",
   "(\"AI cloud\" OR \"compute capacity\" OR neocloud OR \"AI compute\") (agreement OR contract OR deal OR signs) billion when:7d",
